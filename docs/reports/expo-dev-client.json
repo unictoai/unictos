@@ -1,13 +1,13 @@
 {
   "skill": {
     "name": "expo-dev-client",
-    "source": "/tmp/uniscan-4wbgt2yr/repo/plugins/expo/skills/expo-dev-client",
-    "scanned_at": "2026-11-08T09:49:26.552189+00:00"
+    "source": "/tmp/uniscan-d2z9mb44/repo/plugins/expo/skills/expo-dev-client",
+    "scanned_at": "2026-11-15T10:17:11.279629+00:00"
   },
   "risk_assessment": {
     "score": 10,
     "severity": "LOW",
-    "recommendation": "CAUTION",
+    "recommendation": "SAFE",
     "max_issue_severity": "MEDIUM"
   },
   "components": [
@@ -36,7 +36,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-df1a5c51dba8462eafbafb56220a8110",
+      "finding_id": "finding-c7fbbdcdf4c44a539c427cf85ef0d728",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -67,7 +67,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-29bff0fb4fa246d39aad85e502479d0a",
+      "finding_id": "finding-f984ecbbddbb45b4a2d579a50b3f5435",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx --yes submit-expo-feedback'.",
       "severity": "MEDIUM",
@@ -124,65 +124,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
@@ -223,40 +223,15 @@
   "execution_successful": true,
   "analysis_completeness": {
     "total_components": 2,
-    "scanned_components": 1,
-    "coverage_percent": 50.0,
-    "is_complete": false,
-    "status": "partial",
+    "scanned_components": 2,
+    "coverage_percent": 100.0,
+    "is_complete": true,
+    "status": "complete_with_caveats",
     "execution_successful": true,
-    "fully_inspected_files": 1,
-    "partially_inspected_files": 1,
+    "fully_inspected_files": 2,
+    "partially_inspected_files": 0,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command argument boundary; location: reported source range; unchecked scope: command arguments. Relevant parser input fully checked.",
-        "path": "SKILL.md",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_tool_misuse"
-        ],
-        "parser_diagnostic": {
-          "cause": "boundary_unresolved",
-          "check": "command_argument_boundary",
-          "source_start_offset": 473,
-          "source_end_offset": 4721,
-          "start_line": 10,
-          "end_line": 182,
-          "unchecked_scope": "command_arguments",
-          "observed_is_lower_bound": false,
-          "full_input_checked": true,
-          "location_precision": "source_span"
-        }
-      },
       {
         "outcome": "partial",
         "phase": "reference_resolution",
@@ -548,10 +523,10 @@
       },
       {
         "analyzer_id": "static_patterns_tool_misuse",
-        "status": "degraded",
+        "status": "completed",
         "planned_work": 2,
-        "completed": 1,
-        "partial": 1,
+        "completed": 2,
+        "partial": 0,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -599,9 +574,7 @@
         "reference_kind": "plain_path"
       }
     ],
-    "limitations": [
-      "Analyzer static_patterns_tool_misuse status: degraded."
-    ],
+    "limitations": [],
     "findings_before_filtering": 2,
     "findings_after_filtering": 2,
     "dependency_inspection": {

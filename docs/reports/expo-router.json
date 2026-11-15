@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "expo-router",
-    "source": "/tmp/uniscan-6z2i463x/repo/plugins/expo/skills/expo-router",
-    "scanned_at": "2026-11-08T09:49:36.565110+00:00"
+    "source": "/tmp/uniscan-urwk6ad9/repo/plugins/expo/skills/expo-router",
+    "scanned_at": "2026-11-15T10:17:22.634124+00:00"
   },
   "risk_assessment": {
     "score": 14,
@@ -96,7 +96,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-b77393fac6204059a60d4912b5ed6ab9",
+      "finding_id": "finding-877c637af04744299180c1badb3a07c3",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx --yes submit-expo-feedback'.",
       "severity": "MEDIUM",
@@ -127,7 +127,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-e2ffc5d4bdbf4dfe963d8868c5c8c49e",
+      "finding_id": "finding-ba79d7fe6e3f406784c613211ad716b7",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -186,65 +186,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }

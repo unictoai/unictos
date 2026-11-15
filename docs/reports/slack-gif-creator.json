@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "slack-gif-creator",
-    "source": "/tmp/uniscan-fy92kvmu/repo/skills/slack-gif-creator",
-    "scanned_at": "2026-11-08T09:45:39.945138+00:00"
+    "source": "/tmp/uniscan-lt5hmugt/repo/skills/slack-gif-creator",
+    "scanned_at": "2026-11-15T10:13:21.898377+00:00"
   },
   "risk_assessment": {
     "score": 7,
@@ -86,7 +86,7 @@
   "issues": [
     {
       "id": "SC1",
-      "finding_id": "finding-863903d618884c4782551bcf97da41a8",
+      "finding_id": "finding-a2f55b489cec4f50aafe24f1c1a39e44",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -119,7 +119,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-266770f0c6394cdaa651fa04ae28929c",
+      "finding_id": "finding-c591120527754ac291c54e5714d5df0d",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: pillow has 16 known advisory(ies) (CVE-2026-112390 (Pillow: Infinite loop in MIC n_frames when the embedded TIFF); CVE-2026-96638 (Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / ab); CVE-2026-112391 (Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tr) +13 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -150,7 +150,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-8f2dc606d8c8493f8d7c98c3a233a438",
+      "finding_id": "finding-3f5bf24b51434828b9e093974d7b9649",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -183,7 +183,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-278e04ad9a14474095c532b43f09c631",
+      "finding_id": "finding-bf40e07d1b474d9e99dd2b15da758856",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -216,7 +216,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-df51e08b54a147708d3875c4a6a68018",
+      "finding_id": "finding-bd073d9ab8394a75ba2b6265eaf8f30a",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -249,7 +249,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-bf014c6a7111430281d6995048796798",
+      "finding_id": "finding-1a248f5339f44a19bd465e179ed0074a",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: numpy has 16 known advisory(ies) (CVE-2014-1859 (Numpy arbitrary file write via symlink attack); CVE-2021-41495 (NumPy NULL Pointer Dereference); CVE-2021-33430 (NumPy Buffer Overflow (Disputed)) +13 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -306,65 +306,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
@@ -506,7 +506,7 @@
         "analyzers": [
           "static_patterns_supply_chain_dependencies_output_limit"
         ],
-        "observed_records": 211,
+        "observed_records": 214,
         "limit_records": 16
       }
     ],

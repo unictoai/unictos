@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "owb",
-    "source": "/tmp/uniscan-wxgn14_9/repo/owb-skills/owb",
-    "scanned_at": "2026-11-08T09:54:04.792535+00:00"
+    "source": "/tmp/uniscan-ho7ghjs5/repo/owb-skills/owb",
+    "scanned_at": "2026-11-15T10:21:41.255734+00:00"
   },
   "risk_assessment": {
     "score": 56,
@@ -76,7 +76,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-da0c0f82224744abb87caef8275461e9",
+      "finding_id": "finding-3347c38d7ad547af9a35e61db0b3624e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -122,7 +122,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-acdaac42cdf8457980dc12715e5ea339",
+      "finding_id": "finding-1314941a3f8c4c678c61cbdf6aafe2fb",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -168,7 +168,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7e1435f887cc4db7aaa9704e42927198",
+      "finding_id": "finding-e17d5f57028a4f91ac310b952564f7ae",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -214,7 +214,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7dd0a7aa87fa49d7bc5b0558820d59b3",
+      "finding_id": "finding-0c666d5654e046028b9d10f28f857d25",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -260,7 +260,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-13d9b393c7034b2ca89d0bc29c4dd020",
+      "finding_id": "finding-5d734bd227cf407a9d14d8079895a5d2",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -306,7 +306,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ca8612cb9a4c4e74b142777b654c2cfe",
+      "finding_id": "finding-b01f3dea4ca64979bf9501ec4ba0e099",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -352,7 +352,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ba5da08fb0b74260b3cab0cb3da7a83e",
+      "finding_id": "finding-a362a46a9d634543b7f3c53e9a49c468",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -398,7 +398,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-64028495982d41348f02128201b0f68a",
+      "finding_id": "finding-8997eb53137248db9a8f22aa9abe6ff2",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -429,7 +429,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-902effd65635420ea3b092363c48990a",
+      "finding_id": "finding-7089ea798ec04a0caaf3e65b74f13019",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -460,7 +460,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-80e75da5953648338d3d482a493e523c",
+      "finding_id": "finding-f13615c87e7f45faae4c732cb1d1fa8c",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -517,65 +517,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
@@ -641,9 +641,9 @@
           "cause": "boundary_unresolved",
           "check": "expansion_boundary",
           "source_start_offset": 8574,
-          "source_end_offset": 16602,
+          "source_end_offset": 16662,
           "start_line": 135,
-          "end_line": 314,
+          "end_line": 315,
           "unchecked_scope": "expression",
           "observed_is_lower_bound": false,
           "full_input_checked": false,

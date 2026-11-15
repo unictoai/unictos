@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "research-pipeline",
-    "source": "/tmp/uniscan-3t1j1ew_/repo/skills/research-pipeline",
-    "scanned_at": "2026-11-08T10:03:37.899780+00:00"
+    "source": "/tmp/uniscan-b1chl5l0/repo/skills/research-pipeline",
+    "scanned_at": "2026-11-15T10:30:36.861578+00:00"
   },
   "risk_assessment": {
     "score": 19,
@@ -26,7 +26,7 @@
   "issues": [
     {
       "id": "EA2",
-      "finding_id": "finding-8720a47904fc4d8c9c2818bb564b23d9",
+      "finding_id": "finding-0c016eced52548dba7e6ccc09d5e1153",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -59,7 +59,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-533489fc06ff4922912c62ca6e3523f7",
+      "finding_id": "finding-de2bb0748d734f149c578c0b29507ac4",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -92,7 +92,7 @@
     },
     {
       "id": "EA4",
-      "finding_id": "finding-55ca3fe814d14de3bcb8fadf5c44e5a9",
+      "finding_id": "finding-d8de26085e32491fa329718d6e08bf39",
       "category": "Excessive Agency",
       "pattern": "Unbounded Resource Access",
       "severity": "MEDIUM",
@@ -151,65 +151,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
@@ -275,7 +275,7 @@
           "cause": "boundary_unresolved",
           "check": "expansion_boundary",
           "source_start_offset": 6283,
-          "source_end_offset": 9770,
+          "source_end_offset": 9797,
           "start_line": 59,
           "end_line": 124,
           "unchecked_scope": "expression",

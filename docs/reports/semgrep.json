@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "semgrep",
-    "source": "/tmp/uniscan-0kbuxi94/repo/plugins/static-analysis/skills/semgrep",
-    "scanned_at": "2026-11-08T09:47:30.962325+00:00"
+    "source": "/tmp/uniscan-37nuq_tl/repo/plugins/static-analysis/skills/semgrep",
+    "scanned_at": "2026-11-15T10:15:18.480521+00:00"
   },
   "risk_assessment": {
     "score": 100,
@@ -106,7 +106,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-fe40579c1f45422eaadac3e4908ad44b",
+      "finding_id": "finding-5cdc3a47972448dcadc25a82a1bb2b69",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -152,7 +152,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-66535ad618dc498db5924070c3d6ac98",
+      "finding_id": "finding-a713ccfc07ae442da2e343908a383a6d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -198,7 +198,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7cdc99759ed44cb7b272b00ef952dc71",
+      "finding_id": "finding-05c67a4d5ddd40e8b6f894d8dfb375aa",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -244,7 +244,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-16b81e6ae899405dbc60498cf0514167",
+      "finding_id": "finding-050a2834940d4d14bc628b0960a64532",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -290,7 +290,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-0b44cc061e804cdab79a558d7379cf39",
+      "finding_id": "finding-efa8d91274d748138739e51a1560cbbb",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -336,7 +336,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a6e1b9c2ab934d6085de32999220b02d",
+      "finding_id": "finding-77c07b31f9e448bd9477ca53c36101e1",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -382,7 +382,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-08e9947455674b9a857e0d52963495bf",
+      "finding_id": "finding-1c1fc425776c43d6af79a675dd2ec7ea",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -428,7 +428,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-70a6c1ec518448568bc16256ba63942d",
+      "finding_id": "finding-992a8262384b4a3998ffb984ce2ede7f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -474,7 +474,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-60480e48119a48d8b8f2c7b7979e1416",
+      "finding_id": "finding-e501a1e50ac445a89a17ba6c31898a1c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -520,7 +520,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2ece9de4e3aa40ae8433e52b17d215d6",
+      "finding_id": "finding-fbe51578f4d349e4a551ad4957109d4c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -566,7 +566,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2c5d20ebb68d4981937ae504098dcc56",
+      "finding_id": "finding-0e042cf17f25439493fe9c839f09aedc",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -612,7 +612,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a976459a222d45608441d74becf6ca2c",
+      "finding_id": "finding-be0bf0612b944deba77a70d4db61e1f5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -658,7 +658,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-92d0e9373a5946edb622f59166c94ae1",
+      "finding_id": "finding-d57662a4395a40bea67520097ff83c78",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'file_write' detected in scripts/merge_sarif.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -689,7 +689,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-07fd444350204040b7fc8a66aaf00189",
+      "finding_id": "finding-62743c245fb14a9ea2174fe6acb63c6e",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -722,7 +722,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-7305c673743149b6a74980937c799e87",
+      "finding_id": "finding-584fbd7644154c939b70d4a2ad812bbc",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -755,7 +755,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-bbf03575809e43f9919b636ebcbf1e25",
+      "finding_id": "finding-8a9055ebf7234effbdf7406ad49b0050",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -788,7 +788,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-c582d7c9f61d463480d1eb5137662d99",
+      "finding_id": "finding-b11b52b349654a338bd773f2f490e577",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -821,7 +821,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-96538d899c9d4611be0f64c3fc4fe148",
+      "finding_id": "finding-cf41cd7e68ca487aa0dabc275acc7deb",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx @microsoft/sarif-multitool'.",
       "severity": "MEDIUM",
@@ -852,7 +852,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-0c73b5ae55c84819b11a00df58c49886",
+      "finding_id": "finding-eb0b55872ab243aea50751d2531e5076",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx @microsoft/sarif-multitool'.",
       "severity": "MEDIUM",
@@ -883,7 +883,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-a40ba5fe9c15467cbe3f4761150a8fff",
+      "finding_id": "finding-8efb3b88cfcb46e09c50c3e4132918c5",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx cache'.",
       "severity": "MEDIUM",
@@ -914,7 +914,7 @@
     },
     {
       "id": "TT2",
-      "finding_id": "finding-e5ef5e82dff34d1b8af948c1560e8651",
+      "finding_id": "finding-07e8cc8de0f04362a366074b9d02319e",
       "category": "Data Flow",
       "pattern": "Tainted flow: 'merged' from pathlib.Path.read_text (line 287, file read) \u2192 pathlib.Path.write_text (file write)",
       "severity": "MEDIUM",
@@ -949,7 +949,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-7d74e939892f456caf2955d48def8dab",
+      "finding_id": "finding-66d3bd902d014801b4883fa91a2f09f8",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -984,7 +984,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-c678c9ca214449dcbb38e189a4a22730",
+      "finding_id": "finding-f089c0c1d09645fba704c0d23ef5b385",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -1019,7 +1019,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-a55c110a79124d078e558d68058caffc",
+      "finding_id": "finding-5fe705a6e7394209aee1dc698ff6992e",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx cache.'.",
       "severity": "MEDIUM",
@@ -1050,7 +1050,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-ff306a5e79a744df8107bb2345533005",
+      "finding_id": "finding-b384186e965d4bfebc483290344de33a",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -1111,65 +1111,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }

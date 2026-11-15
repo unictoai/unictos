@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "mcp-builder",
-    "source": "/tmp/uniscan-yepwlmk2/repo/skills/mcp-builder",
-    "scanned_at": "2026-11-08T10:00:02.502074+00:00"
+    "source": "/tmp/uniscan-ey2oalxf/repo/skills/mcp-builder",
+    "scanned_at": "2026-11-15T10:27:31.860643+00:00"
   },
   "risk_assessment": {
     "score": 97,
@@ -116,7 +116,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-bfb6396da3d540398440c5909b3b802b",
+      "finding_id": "finding-5848af05b2434fea8a30203dee89b3af",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -258,7 +258,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-981748a8f51549ef89469126f4f00892",
+      "finding_id": "finding-f0f2b1a2117846c183884845f52fc367",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -400,7 +400,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a47d561aaaba4e3b85296265a3a82d4f",
+      "finding_id": "finding-739f7df4dee0441ea5546bb6eb36cc3b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -542,7 +542,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-d524a9f627b440dcab41dccbc3d4e3a3",
+      "finding_id": "finding-59acc6ebd2194be6aafaf384bbec4d61",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -588,7 +588,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-faff219836304260bd026978359d75c9",
+      "finding_id": "finding-f4e68d549558487a832131ed7652ba94",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -634,7 +634,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5506d3f5547e41699c3aed597e9a1e3a",
+      "finding_id": "finding-d952366ffe0044ef9c2b8347fd13bf96",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -680,7 +680,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-05df240b0764499a86bd716118cdde94",
+      "finding_id": "finding-ec515ba2a9ca4c52ba6a5cfed1f0aa69",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -715,7 +715,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-e71627c6374546019becd351f4130fdb",
+      "finding_id": "finding-a968c0da202a40e8b7b11b8739ec167a",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: file_write, mcp.",
       "severity": "MEDIUM",
@@ -746,7 +746,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-ae55f24207964764aa3e34993ba82f0d",
+      "finding_id": "finding-c5f79ad313be41408101af8e91d5169a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx @modelcontextprotocol/inspector'.",
       "severity": "MEDIUM",
@@ -777,7 +777,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-d76e564f95a64ce3ab25fa2ce6210a44",
+      "finding_id": "finding-b9184bdc1d6a4774be1b98e38cf98d83",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -810,7 +810,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e1d3df6b2757429e8eceb23edeecbd01",
+      "finding_id": "finding-a1a3ca05ea524ae28285e5ffb3e20089",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -843,7 +843,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-37497c17af594ce790f3cd5407f1101d",
+      "finding_id": "finding-4a60a9ff3b654d1cb5ef6d3330a3d8fe",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -876,7 +876,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-faa4bcd01ba74a4692314aa2fcb63f7b",
+      "finding_id": "finding-255ef3fefc2d4923a65eb6298bfbeeb5",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -909,7 +909,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-0daa9cb24d464d95aad9e30f06886f83",
+      "finding_id": "finding-b846bd20a7814f82a6f2a42f96a3a443",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: anthropic has 4 known advisory(ies) (CVE-2026-34450 (Claude SDK for Python has Insecure Default File Permissions in Local Filesystem ); CVE-2026-34452 (Claude SDK for Python: Memory Tool Path Validation Race Condition Allows Sandbox); CVE-2026-34450 (The Claude SDK for Python provides access to the Claude API from Python applicat) +1 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -940,7 +940,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-f2097a78ae85459ea81acbe2d3fc97a7",
+      "finding_id": "finding-216581e5702c44c9bb063b37ea05e73b",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -973,7 +973,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-bba11307472e441089e7f2807ba34c1e",
+      "finding_id": "finding-3c6fb92628dc4092b8f9d1c6a70b4600",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: mcp has 16 known advisory(ies) (CVE-2025-53366 (MCP Python SDK vulnerability in the FastMCP Server causes validation error, lead); CVE-2026-116685 (Model Context Protocol Python SDK: HTTP client transports followed cross-origin ); CVE-2026-59951 (MCP Python SDK: Unbounded Session Accumulation in StreamableHTTP Transport Enabl) +13 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -1030,65 +1030,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }

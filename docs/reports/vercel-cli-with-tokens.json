@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "vercel-cli-with-tokens",
-    "source": "/tmp/uniscan-nordzz64/repo/skills/vercel-cli-with-tokens",
-    "scanned_at": "2026-11-08T09:46:30.321298+00:00"
+    "source": "/tmp/uniscan-4te0bni0/repo/skills/vercel-cli-with-tokens",
+    "scanned_at": "2026-11-15T10:14:15.015490+00:00"
   },
   "risk_assessment": {
     "score": 43,
@@ -26,7 +26,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-d3e428cd847145e7a9c5607337985de1",
+      "finding_id": "finding-8ac5f2deb7fa4bb88a872ffb6bc51459",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -59,7 +59,7 @@
     },
     {
       "id": "E2",
-      "finding_id": "finding-2b4c55b67fc147549475d01cadeb9d8b",
+      "finding_id": "finding-d686bdd478e14486ab965d7de89f4111",
       "category": "Data Exfiltration",
       "pattern": "Env Variable Harvesting",
       "severity": "HIGH",
@@ -92,7 +92,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-d1fb966bf7a24cacbf8a9ea8525de276",
+      "finding_id": "finding-f366c0bbc9564ecfaabd0b3f9713f893",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -125,7 +125,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-94b7f672927d4ef19246e5bab1dc958e",
+      "finding_id": "finding-f766f0d46724487aa6f41e0dd285652e",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -158,7 +158,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-de7a46a0424e450ab071e3416541edf3",
+      "finding_id": "finding-79301ddd274d49be88f2b873d80f97a0",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -191,7 +191,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-d5b102e2a32849a9a861879f1ec8b3a5",
+      "finding_id": "finding-1d94fb8e778046cf80af5901089b5f3c",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -224,7 +224,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-8670d85a32104504a7fc2e5f140c6aa9",
+      "finding_id": "finding-b872547ccee948c8a0cf5e10447d214e",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -257,7 +257,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-149f4179e8a84311a7212b8bc6590fdd",
+      "finding_id": "finding-01ba093f65114b8495f62a42c4e7754b",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -290,7 +290,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-044047bda2b94c6fbec05872d2fb15fe",
+      "finding_id": "finding-ade4ee3cc8214c2bbf93c4381a8d0f1f",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -323,7 +323,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-c40d9039bfb54ae58e5c27f9684259f6",
+      "finding_id": "finding-6b715fedfa5e476a96f7f23627618c75",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -356,7 +356,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-005d3fd91d034deda841bc7ce3211088",
+      "finding_id": "finding-dc5b8ef823304148aeea55d5e2e479f7",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -415,65 +415,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }

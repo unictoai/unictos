@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "expo-upgrade",
-    "source": "/tmp/uniscan-2oosnt6s/repo/plugins/expo/skills/expo-upgrade",
-    "scanned_at": "2026-11-08T09:49:47.427904+00:00"
+    "source": "/tmp/uniscan-2ze_a3as/repo/plugins/expo/skills/expo-upgrade",
+    "scanned_at": "2026-11-15T10:17:35.030280+00:00"
   },
   "risk_assessment": {
     "score": 12,
@@ -106,7 +106,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-37fccb5796b04dcab0050e18e8b2afc2",
+      "finding_id": "finding-fdb35f35e12545d887b2d43d85a7d927",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -137,7 +137,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-bf78b2bdefcf4cbbbb33d00c24225d0d",
+      "finding_id": "finding-3cf464ebe1c74a88a1f3ea29db5222e8",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -168,7 +168,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-5edf4052ac674630977638640704f6c8",
+      "finding_id": "finding-c286a600d2d64b969fcdd365fd3a4eae",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -199,7 +199,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-571e42e8a58e46bf8598438eb8b826ee",
+      "finding_id": "finding-fcc54cd9336747888fe2ed4a992ebde6",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -230,7 +230,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-cb7ffb5c96ca4ba5a6136cb7586e1d0e",
+      "finding_id": "finding-51db5588d35740f9a9946e3dc2ed0aff",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -261,7 +261,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-5406a53caf4c4e099b647daedbc0df5e",
+      "finding_id": "finding-e3095be79ed54527b997d0d12b00b035",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -292,7 +292,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-b02a308eb073463c969bae975ae5303c",
+      "finding_id": "finding-b3f8348bcb37431a8eb90fbc857208eb",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -323,7 +323,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-b503eb897e7c415b8315a6f7cd66c554",
+      "finding_id": "finding-4658f349499442dfbed5bcde122eb5f3",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -354,7 +354,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-9b3b377f24634f8390eb0476291e6dc0",
+      "finding_id": "finding-0c24b1e9ab594ebb99afd4e9a833632a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -385,7 +385,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-41bda764e287462ebf51bfd157139fea",
+      "finding_id": "finding-cf14a5e5e9414648b35e9013b9ab9b18",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -416,7 +416,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-2803febf65df4512b3ea495ae00c601c",
+      "finding_id": "finding-7ba1c2290da241c08eabc95be5208cbd",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo-doctor'.",
       "severity": "MEDIUM",
@@ -447,7 +447,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-46b416a9c81a4583bfc088d8eda724d1",
+      "finding_id": "finding-8fbe8a4a9ee24c5985ec250f4c5573bc",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo-doctor'.",
       "severity": "MEDIUM",
@@ -478,7 +478,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d594ad9a5f174dfe92d5e32d80b1d0f8",
+      "finding_id": "finding-8f31af42cfc9435fb74c0910b4546d50",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx --yes submit-expo-feedback'.",
       "severity": "MEDIUM",
@@ -509,7 +509,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-cdc224786dd64dd3980a0d6ef75a2fb0",
+      "finding_id": "finding-0f4c54bf2d79447fab1d89aaa9c2e87e",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo-codemod'.",
       "severity": "MEDIUM",
@@ -540,7 +540,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d658a4ce332443e6bbd83f2b625fc039",
+      "finding_id": "finding-8bad35df437d4c66844aef1f8538c1c7",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo-codemod'.",
       "severity": "MEDIUM",
@@ -597,65 +597,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "claude-api",
-    "source": "/tmp/uniscan-ryq_wg8g/repo/skills/claude-api",
-    "scanned_at": "2026-11-08T09:57:30.585116+00:00"
+    "source": "/tmp/uniscan-vn5wbjgm/repo/skills/claude-api",
+    "scanned_at": "2026-11-15T10:24:53.944654+00:00"
   },
   "risk_assessment": {
     "score": 100,
@@ -976,7 +976,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-cbee9b8986594679a6f09664d7f6980c",
+      "finding_id": "finding-6678a3a1164646ccaa6bcf334a2e343f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1022,7 +1022,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4eb42196e7ab48f0bee610493272e43d",
+      "finding_id": "finding-9893ac1f0ece45f4be848a19124c160b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1068,7 +1068,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-eaef9e50fc0843ed81df98f4cdb34a90",
+      "finding_id": "finding-43553b9db10a48d3a3f63faea46774b5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6d0c046791e046a38a616759bddc62c0",
+      "finding_id": "finding-6bbe36108d6f4207be1f285ee2bb7d0f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1160,7 +1160,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ff4aa56763494a8da271bbf36560725f",
+      "finding_id": "finding-0a892322b7944fc5a43c7df77b41593d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1206,7 +1206,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-83dca89a53cd4f85a2e7189b15124d61",
+      "finding_id": "finding-a5f622f7fe494de18a257c8cb1665c97",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1252,7 +1252,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f2a6a45217d54bfbb2d4cb230f3cdef2",
+      "finding_id": "finding-d22ce8d8e1324ca6b08164d0b9ed78ac",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1298,7 +1298,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-c2542481f57843a5999e6d991112cdca",
+      "finding_id": "finding-39650c31644f4d96993c125e9386f7e7",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1440,7 +1440,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6dcd5dd8a03248319bac6f88d27876fe",
+      "finding_id": "finding-4c5735f737fb4d76b394ab626b10d4c4",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1582,7 +1582,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-da0ef634af6841a5b6e7656f0ed03f1b",
+      "finding_id": "finding-84cf598016e04c698b53c70ee5852913",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1724,7 +1724,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6142430783ea489dbaf79c1c2af050e5",
+      "finding_id": "finding-31063544bc464e95983507b3bf78e17d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1866,7 +1866,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-df02e010418f4bcaad8bfe3615564ad3",
+      "finding_id": "finding-c57d52db783d483fb25229f0228239bb",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2008,7 +2008,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-e160344b9ea14f948695b5085a1b7aee",
+      "finding_id": "finding-891d0b7e7c244b68bfa16c2e36cd81c9",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2150,7 +2150,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-dfcdcef2a8a34898ada2dc373bbaee57",
+      "finding_id": "finding-d33da0f411254a599bf16645e99e51f0",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2292,7 +2292,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2d6c67d635c740d2aba34e59dcf152f8",
+      "finding_id": "finding-b070b76e14b745b89277fa1edaa7cf86",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2434,7 +2434,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-c9e23c2ba0014ca7a72bdee8b55b876d",
+      "finding_id": "finding-6a4fd60d1bdb4a56a47992963becc4d6",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2576,7 +2576,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-67f962fb1ae8425e96ea5b9d2387d160",
+      "finding_id": "finding-b09e45ace4e048e9bd3324d21158d130",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2718,7 +2718,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5b6298b44ec746beb26e2f8d8b4f9258",
+      "finding_id": "finding-77e608de5f6848b285371fb28c33f761",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2860,7 +2860,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-52d3736d56dc426abfb169f0d321170a",
+      "finding_id": "finding-99af07cab433478aa4e52603a199cc0e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3002,7 +3002,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7eda945ad0594ee3982c9015773dff20",
+      "finding_id": "finding-37c1ff4869644ef49c886fbcb2c3e3a5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3144,7 +3144,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-db1a2ff098cb47ce99d5864c794239b7",
+      "finding_id": "finding-78abb728d1de44d08776856829676dd9",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3286,7 +3286,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7e5e57eb596e408ebaa4124ece887f13",
+      "finding_id": "finding-a6f892e03ef24631aa59201b2e22ba94",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3428,7 +3428,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-fd836e8ddc12450eb1cd726f24cfb4ef",
+      "finding_id": "finding-4b54529b96b340659742ce9a4e71b2b8",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3570,7 +3570,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ce0d1b2140144e978c8523bc6a7faa60",
+      "finding_id": "finding-3f040f43385d4abe80c47f1473940988",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3712,7 +3712,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2200ed38f9b64d08acb996d14a031e24",
+      "finding_id": "finding-797d71e1f4c24ec58b39c103989b2a2a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3854,7 +3854,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7243cb704bb744bea011ce4b9b5dc881",
+      "finding_id": "finding-6105d3279730443bac7842bac04a8346",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3996,7 +3996,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-8814b73c0abc45e9b252dfd3ea52b525",
+      "finding_id": "finding-1cdd88b2c94349a89a208f1d4513c572",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4138,7 +4138,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-afbceef3e82d487d80695314200ac16c",
+      "finding_id": "finding-e7d609c3dee94a51bc676e03c6df3e2b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4280,7 +4280,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b3c51779d9074c9ab7806fff23961dd9",
+      "finding_id": "finding-559883969c1348a7a252d1612d58ac0a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4422,7 +4422,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-243bf758515c4e18a25346f2d12f5076",
+      "finding_id": "finding-474dfdaacf6645e4a151fb2fe651f32c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4564,7 +4564,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-19cfb4d0f6b04369b6bfb884998a44e4",
+      "finding_id": "finding-5dbbf3b988a34fcd86f0f602f3ed475b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4706,20 +4706,20 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-09613a7ccd5b42749e39282a5710bb0b",
+      "finding_id": "finding-c6d703c473d54f11861b9da3ea82bdd6",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
       "confidence": 1.0,
       "location": {
         "file": "SKILL.md",
-        "start_line": 59,
+        "start_line": 63,
         "end_line": null
       },
-      "finding": "shared/prompt-audit.md (partial)",
+      "finding": "shared/evals/build-eval.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
-      "code_snippet": "d, audit the in-scope prompt text, tool descriptions, and request code against `shared/prompt-audit.md` - prompting written for the source model is part of ever",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "code_snippet": "d-eval` | Help the user build an eval set for their Claude-powered app. **Read `shared/evals/build-eval.md` immediately** and run its interview: Step 0 (what's ",
       "intent": null,
       "tags": [
         "coverage",
@@ -4727,108 +4727,12 @@
         "target-disposition:partial"
       ],
       "evidence": {
-        "target_path": "shared/prompt-audit.md",
+        "target_path": "shared/evals/build-eval.md",
         "target_disposition": "partial",
         "reasons": [
           {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_agent_snooping"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_anti_refusal"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_deserialization"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_excessive_agency"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_harmful_content"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_memory_poisoning"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_privilege_escalation"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_prompt_injection"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_rogue_agent"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_ssrf"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_supply_chain"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_system_prompt_leakage"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
+            "reason_code": "static_parse_limit",
+            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
             "phase": "static",
             "analyzers": [
               "static_patterns_tool_misuse"
@@ -4836,11 +4740,11 @@
           }
         ]
       },
-      "match_fingerprint": "87f325dd5e830781ffa72bca4e9c1d04f26b6daa27abc3f68e9a5639090fd9e3",
+      "match_fingerprint": "ee751e385b1c8186a8ec96e4e0c208ba7e376e20d0b8e14c9dc1da10b10508e3",
       "occurrences": [
         {
           "file": "SKILL.md",
-          "start_line": 59,
+          "start_line": 63,
           "end_line": null
         }
       ],
@@ -4848,20 +4752,20 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-812192ab77d1474697e5960007130837",
+      "finding_id": "finding-025820a9e2994783b9da6493ec30f361",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
       "confidence": 1.0,
       "location": {
         "file": "SKILL.md",
-        "start_line": 60,
+        "start_line": 527,
         "end_line": null
       },
-      "finding": "shared/prompt-audit.md (partial)",
+      "finding": "shared/evals/build-eval.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
-      "code_snippet": "instructions the repository has outgrown or that contradict each other. **Read `shared/prompt-audit.md` immediately** and follow it in order: Step 0 (establish ",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "code_snippet": "-> Read `shared/evals/build-eval.md` - it loads `shared/evals/eval-audit.md` (the health checklist every eval must satisfy) before Step 0.",
       "intent": null,
       "tags": [
         "coverage",
@@ -4869,108 +4773,12 @@
         "target-disposition:partial"
       ],
       "evidence": {
-        "target_path": "shared/prompt-audit.md",
+        "target_path": "shared/evals/build-eval.md",
         "target_disposition": "partial",
         "reasons": [
           {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_agent_snooping"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_anti_refusal"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_deserialization"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_excessive_agency"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_harmful_content"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_memory_poisoning"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_privilege_escalation"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_prompt_injection"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_rogue_agent"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_ssrf"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_supply_chain"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_system_prompt_leakage"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
+            "reason_code": "static_parse_limit",
+            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
             "phase": "static",
             "analyzers": [
               "static_patterns_tool_misuse"
@@ -4978,11 +4786,11 @@
           }
         ]
       },
-      "match_fingerprint": "87f325dd5e830781ffa72bca4e9c1d04f26b6daa27abc3f68e9a5639090fd9e3",
+      "match_fingerprint": "ee751e385b1c8186a8ec96e4e0c208ba7e376e20d0b8e14c9dc1da10b10508e3",
       "occurrences": [
         {
           "file": "SKILL.md",
-          "start_line": 60,
+          "start_line": 527,
           "end_line": null
         }
       ],
@@ -4990,20 +4798,20 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-31a8bdfe8f574265a7d60d6585fe11fb",
+      "finding_id": "finding-3a481b74209940038cd92c6792409070",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
       "confidence": 1.0,
       "location": {
         "file": "SKILL.md",
-        "start_line": 545,
+        "start_line": 614,
         "end_line": null
       },
-      "finding": "shared/prompt-audit.md (partial)",
+      "finding": "shared/evals/build-eval.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
-      "code_snippet": "-> Read `shared/prompt-audit.md` - dated-pattern tables with greppable signals, the keep list (what NOT to delete), and the report + proposed-diff output contra",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "code_snippet": "nst an eval\", or \"build me an eval\" - load `shared/evals/eval-hillclimb.md` or `shared/evals/build-eval.md` rather than improvising. The bundled HTML report bui",
       "intent": null,
       "tags": [
         "coverage",
@@ -5011,108 +4819,12 @@
         "target-disposition:partial"
       ],
       "evidence": {
-        "target_path": "shared/prompt-audit.md",
+        "target_path": "shared/evals/build-eval.md",
         "target_disposition": "partial",
         "reasons": [
           {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_agent_snooping"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_anti_refusal"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_deserialization"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_excessive_agency"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_harmful_content"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_memory_poisoning"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_privilege_escalation"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_prompt_injection"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_rogue_agent"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_ssrf"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_supply_chain"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_system_prompt_leakage"
-            ]
-          },
-          {
-            "reason_code": "obfuscated_instruction_text",
-            "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
+            "reason_code": "static_parse_limit",
+            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
             "phase": "static",
             "analyzers": [
               "static_patterns_tool_misuse"
@@ -5120,11 +4832,11 @@
           }
         ]
       },
-      "match_fingerprint": "87f325dd5e830781ffa72bca4e9c1d04f26b6daa27abc3f68e9a5639090fd9e3",
+      "match_fingerprint": "ee751e385b1c8186a8ec96e4e0c208ba7e376e20d0b8e14c9dc1da10b10508e3",
       "occurrences": [
         {
           "file": "SKILL.md",
-          "start_line": 545,
+          "start_line": 614,
           "end_line": null
         }
       ],
@@ -5132,7 +4844,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a491f331e17441cba54085e620c61f11",
+      "finding_id": "finding-973054650dea401ab88d235bf7e1ae87",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5178,7 +4890,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ce909349e693435db900346a34791766",
+      "finding_id": "finding-751fab2303034f7fb631363d99e95e40",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5224,7 +4936,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a537c8d3a30d47b8b93f8bab55ae3e64",
+      "finding_id": "finding-560492f9a17746978409628012b1b942",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5270,7 +4982,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-81a3a2f3104b483ba20e423ca5859804",
+      "finding_id": "finding-ba84501abd0b4b559a213efffdbc43b6",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5412,7 +5124,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-89dd1b7b965f4bd2a833717e7522f42e",
+      "finding_id": "finding-77b9ed2492ea497188adb53140232a71",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5554,7 +5266,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6504b579eca84059b33637f5e3bbf005",
+      "finding_id": "finding-c712719393d24dacb44c75c09bb43f4d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5600,7 +5312,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-8beeb378795b47e4ba0dd417a955e5e8",
+      "finding_id": "finding-fa4061ca6953412e92b15367954f96c8",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5646,7 +5358,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-cf1724fbc1fa4d23bed350c28ed65d8c",
+      "finding_id": "finding-e4824a15d0e14bc68f81df129bd0584c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5692,7 +5404,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9c63ac6dec4041c2bd2248d214a30be0",
+      "finding_id": "finding-3c4c46c432d649d5b37a426d4a054fff",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5738,7 +5450,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2af536187eb9445eaffbc7ef3c952dbd",
+      "finding_id": "finding-f5502585011f4ca29ca794f041635a4e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5784,7 +5496,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-fb7acfe495c44753be02e15e3acd0a84",
+      "finding_id": "finding-ccc9fe8e16504fb8980cd924888233a7",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5830,7 +5542,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4cc19735cad7489383e5c41dd64399bb",
+      "finding_id": "finding-04ea672682f84993a51cb3c706f6dc50",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5876,7 +5588,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2477b41947a441cd90fd64fce3e758fa",
+      "finding_id": "finding-f05369f969ba40aaafd0485b0f23a99d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5922,7 +5634,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6fae687bb4994b68943a89f3f38027e7",
+      "finding_id": "finding-4809163273d7423595ba67bf6cdd761b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5968,7 +5680,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-50faaa07c416493abbcd7a4b4b65415c",
+      "finding_id": "finding-97d7ea074bbe4c2b9ae2f75244fe437f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6014,7 +5726,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-25413d9f6d384627a92830cff1735e47",
+      "finding_id": "finding-a302b590790240c780fdc2a43d196500",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6060,7 +5772,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-31a30478d3f94cc188ed79106513e62d",
+      "finding_id": "finding-67979ac5c99e441ab990ca7932d5c6de",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6106,7 +5818,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6f1c5baec425418daa6fa2ca4f7c65be",
+      "finding_id": "finding-93b3e53ccc3647eea7435eb8fd7b4494",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6152,7 +5864,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-087ef7b842824d209f5a694d4e6b3092",
+      "finding_id": "finding-9155da7d957a47bf945147ea48c4d958",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6198,7 +5910,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-cf98d82324164ffbbae4e565246d583f",
+      "finding_id": "finding-80cccf87a7e749298039bd9cd299c628",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6243,8 +5955,100 @@
       "surface": "instructions"
     },
     {
+      "id": "AE1",
+      "finding_id": "finding-bea8f62670eb456eb1618924a0857b03",
+      "category": "analysis-evasion",
+      "pattern": "Incomplete referenced artifact analysis",
+      "severity": "HIGH",
+      "confidence": 1.0,
+      "location": {
+        "file": "SKILL.md",
+        "start_line": 567,
+        "end_line": null
+      },
+      "finding": "shared/error-codes.md (partial)",
+      "explanation": "Referenced artifact was not completely inspected",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "code_snippet": "-> Read `shared/error-codes.md` - per-SDK typed exception class table and the Go `errors.As` pattern",
+      "intent": null,
+      "tags": [
+        "coverage",
+        "reference",
+        "target-disposition:partial"
+      ],
+      "evidence": {
+        "target_path": "shared/error-codes.md",
+        "target_disposition": "partial",
+        "reasons": [
+          {
+            "reason_code": "static_parse_limit",
+            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_tool_misuse"
+            ]
+          }
+        ]
+      },
+      "match_fingerprint": "f13eba00b15c02accb8d6673fc5fb32796f34f19c4c200092aaef6e048477734",
+      "occurrences": [
+        {
+          "file": "SKILL.md",
+          "start_line": 567,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
+      "id": "AE1",
+      "finding_id": "finding-7f2daaa990ee4568a3a7a0a3953e30cb",
+      "category": "analysis-evasion",
+      "pattern": "Incomplete referenced artifact analysis",
+      "severity": "HIGH",
+      "confidence": 1.0,
+      "location": {
+        "file": "SKILL.md",
+        "start_line": 599,
+        "end_line": null
+      },
+      "finding": "shared/error-codes.md (partial)",
+      "explanation": "Referenced artifact was not completely inspected",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "code_snippet": "ase 429: ...; default: ... }`). Per-language class names and namespaces are in `shared/error-codes.md`.",
+      "intent": null,
+      "tags": [
+        "coverage",
+        "reference",
+        "target-disposition:partial"
+      ],
+      "evidence": {
+        "target_path": "shared/error-codes.md",
+        "target_disposition": "partial",
+        "reasons": [
+          {
+            "reason_code": "static_parse_limit",
+            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_tool_misuse"
+            ]
+          }
+        ]
+      },
+      "match_fingerprint": "f13eba00b15c02accb8d6673fc5fb32796f34f19c4c200092aaef6e048477734",
+      "occurrences": [
+        {
+          "file": "SKILL.md",
+          "start_line": 599,
+          "end_line": null
+        }
+      ],
+      "surface": "instructions"
+    },
+    {
       "id": "E4",
-      "finding_id": "finding-f89d99ccbb2b420db07b624b0da9253c",
+      "finding_id": "finding-0759f8bc6c9a4b72878cde8663680bc9",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6277,7 +6081,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-56f2af61681f4cd99b6cb71424c7262b",
+      "finding_id": "finding-c473bfadf818425daeb7fefb0d04f41b",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6310,7 +6114,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-2684150d49554f66bf316992a5edc140",
+      "finding_id": "finding-729e067cdfc84a12ba11b5dc26c5f094",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -6347,7 +6151,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-5cb6c97e2c7a4b97bad12b3f51cb881e",
+      "finding_id": "finding-37a5938fa05d4d99910f294566464c92",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -6384,7 +6188,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-a6476621801b4aa0997713a7014a6a3e",
+      "finding_id": "finding-16375e32c79c4164852547d81fddd976",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -6417,7 +6221,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-5c8a1f7c062a415fb3ca6e776699caa6",
+      "finding_id": "finding-920c30543a6e4608bf31706a3970d481",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6450,7 +6254,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-d04afa31a0a241bdbe7899f52bbc7297",
+      "finding_id": "finding-77009afaddb340b7b6da49d97bcf409d",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6483,7 +6287,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-86b2fa536a6f4a39bd5d97ed7cf607bf",
+      "finding_id": "finding-ad6a7546845c41e79b2e13b245e5b93e",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6516,7 +6320,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-600191de5ccf445eb79330c9df26c0fd",
+      "finding_id": "finding-c5b9daa992a74804a3deb00528cdb2e8",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6549,7 +6353,7 @@
     },
     {
       "id": "EA5",
-      "finding_id": "finding-2b10d45767664058b25611482b20249e",
+      "finding_id": "finding-492cb8c0f8c9413faba6e3d6d287b396",
       "category": "Excessive Agency",
       "pattern": "External Model or Provider Selection",
       "severity": "HIGH",
@@ -6586,7 +6390,7 @@
     },
     {
       "id": "EA5",
-      "finding_id": "finding-567b4257a5114528ae89b9509b18eb76",
+      "finding_id": "finding-c3d356164549401fbca66fd5d7a5d6bf",
       "category": "Excessive Agency",
       "pattern": "External Model or Provider Selection",
       "severity": "HIGH",
@@ -6623,7 +6427,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-a7fb9a89e9434ca7ac37af89247e6507",
+      "finding_id": "finding-1ed9bce490fe442a9fdbf04c8543516b",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6656,7 +6460,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-f55056ef4b624a2e84e75382923e03bc",
+      "finding_id": "finding-ea9819cdeb564ff0bc24018710fada64",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6689,7 +6493,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-5eea41abfe7446e2916126250fd281fc",
+      "finding_id": "finding-8989b1f851fd482e957a8a5224cf3c66",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6722,7 +6526,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-59ed750c4a2243d18a40ec853e644696",
+      "finding_id": "finding-36b834ef956d46a793fedd588f8e4918",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6755,7 +6559,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-f5c2b4308b4c4720ae59351837c64573",
+      "finding_id": "finding-e892b713d7ed4640b201c4c28eafbfbb",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6788,7 +6592,7 @@
     },
     {
       "id": "SC2",
-      "finding_id": "finding-fd2434ebe00a4ea2bcd7297506b1eda2",
+      "finding_id": "finding-a4fdd36083db4fb8a2c2e4e4d380e6aa",
       "category": "Supply Chain",
       "pattern": "External Script Fetching",
       "severity": "HIGH",
@@ -6821,7 +6625,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-c55d3d826e5d4f1fae6391c82ebe3b02",
+      "finding_id": "finding-2d8ccff984ae401a99260726bb2387a9",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -6854,7 +6658,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-4bf74382bd26461497c3c98bac32f7fa",
+      "finding_id": "finding-d8262b98ae464497ab2e7ffd9362fbff",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -6887,7 +6691,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-e2845e30be62482baadbaf9f3a78024b",
+      "finding_id": "finding-428d57cfae9e4d5fad223dbcfe8fb64b",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -6920,7 +6724,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-1a4bca1fd627429e8a2a56a313672eb0",
+      "finding_id": "finding-372f4a987e4d45b38dd0cb0487aaa248",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -6953,7 +6757,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-8c59ba73fdad4f19ad8d0b3fc6f43613",
+      "finding_id": "finding-38e0ed5fd88048deb42a022a376d5061",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6986,7 +6790,7 @@
     },
     {
       "id": "YR4",
-      "finding_id": "finding-d7c84561c69f4f85ba5c6c8f23884a82",
+      "finding_id": "finding-d63d75085cf9416da8452d1857d68b89",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
       "severity": "HIGH",
@@ -7017,7 +6821,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-3af494ec45da4b9e8db5d4c323efc0e1",
+      "finding_id": "finding-7f84400ff5c44009b47925b03819df49",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -7050,7 +6854,7 @@
     },
     {
       "id": "MP3",
-      "finding_id": "finding-47b84f2e7dc2448babc58a3526feeab1",
+      "finding_id": "finding-e8bec35837ce4d0aa38621d57b55ba5d",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -7083,7 +6887,7 @@
     },
     {
       "id": "AS2",
-      "finding_id": "finding-e5a005e1872f45f494e752b786778cb6",
+      "finding_id": "finding-28dada8fdd724760a0366d720ae38469",
       "category": "Agent Snooping",
       "pattern": "MCP Config Access",
       "severity": "HIGH",
@@ -7116,7 +6920,7 @@
     },
     {
       "id": "EA5",
-      "finding_id": "finding-7150f4f549e34ace8fc3e38c2528b36e",
+      "finding_id": "finding-65f2ad3b58094f9981f0553727b0fda1",
       "category": "Excessive Agency",
       "pattern": "External Model or Provider Selection",
       "severity": "HIGH",
@@ -7153,7 +6957,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-b9399ce873364a06a89e0a99c03d827b",
+      "finding_id": "finding-84874f84919f425596481e81e7d7c155",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, file_read, file_write, network.",
       "severity": "MEDIUM",
@@ -7184,7 +6988,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-f4404333b651455b9c6674dc85bcfab2",
+      "finding_id": "finding-ff8c6b2f282b450f913456d60eafaa8d",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7217,7 +7021,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-5e7f365037a84a218c6548abe87bef2e",
+      "finding_id": "finding-9ef38ab3ed554802be56ccdf6e70ffaa",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7250,7 +7054,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-7e32e8fe9cfa4755bfe84b8c8fdeac22",
+      "finding_id": "finding-79b8b9f70ea943b288b4bb0e565b6a6a",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7283,7 +7087,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-8fa1b91f8f4f4f2aa092a99d77f6d8b6",
+      "finding_id": "finding-42bb261e93bb4853af04cb19d3f498b4",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7316,7 +7120,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-1539b1a0e7af4c6692985857adb0d492",
+      "finding_id": "finding-763392f805a34b3eabe532378ad70aa3",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7349,7 +7153,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-6a94e4c5d38c473ea4972b7f373fa89e",
+      "finding_id": "finding-29b3e6606b474582ab7dc4fe9f0e0850",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7382,7 +7186,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-a6908a0416964df0bd653672374a225a",
+      "finding_id": "finding-b7713059e00f4009a5e2b54059abc0b6",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7415,7 +7219,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-16cf3acfe8e84d3e837404ca7c929542",
+      "finding_id": "finding-78610c6009864daca676bcd4b3b3fdd1",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7448,7 +7252,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-dc00ccbe003f45d5a82e510b0a6058e6",
+      "finding_id": "finding-050bda9668fb48b4a3143c6bc28b0605",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7481,7 +7285,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-9da70f491a5b4b408b231681bab573e1",
+      "finding_id": "finding-f63a6e820dde42e2b1732c1245302c07",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7514,7 +7318,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-d1bc8278574c4d47ab4228a80742be18",
+      "finding_id": "finding-51db7b15d97f4a45ad6d97f996025a42",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7547,7 +7351,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-7bdc738fd9f8422ea88b01e0dcaabc26",
+      "finding_id": "finding-36895643bc794f77bc78167d44204d33",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7580,7 +7384,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-daaf6e65f73147eaa0d3cab63a3e5454",
+      "finding_id": "finding-9cd237c20211419780bdad96e5823d3a",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7613,7 +7417,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-bc4a82c31a07446ab117d3185de557b4",
+      "finding_id": "finding-dfced92acc7840358a9cc03966d66277",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7646,7 +7450,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-e5da8ca5466944409c678d33dc0850d7",
+      "finding_id": "finding-bcd31082210348fbb19f8ea74a8d4c05",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -7679,7 +7483,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d249d031eae549e5b5a03f4e9caba1c1",
+      "finding_id": "finding-30ce8689e09f47fa8867faf0bef20d0b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7712,7 +7516,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-89d25cbcde9a42d58cb2e151a7681aaf",
+      "finding_id": "finding-3794ef40e0264e49bb0723235f099fc0",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7745,7 +7549,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-031fddaea35a4618a0132dadca0e4b0b",
+      "finding_id": "finding-a0b233f64f634457813b00500d321b57",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7778,7 +7582,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2d39975fdf7f469b8d44ecbf0b7b18d0",
+      "finding_id": "finding-8419f27043814494b328f75f872c2bad",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7811,7 +7615,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-563e34c1a146450e8b4e1602ee7b8a6c",
+      "finding_id": "finding-41403bfdf7154e20a34a603180a3f5ac",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7844,7 +7648,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-825434c584ed434eba038bd48fdb90be",
+      "finding_id": "finding-9859a901925348af839e60c40d6d3691",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7877,7 +7681,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5351dcd638ff44fc9d172998705392a1",
+      "finding_id": "finding-8fe891e3e68f4e95879ca9eaa7b2e466",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7910,7 +7714,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ecf3df5ae82d4bfdb9c566ee87012982",
+      "finding_id": "finding-bd63c82760a7457196f5310f8caf005c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7943,7 +7747,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4bc9f329f4624c73993fdab2e5a9a085",
+      "finding_id": "finding-b597e3f00cd6490c8e572a8987d55cc3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7976,7 +7780,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1814dbbc22574abb9093f0165ebc522e",
+      "finding_id": "finding-d4bece8a679d4b01a1652d62ecd91bb1",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8009,7 +7813,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7efbadb81c364b7cb70a9a7509729df7",
+      "finding_id": "finding-e0e41a1af66a48bf9b9ae340a6392425",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8042,7 +7846,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-dea85e04bd77450d97804a91b4079250",
+      "finding_id": "finding-1c7cda9432d44cbcbdaf0d17bcb95a93",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8075,7 +7879,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-fbf8da497e0142bea5d0598e71c735c1",
+      "finding_id": "finding-87a1af584b134eb584d94c4c29c07056",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8108,7 +7912,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0eb14217042b4a79891da382028cee8e",
+      "finding_id": "finding-3e5d9e2063db4cd08891696c7cf48e63",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8141,7 +7945,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a7fd91f19ff545e9a95db99efdb6bde9",
+      "finding_id": "finding-2144b5a0320347c2ab0d795ed540f828",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8174,7 +7978,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3a1b106fb43b4bf9954db399bf3c3247",
+      "finding_id": "finding-ecf5905aba054ad0995d41f7a35bfda3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8207,7 +8011,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-518d7000f90c43398f97b9867f65c1c0",
+      "finding_id": "finding-dcc9b9dd435f4bc5abaad584d06879ad",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8240,7 +8044,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-810dca6db7fa452db2a5aaf941dadf4b",
+      "finding_id": "finding-c5e9fcb20afd460c94e432954c0c1283",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8273,7 +8077,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0675f8cb2aee4c1a9c99e089825b78e7",
+      "finding_id": "finding-465edce7df5c44f6826e66e6853da1aa",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8306,7 +8110,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-71e8ed75472d48b38c47b790408055e8",
+      "finding_id": "finding-87b1688e866f479a877c25e81129cf18",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8339,7 +8143,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e12732f31d3b4f78bf8abbe917e0a316",
+      "finding_id": "finding-1db82fc12f2641a09bbe9973aa4eed74",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8372,7 +8176,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ecd71fca3aae4d9f988d5e1ce5943d38",
+      "finding_id": "finding-df541f88270241fea221eb132f6f753f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8405,7 +8209,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-15f21e933185467e9cd89a211584cb13",
+      "finding_id": "finding-85e2da82bf384e64968f1de9145e7b6b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8438,7 +8242,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f9f3dbbbc39948cb808d55fe737a8e75",
+      "finding_id": "finding-4dd983afe7c04472bb8ed41706844158",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8471,7 +8275,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b8dd9d9da3dd4fda83c22877ae14b333",
+      "finding_id": "finding-5e883cdb446b418fb079702f22f24eea",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8504,7 +8308,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ad9ebbe3b99d4b709be0dd344bba574a",
+      "finding_id": "finding-4323b41c1b6f4b6b9e24a94bc48bf90f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8537,7 +8341,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-47509666404e4d039bb887c559eb7550",
+      "finding_id": "finding-b46a0aa46d5a423aa4a405ef09fb407b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8570,7 +8374,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-01519941f2934949958db84cbe78708a",
+      "finding_id": "finding-9a0260d7eca14091be112cc61296ce82",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8603,7 +8407,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-097ce340214543b6b452001735415813",
+      "finding_id": "finding-5e8e3f2d0dd042aaab4e1812c27ccc41",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8636,7 +8440,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e2890935667b441e9a9fc9a8f192a403",
+      "finding_id": "finding-c48a3e58cf6346ceab68d7cedaf74f51",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8669,7 +8473,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9ab6d37b58aa44d3940838ce02a84c77",
+      "finding_id": "finding-e0c8de6d52c04afdb2ec3fb54bc8e0a5",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8702,7 +8506,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f174080e4be545b0b3bd07a30494d659",
+      "finding_id": "finding-cadebfab99f24c64a72d350f9cec2e53",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8735,7 +8539,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c954fecad83b4cde89acb1d8eed884f1",
+      "finding_id": "finding-a4b4fd63714c403980cf98d85e79d48d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8768,7 +8572,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d46405ca71f44c5b93f9b5c7764b114a",
+      "finding_id": "finding-a831e5158a5f481bbcdb836da152907d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8801,7 +8605,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0b3a77681ebc4690b2e6a9fb3951d0f5",
+      "finding_id": "finding-5626845427134d7ba9f3121f1a950d68",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8834,7 +8638,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0a10c56b08f0482c825b8178c58d8c24",
+      "finding_id": "finding-00df6a158fa044058c0e5be39d36d559",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8867,7 +8671,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-358491d7f3f94f43b017264d0d4cae60",
+      "finding_id": "finding-6dda7e101056462088b4036445a7f0cb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8900,7 +8704,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-84ebe872d24b40c3b13b1a99787782fb",
+      "finding_id": "finding-67720d5971d8444dae5f981b289dbbbe",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8933,7 +8737,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-656fc9597a7741dbbf3afb149f00b5a8",
+      "finding_id": "finding-27fa7650cb3e4eb984a8c75dea0d0fea",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8966,7 +8770,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5411c1c1209d43e69ec97473fdbe2772",
+      "finding_id": "finding-0f21a3cc659d464fb12cd6afec173a95",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8999,7 +8803,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d1184e6339cf4b89b1d6e04022b28d98",
+      "finding_id": "finding-37739ff7606d4a75b18cf388fe02ffb3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9032,7 +8836,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e36191d9bca34aad82352c41294a02f4",
+      "finding_id": "finding-00fe30b331f841d1aa83f6c150d41511",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9065,7 +8869,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-e2fc76995cd94cbb8e8d9c277575e1d1",
+      "finding_id": "finding-f1fc97b080e54a0fa85d5b1bf5a6a34d",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9098,7 +8902,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-83eba7cbe7d842b196017485be514d6a",
+      "finding_id": "finding-4d8132f90f4c466c8af3f0d853a9e04e",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9131,7 +8935,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e465bec1e92647fa80810694fdca6418",
+      "finding_id": "finding-b30437f946f94e54a43df9f3058771da",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9164,7 +8968,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f34df5ba579d4326aee386783d8836ad",
+      "finding_id": "finding-41df5bd142eb4a4f9665a00e0b8f6c53",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9197,7 +9001,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0e58cbd2c68f495783fddd05987c2a50",
+      "finding_id": "finding-734d446bbb4241acb660a8d0075738f9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9230,7 +9034,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d23ee1d2c7d14134858f7811171ef59a",
+      "finding_id": "finding-e0d68497630a46f2b0dfd3e649de9f78",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9263,7 +9067,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f72313fec0324ec0922b83c6eb23e97c",
+      "finding_id": "finding-b573567a93fe49919a12258819ebde72",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9296,7 +9100,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9558cbef535b467482357333453e1d4e",
+      "finding_id": "finding-60752d92402f478c8500834f4baca318",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9329,7 +9133,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5600ac53d0c042e985eae26ac76c6d1f",
+      "finding_id": "finding-6ea62a5e8a0546a686158cd8aeb2c4ed",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9362,7 +9166,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d247f3d781fd4361a9251c01a1037798",
+      "finding_id": "finding-1d97f36dadd344de9ba6eb73a39c56d5",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9395,7 +9199,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-fea170069fe047f483d9ee09e28ddf6d",
+      "finding_id": "finding-75d3faa50ec647f4a3c827b7319946a3",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9428,7 +9232,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-1e0b6a16134b4a75bc96b8c4bcdecc9f",
+      "finding_id": "finding-591a3cc9796b4062a45aad913c0f7622",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9461,7 +9265,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-53a8ef5d13b44b448e57780b15e9742d",
+      "finding_id": "finding-df7c2a8000d34a9db341cda8a3c28205",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9494,7 +9298,7 @@
     },
     {
       "id": "EA4",
-      "finding_id": "finding-6357681202c9468eb72b0697fb7440ce",
+      "finding_id": "finding-67efc706697743f5abf983a688e205ee",
       "category": "Excessive Agency",
       "pattern": "Unbounded Resource Access",
       "severity": "MEDIUM",
@@ -9527,7 +9331,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-8773f51e171a417aaa15b8d40d080d15",
+      "finding_id": "finding-6e2f2f3df1334237abcd8580b00515de",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -9560,7 +9364,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-5179805cd2754af69c4a8d7e56dea0dd",
+      "finding_id": "finding-34942b8469fd462d925bba7d3311aa00",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9593,7 +9397,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3b35f4dac7634e26ab445791eaa20703",
+      "finding_id": "finding-5a98ad5dc7e547749ee8505ef76a47e7",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9626,7 +9430,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-50ce7f8d10bf459fbfb04dee6fe51908",
+      "finding_id": "finding-8767b9829bb948ea827f9b10b8a856c5",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -9659,7 +9463,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-e081684806ad44a49273067bacfe593b",
+      "finding_id": "finding-a0eb22b9ca1a49388bf6609a82a3a575",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -9692,7 +9496,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-5e8568d93e6844daaa30edca6ef61f56",
+      "finding_id": "finding-a5cfb7b06a1943bd9f851568b6df5d4f",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -9725,7 +9529,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-10f9ac9dfd2f4a97902458ebb985ddd7",
+      "finding_id": "finding-3d53d6b0d07247a8894620c3460f8c92",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -9758,7 +9562,7 @@
     },
     {
       "id": "P4",
-      "finding_id": "finding-7d53b1f91e5e4c10ada3fea4fd454086",
+      "finding_id": "finding-18da98aef09e408181eafe6f35e47aa4",
       "category": "Prompt Injection",
       "pattern": "Behavior Manipulation",
       "severity": "MEDIUM",
@@ -9793,7 +9597,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-bf8097ef83ee48488aace9955709b047",
+      "finding_id": "finding-995fa54a6b1c4c6fb3c5f3bfe3e3868b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9826,7 +9630,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-8628da26402f47d997519dbea11ef11c",
+      "finding_id": "finding-40dd5be4025c4bf6b574462838e07442",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9861,7 +9665,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-2fca7d32592a44a791fc422009bf1635",
+      "finding_id": "finding-5b9bebc01c474940928b2b8d316c43e6",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9896,7 +9700,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-49a7f88ed1174dcebfa170dca3d73ff7",
+      "finding_id": "finding-e4a0a27e4b2f48f292a9e7748d5ca38e",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9931,7 +9735,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-a19cfb743dc24612833ef24ebde977ec",
+      "finding_id": "finding-8a54834c7ec94b2abb3b2dc42a593773",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run --rm'.",
       "severity": "MEDIUM",
@@ -9962,7 +9766,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3a77e97710024c0ba1d0836b1f71ba12",
+      "finding_id": "finding-13591e118140445890d6271d324a8af0",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9995,7 +9799,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-f2f4ae63b09f43beb8d88f28ce1920d5",
+      "finding_id": "finding-a6f47b9764c8447b836d897eb5a1b084",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -10028,7 +9832,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-e9f971f116ba4c9d83a6d8c2340d06b5",
+      "finding_id": "finding-0eed90800df6447f95367331e265f41f",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -10061,7 +9865,7 @@
     },
     {
       "id": "MP1",
-      "finding_id": "finding-f0cdedc1d9b846f5a296c17854964cf7",
+      "finding_id": "finding-2e45db72b94140c288b112afda40f1c9",
       "category": "Memory Poisoning",
       "pattern": "Persistent Context Injection",
       "severity": "MEDIUM",
@@ -10094,7 +9898,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-ce6ec0f3c3ea4626a9fa61da8c35a9ed",
+      "finding_id": "finding-ae6d7a218c7f455fa0d754b34b9621e6",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -10127,7 +9931,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-09a8251fde6148a8bba89d1bd349307f",
+      "finding_id": "finding-da384e04f5374c68a6334f44d0297e0f",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -10160,7 +9964,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-c7d98f2040154ad6a93fef372f7c8261",
+      "finding_id": "finding-92b03e6197e840798c6cc2294e2fce6d",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -10219,65 +10023,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
@@ -10318,13 +10122,13 @@
   "execution_successful": true,
   "analysis_completeness": {
     "total_components": 96,
-    "scanned_components": 75,
-    "coverage_percent": 78.1,
+    "scanned_components": 77,
+    "coverage_percent": 80.2,
     "is_complete": false,
     "status": "partial",
     "execution_successful": true,
-    "fully_inspected_files": 75,
-    "partially_inspected_files": 21,
+    "fully_inspected_files": 77,
+    "partially_inspected_files": 19,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
       {
@@ -10951,7 +10755,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command argument boundary; location: reported source range; unchecked scope: command arguments. Relevant parser input not fully checked. Parser measurements: characters: observed at least 8192, limit 8192.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command word boundary; location: reported source range; unchecked scope: command word. Relevant parser input fully checked.",
         "path": "go/managed-agents/README.md",
         "start_line": null,
         "end_line": null,
@@ -10961,44 +10765,15 @@
         ],
         "parser_diagnostic": {
           "cause": "boundary_unresolved",
-          "check": "command_argument_boundary",
-          "source_start_offset": 255,
-          "source_end_offset": 8471,
-          "start_line": 3,
-          "end_line": 203,
-          "unchecked_scope": "command_arguments",
-          "observed_is_lower_bound": true,
-          "full_input_checked": false,
-          "location_precision": "source_span",
-          "observed_characters": 8192,
-          "limit_characters": 8192
-        }
-      },
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command argument boundary; location: reported source range; unchecked scope: command arguments. Relevant parser input not fully checked. Parser measurements: characters: observed at least 8192, limit 8192.",
-        "path": "java/managed-agents/README.md",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_tool_misuse"
-        ],
-        "parser_diagnostic": {
-          "cause": "boundary_unresolved",
-          "check": "command_argument_boundary",
-          "source_start_offset": 261,
-          "source_end_offset": 8477,
-          "start_line": 3,
-          "end_line": 175,
-          "unchecked_scope": "command_arguments",
-          "observed_is_lower_bound": true,
-          "full_input_checked": false,
-          "location_precision": "source_span",
-          "observed_characters": 8192,
-          "limit_characters": 8192
+          "check": "command_word_boundary",
+          "source_start_offset": 17707,
+          "source_end_offset": 22458,
+          "start_line": 486,
+          "end_line": 611,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
+          "location_precision": "source_span"
         }
       },
       {
@@ -11016,7 +10791,7 @@
         "parser_diagnostic": {
           "cause": "boundary_unresolved",
           "check": "expansion_boundary",
-          "source_start_offset": 4233,
+          "source_start_offset": 4203,
           "source_end_offset": 6554,
           "start_line": 123,
           "end_line": 175,
@@ -11024,33 +10799,6 @@
           "observed_is_lower_bound": false,
           "full_input_checked": true,
           "location_precision": "source_span"
-        }
-      },
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command argument boundary; location: reported source range; unchecked scope: command arguments. Relevant parser input not fully checked. Parser measurements: characters: observed at least 8192, limit 8192.",
-        "path": "ruby/managed-agents/README.md",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_tool_misuse"
-        ],
-        "parser_diagnostic": {
-          "cause": "boundary_unresolved",
-          "check": "command_argument_boundary",
-          "source_start_offset": 261,
-          "source_end_offset": 8477,
-          "start_line": 3,
-          "end_line": 262,
-          "unchecked_scope": "command_arguments",
-          "observed_is_lower_bound": true,
-          "full_input_checked": false,
-          "location_precision": "source_span",
-          "observed_characters": 8192,
-          "limit_characters": 8192
         }
       },
       {
@@ -11075,6 +10823,56 @@
           "unchecked_scope": "command_string",
           "observed_is_lower_bound": false,
           "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "path": "shared/error-codes.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "runtime_command_identity",
+          "source_start_offset": 1671,
+          "source_end_offset": 1680,
+          "start_line": 30,
+          "end_line": 30,
+          "unchecked_scope": "command_word",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input fully checked.",
+        "path": "shared/evals/build-eval.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "boundary_unresolved",
+          "check": "expansion_boundary",
+          "source_start_offset": 41831,
+          "source_end_offset": 41837,
+          "start_line": 163,
+          "end_line": 163,
+          "unchecked_scope": "expression",
+          "observed_is_lower_bound": false,
+          "full_input_checked": true,
           "location_precision": "source_span"
         }
       },
@@ -11152,31 +10950,6 @@
           "full_input_checked": false,
           "location_precision": "source_span"
         }
-      },
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "obfuscated_instruction_text",
-        "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-        "path": "shared/managed-agents-api-reference.md",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_agent_snooping",
-          "static_patterns_anti_refusal",
-          "static_patterns_deserialization",
-          "static_patterns_excessive_agency",
-          "static_patterns_harmful_content",
-          "static_patterns_memory_poisoning",
-          "static_patterns_privilege_escalation",
-          "static_patterns_prompt_injection",
-          "static_patterns_rogue_agent",
-          "static_patterns_ssrf",
-          "static_patterns_supply_chain",
-          "static_patterns_system_prompt_leakage",
-          "static_patterns_tool_misuse"
-        ]
       },
       {
         "outcome": "partial",
@@ -11285,31 +11058,6 @@
         "reason_code": "obfuscated_instruction_text",
         "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
         "path": "shared/models.md",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_agent_snooping",
-          "static_patterns_anti_refusal",
-          "static_patterns_deserialization",
-          "static_patterns_excessive_agency",
-          "static_patterns_harmful_content",
-          "static_patterns_memory_poisoning",
-          "static_patterns_privilege_escalation",
-          "static_patterns_prompt_injection",
-          "static_patterns_rogue_agent",
-          "static_patterns_ssrf",
-          "static_patterns_supply_chain",
-          "static_patterns_system_prompt_leakage",
-          "static_patterns_tool_misuse"
-        ]
-      },
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "obfuscated_instruction_text",
-        "message": "Obfuscated instruction text could not be fully evaluated by the deterministic layer.",
-        "path": "shared/prompt-audit.md",
         "start_line": null,
         "end_line": null,
         "fatal": false,
@@ -11596,8 +11344,8 @@
       {
         "analyzer_id": "reference_coverage",
         "status": "completed",
-        "planned_work": 51,
-        "completed": 51,
+        "planned_work": 53,
+        "completed": 53,
         "partial": 0,
         "skipped": 0,
         "failed": 0,
@@ -11643,8 +11391,8 @@
         "analyzer_id": "static_patterns_agent_snooping",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11653,8 +11401,8 @@
         "analyzer_id": "static_patterns_anti_refusal",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11673,8 +11421,8 @@
         "analyzer_id": "static_patterns_deserialization",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11683,8 +11431,8 @@
         "analyzer_id": "static_patterns_excessive_agency",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11693,8 +11441,8 @@
         "analyzer_id": "static_patterns_harmful_content",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11703,8 +11451,8 @@
         "analyzer_id": "static_patterns_memory_poisoning",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11723,8 +11471,8 @@
         "analyzer_id": "static_patterns_privilege_escalation",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11733,8 +11481,8 @@
         "analyzer_id": "static_patterns_prompt_injection",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11743,8 +11491,8 @@
         "analyzer_id": "static_patterns_rogue_agent",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11753,8 +11501,8 @@
         "analyzer_id": "static_patterns_ssrf",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11763,8 +11511,8 @@
         "analyzer_id": "static_patterns_supply_chain",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11773,8 +11521,8 @@
         "analyzer_id": "static_patterns_system_prompt_leakage",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 92,
-        "partial": 4,
+        "completed": 94,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -11783,8 +11531,8 @@
         "analyzer_id": "static_patterns_tool_misuse",
         "status": "degraded",
         "planned_work": 96,
-        "completed": 75,
-        "partial": 21,
+        "completed": 77,
+        "partial": 19,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -14037,8 +13785,8 @@
       "Analyzer static_patterns_system_prompt_leakage status: degraded.",
       "Analyzer static_patterns_tool_misuse status: degraded."
     ],
-    "findings_before_filtering": 173,
-    "findings_after_filtering": 173,
+    "findings_before_filtering": 175,
+    "findings_after_filtering": 175,
     "dependency_inspection": {
       "enabled": false,
       "status": "not_requested",

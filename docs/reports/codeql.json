@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "codeql",
-    "source": "/tmp/uniscan-kxx37myl/repo/plugins/static-analysis/skills/codeql",
-    "scanned_at": "2026-11-08T09:46:59.413252+00:00"
+    "source": "/tmp/uniscan-uihlux4i/repo/plugins/static-analysis/skills/codeql",
+    "scanned_at": "2026-11-15T10:14:44.931627+00:00"
   },
   "risk_assessment": {
     "score": 100,
@@ -356,7 +356,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-30fa0c9af5454d7a8f7594b0caf15168",
+      "finding_id": "finding-1beba6d1ed6d4d45b49a1841297d2a5d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -402,7 +402,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-c6ad1df678b64d2596f754f1d3f5738f",
+      "finding_id": "finding-7042226fafe348ad81591db7aebec6eb",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -448,7 +448,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-bf2653bcfb2140709d7ad763882ffa84",
+      "finding_id": "finding-b7ecb67b95d3421f97aafe97fec7db13",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'env' detected in scripts/test_generation_scripts.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -479,7 +479,7 @@
     },
     {
       "id": "TM3",
-      "finding_id": "finding-e08bc69146274f0684d3bd89db4c3f23",
+      "finding_id": "finding-1defb26801514e8da376c98a03a7c265",
       "category": "Tool Misuse",
       "pattern": "Unsafe Defaults",
       "severity": "MEDIUM",
@@ -512,7 +512,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-64944ceb891541c78562b4d4cfcc2e0d",
+      "finding_id": "finding-dad474d45231488ea659c50bf05e5c2b",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -547,7 +547,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-9e8153340d424daca32b38cbb0a6efe3",
+      "finding_id": "finding-9e6bda7a6646409e9aff861ddfce1098",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -582,7 +582,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-15e9d4c0c4e34e318968a91839102cea",
+      "finding_id": "finding-52dee8f4131543af8e4c6f251088eb82",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -617,7 +617,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-89645c6a77224ce7b24fe7925313ba28",
+      "finding_id": "finding-d1ba09c1f82f470a9aa434bc8b017ed1",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -652,7 +652,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-e17da2a0a88c4588a815386b756c3db2",
+      "finding_id": "finding-38b6ff58808543288cdbd88d4f47576e",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -687,7 +687,7 @@
     },
     {
       "id": "TT2",
-      "finding_id": "finding-e8a48b4b0b5d4fa9acc9c629a2a96d6d",
+      "finding_id": "finding-cfcbbd3625664627b7ba4055d3061f67",
       "category": "Data Flow",
       "pattern": "Tainted flow: 'env' from os.environ (line 186, credential/environment) \u2192 subprocess.run (code execution)",
       "severity": "MEDIUM",
@@ -722,7 +722,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-78e8d435fec242058416b668a1177130",
+      "finding_id": "finding-ce10d32e7f524ca795cfd4c4b2723180",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -757,7 +757,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-2703df2a21a64aaaa422e519d315cf9c",
+      "finding_id": "finding-95a0e67a3a8c476480a3afc80006cc54",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -792,7 +792,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-33a68acbbc484265a6466dc1eb159235",
+      "finding_id": "finding-2624a36229fb4aca9fdee80036543b0f",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -825,7 +825,7 @@
     },
     {
       "id": "AST6",
-      "finding_id": "finding-c18b0a0e167544ecb16cb993009d1875",
+      "finding_id": "finding-0d723e2bca7d490aa61b19d0470ecc8e",
       "category": "Dangerous Code Execution",
       "pattern": "compile() call detected",
       "severity": "MEDIUM",
@@ -860,7 +860,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-94be4462aebe4bdda83fb3d5837bc9a2",
+      "finding_id": "finding-3aa52eb0328a4ba4a005810df9678f3c",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -921,65 +921,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }

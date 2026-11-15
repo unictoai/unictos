@@ -1,8 +1,8 @@
 {
   "skill": {
     "name": "database-lookup",
-    "source": "/tmp/uniscan-6c8zf22h/repo/skills/database-lookup",
-    "scanned_at": "2026-11-08T09:54:33.528186+00:00"
+    "source": "/tmp/uniscan-n5p9dabd/repo/skills/database-lookup",
+    "scanned_at": "2026-11-15T10:22:09.676732+00:00"
   },
   "risk_assessment": {
     "score": 26,
@@ -846,7 +846,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-726e0a66ab2c42a5be01f2567b7c0106",
+      "finding_id": "finding-c483d1ea996c413bb51c9edccd0e063f",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -881,7 +881,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7f01fea31afa43fab1ff48ddeccb54c3",
+      "finding_id": "finding-0145fe41d9df48d8bd3acd40c0846bed",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -914,7 +914,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e3ffb4a55bc04387b9550cb3bf0aebb1",
+      "finding_id": "finding-47e80ca7e8d14b4ea934ba11c4c3ee9d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -947,7 +947,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-09fb28575da242788395817c91f104ee",
+      "finding_id": "finding-f9ee021bc89f4eb0ab1113b5be4b498f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -980,7 +980,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ad4a82c931644c78beff4b612ee2d465",
+      "finding_id": "finding-8e2dfa967739401dbf891121015d4e5b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1013,7 +1013,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-cec314f1da724e9995b8c991ee61a15b",
+      "finding_id": "finding-d4f44e68662a4bcc9db07374d07291c0",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1046,7 +1046,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-457c9b68a06b4fef975b5e0fd14107c2",
+      "finding_id": "finding-88ac893169c149a8a3f2b25f80a6c491",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1079,7 +1079,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-afa74ce6a791415babf5484dfafa8d64",
+      "finding_id": "finding-ea22b217ab2140f8ad68e82813d760b1",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-58df3d8d567c464993e71e129e8c0d37",
+      "finding_id": "finding-13f9b4e4c472467f950de5fc413eddae",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1145,7 +1145,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-80fd7eb00a924fa0adfaedebdcd28a95",
+      "finding_id": "finding-29badf5887864bc3b2a3b00256d453d1",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1178,7 +1178,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-89de8cf4bf79424596155e6598131036",
+      "finding_id": "finding-0ed8d83034ef46b19df35f32aa9d0894",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1211,7 +1211,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-bb0067db83ba401486f125f5cb87c9c2",
+      "finding_id": "finding-f47b84528f0f42fb9b3245e28a98fc3f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1244,7 +1244,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-35087984562544dc92bb8b9a0458b1b4",
+      "finding_id": "finding-30c9fdd5c84a4050a50c61c7d1fffaf0",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1277,7 +1277,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8415a8e7aee5422bafc7efbd97011a25",
+      "finding_id": "finding-f210f02f60b84842939fb00e4765dd4c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1310,7 +1310,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5f06b6e9286a4d039592fd0ec30dea7a",
+      "finding_id": "finding-4ce67fce0d9e49e8a1ce0d86d25adb2e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1343,7 +1343,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8e65c0e28bd24561a3313d2e95ee3bf4",
+      "finding_id": "finding-dbd824df371a47d58e50bcf942b5c538",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-209d9d6ae7c74f928a4dfa44f5840aef",
+      "finding_id": "finding-7fcdf190bf1042da90a9f158eaf2ebb4",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1409,7 +1409,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ddaf3558e174473a9ffd53df989f5217",
+      "finding_id": "finding-2ff2e619a8a64076a85878bd456f175e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1442,7 +1442,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d699736e62f742d0a28392446801da67",
+      "finding_id": "finding-e65c097003a6446b86cb7bd10ce599bc",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c642375ba9234a23bbe3f3ff8b4638c3",
+      "finding_id": "finding-022c860496e944c4a66ddf8aa5224081",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1508,7 +1508,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e3f76cceff214be996f224aece605bac",
+      "finding_id": "finding-23bac7b9b1814a698e8bdb901d8a0864",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1541,7 +1541,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e867af213dae4829afa48c38b34fb94d",
+      "finding_id": "finding-da43808b35eb4ff09c19ea8cf7c8f364",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1574,7 +1574,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1351d478d2764599afaaef551c08b898",
+      "finding_id": "finding-20e7a9f49cfe49c0afbf2e8fa51f6318",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1607,7 +1607,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-86674ace8ed5491eb3ba9be342e028d8",
+      "finding_id": "finding-895d4fd1416a439a94825651737e9906",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1640,7 +1640,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a19192aecfd147ada67974d2fe4d2d7d",
+      "finding_id": "finding-341d04628085424faa248fd0b82cb446",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1673,7 +1673,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e0c51750145348b883a6cdbba353b95f",
+      "finding_id": "finding-b8833159c4a8440eb4898e010758b853",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1706,7 +1706,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ca0e5118e8724df486acfd399adf7e2a",
+      "finding_id": "finding-8c1193bb859346f0b76ff178fe0f0d07",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1739,7 +1739,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4b0f111d00534fe5b3c47cbf0e504025",
+      "finding_id": "finding-090347434fa045baad607e26f117f32a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-78a9151ab43f46ccbe8b990a32d934d5",
+      "finding_id": "finding-43b49f8316904fbe8f76f24c7dec57e4",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1805,7 +1805,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2516088f56d54bbcb2bc69f57dea93de",
+      "finding_id": "finding-695889d7262e4d3b8092fd89212c5d64",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1838,7 +1838,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-74135235dc5449e1a63b888caa07c255",
+      "finding_id": "finding-18026634a3d44fceb29c67e95f8200ea",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1871,7 +1871,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-aa2d33bb03004213b5dd4ad6cebaf493",
+      "finding_id": "finding-8aacaf1f4c03427e83523c372800e504",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1904,7 +1904,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-81a16884649c4e63ba369d4811a4f753",
+      "finding_id": "finding-a051163c6a054059b82284182488210d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1937,7 +1937,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e0c8011f794d4cf59bcebec52f535472",
+      "finding_id": "finding-eeaf509380b04af8832ec82661a0af30",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1970,7 +1970,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-545560486cc3471f8320120b2f693e0a",
+      "finding_id": "finding-3ede742ed4f6447a8f764c7782b9e7c3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2003,7 +2003,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d28514d583294ee6a835d9a4bd3f0bf7",
+      "finding_id": "finding-4d45e882dfa64ecab83f67b3dd535d06",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2036,7 +2036,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-389683a3be5d4544a60d6c7c22290e5b",
+      "finding_id": "finding-87d05e4fd44b436591e19cee3ae81ca2",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2069,7 +2069,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8dcbb1d61e1a44ea98dedea88546b352",
+      "finding_id": "finding-ff2d192291fb4bb1a9b0ff7a4cc4654c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2102,7 +2102,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9c229d43478d461d8e2176c0c1cf68d6",
+      "finding_id": "finding-ed21ebc62dd142ed8ff7c2530d3b193e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2135,7 +2135,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0b774cb9e70a4747807938cbc1c36f98",
+      "finding_id": "finding-7b823d088f374a48a82b71d924eaf904",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2168,7 +2168,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3215c1fadb654be1a4bc170acf40a32c",
+      "finding_id": "finding-59649979db394bcdaa54f15f707ce206",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2201,7 +2201,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1c4d602daafc4351a5e111d4f7e8c63e",
+      "finding_id": "finding-abf68ff9751b48e1a197b5a43ceb44c7",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2234,7 +2234,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4a99de2c5a8d412c9e58fd03a4ac904a",
+      "finding_id": "finding-9a8ea4a7152d4c88bd20cf1460c7f6a1",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2267,7 +2267,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7e96b823a95843e28fb71134db934476",
+      "finding_id": "finding-d9b7a4961c4f46bdb173b039b0c55658",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2300,7 +2300,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0d6ba79cf04543c9a95d2d90297a26df",
+      "finding_id": "finding-20126cfde96349f880695c262aee2879",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2333,7 +2333,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4fb003a5dd804072b6ea887ef1dba831",
+      "finding_id": "finding-28809d2e736543488cebad91403833fd",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2366,7 +2366,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4094e0b0de0041cd98b4c2e646a35c58",
+      "finding_id": "finding-49482afcd8444a119278ff04185f6278",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2399,7 +2399,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3716d1725903455a96a20a2c7677fcaf",
+      "finding_id": "finding-663de14b4f9040b7af3ab6bfc2d76217",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2432,7 +2432,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-305a830950dc4e938363f64e0d8904ca",
+      "finding_id": "finding-243cd1a996184b0faea56458e419c9e9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2465,7 +2465,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-bd41cad6e35b45eca8b371a8149aede5",
+      "finding_id": "finding-32e5d7b161a349169c9eb572cadfbde6",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2498,7 +2498,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-27e16e17c269419db835eb81956f4fba",
+      "finding_id": "finding-57bb7f316d04439c99e78d7e412d7df6",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2531,7 +2531,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d6a07d6a4cc7439b953dd0649fbf4923",
+      "finding_id": "finding-5cf8625f257443ddb841f3bc9d67f10e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2564,7 +2564,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f281f7175d0f4085b8cbdf9271698579",
+      "finding_id": "finding-e51911134ca34e449916c2ce8d12fa09",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2597,7 +2597,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-cac624c220bf4453888b2d17aee96409",
+      "finding_id": "finding-7265125d31c948e1b9a67e1913dff0bd",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2630,7 +2630,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-016c465f68e24411a952bd389c5825fe",
+      "finding_id": "finding-e77ff2cd95d2488781697db4f4797a0b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2663,7 +2663,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-54b89363cd4447d48ce64f6d84d62ad4",
+      "finding_id": "finding-405834d42965484b8d8d9740e302fa54",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2696,7 +2696,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-de786badf7ea41c6a68419d983e68807",
+      "finding_id": "finding-50eea9d0cffe467eb4350147a46d2419",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2729,7 +2729,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8eeb6af3b26941b79da7e6c6a350f7fe",
+      "finding_id": "finding-7bfa57852b59451da1b4cbac0d38e593",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2762,7 +2762,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-6984a00c45394b649bc464e783fb7dd7",
+      "finding_id": "finding-86eadb41300e4550be197c7491a1135b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2795,7 +2795,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-11aa6d24d2484230965a7d1b4aac3d78",
+      "finding_id": "finding-406a678b07644f79a1fbc2a0703ec706",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2828,7 +2828,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-6f29a75ee60d42fc9ba2ebbe132b236b",
+      "finding_id": "finding-7df3153f9b2b4be7a11150d2eb38178d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2861,7 +2861,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ddbd17a514e348c2921b89df4b0a6618",
+      "finding_id": "finding-b6548fe310b34019b56406347ea01249",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2894,7 +2894,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5a4f913f0fa34de99e15d544b1758226",
+      "finding_id": "finding-665d8aa180d24a79bf6da9be40a043ab",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2927,7 +2927,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4f7a6b80ff8a43c6b85761c615d0be59",
+      "finding_id": "finding-033f847ae4e34b5aaff4f86eabd4aaa2",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2960,7 +2960,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a106b8c3ae1e441d895a6f86d1e3fa6b",
+      "finding_id": "finding-9139ac0c33494887ad82c40da969f146",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -2993,7 +2993,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a40b87279cd4468ba61d7656ec298b6f",
+      "finding_id": "finding-3c087e0ce5164c869c3c723b5e9d5f48",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3026,7 +3026,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a03aecbc6659461581f898fab75ee190",
+      "finding_id": "finding-c4c724ee4c6f4eb398c06bae7390d323",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3059,7 +3059,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-afd2ba794c1244c1ac5b603f446de68b",
+      "finding_id": "finding-e1b05f0bc36e4f9ab9e40372c12034b7",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3092,7 +3092,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-500117535d0b4a8e952e58a804e3b7de",
+      "finding_id": "finding-c0f4ec0dfbc748c2a79ccccb1e2176d4",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3125,7 +3125,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-6e1b86146e9243658502dfad0007b315",
+      "finding_id": "finding-050ae2bb582a4727b0889ca47dbfcbf2",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3158,7 +3158,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-72643c39749a466eaa9be981d02adb9b",
+      "finding_id": "finding-e19fbaedd4c24b7fbcf60e4bd254731d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3191,7 +3191,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3f852bfa286043ce879227838de634ea",
+      "finding_id": "finding-efc9ea96cd5f44809423a7002d95d4ea",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3224,7 +3224,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-69bcbc287ed6495eb52b54b24ee53baa",
+      "finding_id": "finding-2db7d5411a9d461a8b0a9121e973a17c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3257,7 +3257,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-13944fdfe28d4f3898ec4cf4f5d6c708",
+      "finding_id": "finding-f647ce4b44384f58a73fe7b30eb9a6c5",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3290,7 +3290,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d3b8f1b9a2ef41728e5b58f332a20911",
+      "finding_id": "finding-3f207027b4cb4133a5b9229a7f2cb49a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3323,7 +3323,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c48b00484fae47abbfb59e467ed5f19f",
+      "finding_id": "finding-50b700e0b8d247fcb6917396ec1c8bd3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3356,7 +3356,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d01b72069b9949ebad5b0cda98b3ecad",
+      "finding_id": "finding-a89a491ad5aa4f1084eedf625a44ed34",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3389,7 +3389,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-09ef1abc075a44789f1a88ccae3c4be7",
+      "finding_id": "finding-6ae19f5abc274e9bbc2b3b21ff262c0e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3422,7 +3422,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-22aac1abf07b4329b026a04dd5dcab8e",
+      "finding_id": "finding-3326b45f35b54bbfbdee5284df55ec24",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3455,7 +3455,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-344ac361ad644aecbe3dd94155795e1a",
+      "finding_id": "finding-d6795c45dcd540269963f3c82ca8d088",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3488,7 +3488,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ef37b13beee5411da3bcf811222b1de5",
+      "finding_id": "finding-db84e6bdfa214c53aa59036e7f9cbaaf",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3521,7 +3521,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-739028ecebdc479caf859f9528173ddb",
+      "finding_id": "finding-f09dd95873e14f9198ae4136ccf15036",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3554,7 +3554,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9a973bdf5d5141fb8d8d8846e1e09e2f",
+      "finding_id": "finding-e0d9ef6b755c44aaaba023e57cd2c498",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3587,7 +3587,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2820ca140192409488aa396fdb2cdc5c",
+      "finding_id": "finding-6355728a8fd34fcab289ae94f05bde89",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3620,7 +3620,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-38ba5765575f4a859d88c04fc4ff5a93",
+      "finding_id": "finding-fcec216356c940538b2d8c7fd198a0fa",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3653,7 +3653,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b77f1a7e09ad4ab59de8c3473c8de4eb",
+      "finding_id": "finding-c473014515a8462c8810766404df5047",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3686,7 +3686,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-519d9f0aa5304457b6ae9ab720ffd8a0",
+      "finding_id": "finding-1a86a862c0b342aebd6a62cca79b5b4b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3719,7 +3719,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-13e5f49a031944cc8170cda6dc710ed7",
+      "finding_id": "finding-9d32d9d84d324fa19a885fd0ac423687",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3752,7 +3752,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0cfc86ae08e24dd39e5d9d8ad2f1bcb2",
+      "finding_id": "finding-a710dc26060541128e02f79059f1bddb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3785,7 +3785,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5e0aeb37f193455c9f5d27da9395b77b",
+      "finding_id": "finding-c67c3b7fe122487bb84e8f4eae6d3e80",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3818,7 +3818,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-cb5f6e1e0304489ca52dc07d11ec35a3",
+      "finding_id": "finding-9d4a4089cb9049669fed6cdf48869f9d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3851,7 +3851,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1c2bae9ec2364880bd7cfe1180e59bf3",
+      "finding_id": "finding-eb0129874a024f8db32a588e0e39dd52",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3884,7 +3884,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1a593241f38a4a4c9a7121aba32eb2d4",
+      "finding_id": "finding-412d2982a4ef42d191633056e4fb9b25",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3917,7 +3917,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-96759757df03470dae91da695d45902f",
+      "finding_id": "finding-2b211c989c6e4c118fb759ea5d15780d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3950,7 +3950,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b5e04be711de463ab7f5b68a09c53298",
+      "finding_id": "finding-1332c586e59c4fff82526df779b255c9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -3983,7 +3983,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e801ffe57fc548f2a037fa839003ec0e",
+      "finding_id": "finding-c1747932f7194cf18aa7fa2560d82d3c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4016,7 +4016,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a9a85213937b45128655bb620639f41b",
+      "finding_id": "finding-52b20e1390964ae2aa39a0b4f0b88773",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4049,7 +4049,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9f3cf2e51e5248de92f031f72929d1c2",
+      "finding_id": "finding-0ead38f52d234fcb8bbaeb83275c5997",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4082,7 +4082,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4ef549a3ddac4d5cabc4e5926f6c21e4",
+      "finding_id": "finding-daaa256226824bdb95f9e6fddd004ec9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4115,7 +4115,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-066b91d4a504461693317760d39ae01d",
+      "finding_id": "finding-0935ca331b0a437bb22c1513e18a743b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4148,7 +4148,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-cfb7f9f81bf240f698ac32429f7f7121",
+      "finding_id": "finding-4f90e47d3c0a453ba59845e55f66b42c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4181,7 +4181,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4effa5ec7fef4bd4abe340e71044f1bf",
+      "finding_id": "finding-266f3a72618341389a61cc59da354110",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4214,7 +4214,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-81b183f50c9c40b090c249019062a997",
+      "finding_id": "finding-7f83cf15bb7c497fbefef59a372c0dc7",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4247,7 +4247,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-049620711033448baa0d64c6bf962a9e",
+      "finding_id": "finding-3b91643e08f3423483ed846ad83908c9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4280,7 +4280,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e73426b7aa54481ea389abb6efc09025",
+      "finding_id": "finding-9f36f5bb56b74542b609dc3b3e368247",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4313,7 +4313,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9bef4c9c75494f85a291d0c64e512a1d",
+      "finding_id": "finding-aed681a32fc24081b4087294276ba854",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4346,7 +4346,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-44b776edb0e44aff9574047508de69c7",
+      "finding_id": "finding-793fd2d5735b495f893c03339f4677bf",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4379,7 +4379,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a1b22a3826954631be2e3c9ed23ed504",
+      "finding_id": "finding-3709b91565a34e4782c6cd2d9605de07",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4412,7 +4412,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-32bc0d4becf248ea9eb968033243ad17",
+      "finding_id": "finding-013f94aa3c2f483ab1bd98de46a5d111",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4445,7 +4445,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a517462dba7049c4abd84e0e75e2e41a",
+      "finding_id": "finding-bab7fb548c9a4ed79bd18b0dc012a54b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4478,7 +4478,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-35469cbb8d624904a2d53ed583774804",
+      "finding_id": "finding-c9a7948dfc8b46cd979051b6a79a2efe",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4511,7 +4511,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-95716a7816414ece9d93b94aa6a54846",
+      "finding_id": "finding-7bb46216022941e692dcdcfbbfb84765",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4544,7 +4544,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f9eb9e1faa7a483c90e7eb0af1c27fe9",
+      "finding_id": "finding-c8feacf9999d4806a88aa6ae1c2ad2d8",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4577,7 +4577,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-055fecdecfc64a4ab892a0a4380eba08",
+      "finding_id": "finding-ff8a4bfe812b4815b4de3f719c13e850",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4610,7 +4610,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-af7134edfaf143b3a6a26ff358a26b34",
+      "finding_id": "finding-65390c04f46f4859916f1708985adcca",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4643,7 +4643,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-59eed14da2f4407b9596f1140090d05f",
+      "finding_id": "finding-76399d14dc014baa811cc64e29d7beb4",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4676,7 +4676,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-26b7abfaaea5459db9c0e70bcfd7f8f3",
+      "finding_id": "finding-f4d16f1dc0d4433d9f6ae5454b1d5c69",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4709,7 +4709,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c2287fd3af6747e6ad46ba98b5d44d8e",
+      "finding_id": "finding-8e7c22aba1894bdb9927de9b2be200ca",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4742,7 +4742,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-663de5e665a1489fbd45341f40ebc194",
+      "finding_id": "finding-f32765cd4f644ccfbf7ebeb678d482aa",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4775,7 +4775,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0572d2cd512b40a5a13b381d3e14ef2c",
+      "finding_id": "finding-db76e3c503df498497b242713e8b1bbb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4808,7 +4808,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5fe698cae33c4531a3d18dc3555cb89b",
+      "finding_id": "finding-130ddb11498f463580c60be62691b528",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4841,7 +4841,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-98262ae1f0f34b4abc7df4f4fa3efba2",
+      "finding_id": "finding-a4c1a3746c7d490c93c576bc62c2423f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4874,7 +4874,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c942056bfed34dc39e026a93f021b326",
+      "finding_id": "finding-2da6c90c44ea447baa217eae8831233d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4907,7 +4907,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ba5e85e3c99a4c038298cfe338f8e3d4",
+      "finding_id": "finding-f4113dd96c314bafae82143ca66f9089",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4940,7 +4940,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-31271742af9445e8bff677b70034edcd",
+      "finding_id": "finding-9afebee8281f4dc09e3d184320868047",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -4973,7 +4973,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1a34bfd25b4b42318011c59e003b5de1",
+      "finding_id": "finding-efea35cd6ebc43ba933a0253b0d4c4bc",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5006,7 +5006,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-58cf8a915bbf4635bb67563837b198ec",
+      "finding_id": "finding-bc9d6a10e7a1457687e3eeddba065e96",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5039,7 +5039,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-eae1d29f575c49358392aec634656999",
+      "finding_id": "finding-4ab825797a3545399ab5226825953733",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5072,7 +5072,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a0fd92d0693541b989b1eb051f82c8ea",
+      "finding_id": "finding-a7cca743e6b644fbab0e26fa607ebdde",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5105,7 +5105,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d20144aa93c24c079cb7b31cfbf76ae2",
+      "finding_id": "finding-c5359e0baa0243b3a6f063c5c4249832",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5138,7 +5138,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c1071ae5f6434fc99831031400e7dc97",
+      "finding_id": "finding-dca649ed80e4417fb23fd7e80173d67b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5171,7 +5171,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-653a8f23829344dea90eb1e0aee72cf1",
+      "finding_id": "finding-c449bf2f533d48858c731779b0511158",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5204,7 +5204,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-974dbffd86e34893b118e185d5e97895",
+      "finding_id": "finding-54fff8b82df64aa0b4ae119cb0f9eaaf",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5237,7 +5237,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ddea4519708c40cb8ae7180f5afa1723",
+      "finding_id": "finding-305ae499d29b458282e56904fef3c96c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5270,7 +5270,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1338e2bfd93a4ca58035fd90f9a837a5",
+      "finding_id": "finding-ade11e17673e40b083170e1c1362373f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5303,7 +5303,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8da6b604cdac41869277367477429c36",
+      "finding_id": "finding-5ef5a3b5796c4478a0a67d005223e46a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5336,7 +5336,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-69aac56bd59b4236961655378b458206",
+      "finding_id": "finding-db373153f2ef4b909d8970080354727a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5369,7 +5369,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1df32e9d515c4a24a290b2302d2b7a28",
+      "finding_id": "finding-a7fb33f7c70545528c5de7130419bb7c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5402,7 +5402,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8881e8df99aa4b17b3c4d99062880cb3",
+      "finding_id": "finding-a0c2a53e5b074513a26d8697302b2bdf",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5435,7 +5435,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a2a71397ec5647e58270dfef4216a2df",
+      "finding_id": "finding-9a061061bb8a48419b4f3f30a58a1d63",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5468,7 +5468,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f15caec662574dd5a6a0c145e17eb7f8",
+      "finding_id": "finding-d9d63007f57a444aa994ed9efb97c7ea",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5501,7 +5501,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2c2a49be1e0644c5bfbeeaa8f7688e96",
+      "finding_id": "finding-7144af2aac694fc2aaac8554e7b10216",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5534,7 +5534,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0982750986894980a204d20f482c1951",
+      "finding_id": "finding-afb707f516724ddc9ee9db6d861362d3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5567,7 +5567,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d0b09c4f15194754a800a7ecee6c18e5",
+      "finding_id": "finding-27fa8be8f8e2462484cce92045974b73",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5600,7 +5600,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d47f3b12148543ff91f59cdac2d38caa",
+      "finding_id": "finding-b23f8ac54b0447e1be2a6460d1fc31ad",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5633,7 +5633,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4a1bba565d754736ba9c7250183a65ed",
+      "finding_id": "finding-09a65a093a6e4dadb782dfd339b3d5b2",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5666,7 +5666,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-927c85a559ea4e2e9db7023674d415f8",
+      "finding_id": "finding-a0a07b145c4d4f849667ef944a5ba84a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5699,7 +5699,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-98fa409afa894d1e97d3cd6e61058d9c",
+      "finding_id": "finding-a5eac60cc24e4b32b74b1ec301932053",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5732,7 +5732,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2dd7f473ab7b4e479c93abd44886b6d0",
+      "finding_id": "finding-f842a4b9c115455584cc190a268d239d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5765,7 +5765,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8cd24040866b4cd1b68cba3907ffb241",
+      "finding_id": "finding-4dc7376dce3a484097e78b58bd2d393b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5798,7 +5798,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-642683c7462243c0957abf07616f6ba2",
+      "finding_id": "finding-c7baec10ae51487e90f3dadb523860aa",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5831,7 +5831,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-48a6be93097c48a8a21e53180bb4be06",
+      "finding_id": "finding-27005ab69e2949c5962c152d4db62a29",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5864,7 +5864,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-24d85bb931794e6e9fac9e74554788ba",
+      "finding_id": "finding-62baeb8cbc454b2b961fa4a0fb22f296",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5897,7 +5897,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2480667cc9e746aaa7baa21fbf25d0bc",
+      "finding_id": "finding-66bf94efed8042be90cdac36485a46ab",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5930,7 +5930,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d053a4573c264414bc5e05d9d504df3a",
+      "finding_id": "finding-e765fe770b34418fabe49b4cf0e8d311",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5963,7 +5963,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-bc2505e3b8fa45768ecc68e9d1b59e49",
+      "finding_id": "finding-63ceecc5215b4a279f4dbd7fe5b3e3bf",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -5996,7 +5996,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3d008a1fb36549a09cd540b1a9b8a692",
+      "finding_id": "finding-f5e519df70e14cdc9e2d79f3cd1e658d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6029,7 +6029,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-29f31aba13fb43c39f7377b2de15a2f7",
+      "finding_id": "finding-4c3d5ef179fb4d8fad6672c800405277",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6062,7 +6062,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9279e2086c9b4372bf3625c54ee01900",
+      "finding_id": "finding-555d1b665eed4633800b664a1f474987",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6095,7 +6095,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-fc709194a3004c14860e3bae71505a27",
+      "finding_id": "finding-4b26ebd1bcad4d0ca228e4a1ba460fcd",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6128,7 +6128,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7ece8abf43e345ca9a05f6f8b06bdac8",
+      "finding_id": "finding-f9c7f57be73d4ddfbbcf0d88afe9676c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6161,7 +6161,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1c63e0551d224a4cbf0d127604884444",
+      "finding_id": "finding-1a793eadf00c48d1af8b48e882161d71",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6194,7 +6194,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-aefe725f38a3490b8d907b81c688bb47",
+      "finding_id": "finding-33dfc821a33f411fbee787e859d0f363",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6227,7 +6227,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b10686f72b5f464cbba3bfb7a6de67a2",
+      "finding_id": "finding-7728b9e403fc453bab4773a14d3fb273",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6260,7 +6260,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-abdb53d000464726bf77fc473a0158c6",
+      "finding_id": "finding-9d37b672440e47f6acef584699be30e4",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6293,7 +6293,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8d685705e35c48b9b788db03e99b824f",
+      "finding_id": "finding-e364d47ce349446c96ee97dd87327842",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6326,7 +6326,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0041198b63fa436995478f8b114f603e",
+      "finding_id": "finding-2a5b25afd3264bc5a9fd97adca9e313c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6359,7 +6359,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8ad513c82fa244bbbc8d64225b7b3969",
+      "finding_id": "finding-fafaa6b8940c4560a9fa9dbb0dee07d7",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6392,7 +6392,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5f5e969bc6cb421d880916d6e5b660b2",
+      "finding_id": "finding-8dcfa7c373c44eccb99042903e30bc6c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6425,7 +6425,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ac24393832e944ed897dcccf1e8846df",
+      "finding_id": "finding-14069161403c4e319f641bc024a8559f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -6484,65 +6484,65 @@
       "analyzers": [
         {
           "analyzer_id": "mcp_tool_poisoning",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_developer_intent",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_quality_policy",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "semantic_security_discovery",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
         },
         {
           "analyzer_id": "meta_analyzer",
-          "model": "z-ai/glm-5.3",
+          "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "e48d771a26f7398b36256ceb8d8f94adce3d5c44",
+              "value": "c81615007d40e86051a302a3cf897f8a05264928",
               "source": "package_vcs_metadata"
             }
           }
