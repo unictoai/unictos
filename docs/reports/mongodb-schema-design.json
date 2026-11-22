@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "mongodb-schema-design",
-    "source": "/tmp/uniscan-6utminvx/repo/skills/mongodb-schema-design",
-    "scanned_at": "2026-11-15T10:25:15.362824+00:00"
+    "source": "/tmp/uniscan-g9lp8fhc/repo/skills/mongodb-schema-design",
+    "scanned_at": "2026-11-22T10:45:26.085521+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-g9lp8fhc/repo/skills/mongodb-schema-design"
+    }
   },
   "risk_assessment": {
     "score": 51,
@@ -226,7 +230,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-8db16bf6c1e24c6ab18a2c405e61bd22",
+      "finding_id": "finding-4f8b58bfebbf4b458d0da25d96dd800d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -272,7 +276,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-72e4c31a8e8640b89b0341131afff269",
+      "finding_id": "finding-e375ecdad7b54ea39e0ef1b94399f9e8",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -318,7 +322,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-654c05a055a24804b0b273f71eb846be",
+      "finding_id": "finding-52d68dde6d1c41fd91afedac27990377",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -364,7 +368,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ff1391c3889449219594952892ee8d80",
+      "finding_id": "finding-ad9b783904a348198fc6e4903d765b10",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -410,7 +414,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-9e70c43a97c24c809996b337e71b6fe1",
+      "finding_id": "finding-6b8246921d27459f902f6cd928878e08",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -475,7 +479,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -488,7 +492,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -501,7 +505,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -514,7 +518,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -527,7 +531,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -591,7 +595,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/antipattern-unnecessary-collections.md",
         "start_line": null,
         "end_line": null,
@@ -601,7 +605,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 3679,
           "source_end_offset": 3710,
           "start_line": 79,
@@ -616,7 +620,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/antipattern-unnecessary-indexes.md",
         "start_line": null,
         "end_line": null,
@@ -626,7 +630,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 3487,
           "source_end_offset": 3526,
           "start_line": 90,
@@ -641,7 +645,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/fundamental-document-model.md",
         "start_line": null,
         "end_line": null,
@@ -651,7 +655,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 3129,
           "source_end_offset": 3160,
           "start_line": 79,
@@ -666,7 +670,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/pattern-schema-versioning.md",
         "start_line": null,
         "end_line": null,
@@ -676,7 +680,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 5426,
           "source_end_offset": 5474,
           "start_line": 183,

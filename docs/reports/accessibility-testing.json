@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "accessibility-testing",
-    "source": "/tmp/uniscan-97llmons/repo/skills/accessibility-testing",
-    "scanned_at": "2026-11-15T10:26:30.309185+00:00"
+    "source": "/tmp/uniscan-xdaqmmvt/repo/skills/accessibility-testing",
+    "scanned_at": "2026-11-22T10:46:38.129353+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-xdaqmmvt/repo/skills/accessibility-testing"
+    }
   },
   "risk_assessment": {
     "score": 56,
@@ -46,7 +50,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-c71fdd4a8ab74be79a04c6e354a901c7",
+      "finding_id": "finding-eecaa21b1dd54055b8628b2160347185",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -92,7 +96,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-83aabdf4fad949b98e4b31c7d1eb90d6",
+      "finding_id": "finding-e34cb4cfb61a47c28f8da35aaa6f172f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -138,7 +142,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f89ab243ff864225a08d85e8655309ce",
+      "finding_id": "finding-dfa8b3511ed747f78347297a1fecf51d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -184,7 +188,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5f6e5d135302468f937cf8dc9806cb0e",
+      "finding_id": "finding-b35134b11b234d96a1cee729c98da9e6",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -230,7 +234,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-70b4f76f02d947abb92cea982c7dfd2f",
+      "finding_id": "finding-5f2a81fdd0ff4daa8dadeab880c368e5",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -261,7 +265,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-ede5953c6dda4540a94887231a2137b8",
+      "finding_id": "finding-20091fba09ab4ef2b2dcc6c18f09a679",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -292,7 +296,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-e64358d1987f429298aca547d4106744",
+      "finding_id": "finding-a3dbc9a594194bd483c42f7d70393f3e",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -323,7 +327,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-0643cd03e2cd4332b76452d94e34192c",
+      "finding_id": "finding-a1e258779ca44068b4b9fbf36867b46b",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -354,7 +358,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-af40e584ffce48609f9bd6cc118bbdb0",
+      "finding_id": "finding-54500e0b4fef4bf39411153dc91223f6",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wait-on'.",
       "severity": "MEDIUM",
@@ -417,7 +421,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -430,7 +434,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -443,7 +447,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -456,7 +460,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -469,7 +473,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -583,7 +587,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/recipes.md",
         "start_line": null,
         "end_line": null,
@@ -593,7 +597,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 1708,
           "source_end_offset": 1785,
           "start_line": 51,

@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "pulumi-automation-api",
-    "source": "/tmp/uniscan-i7uil5aw/repo/pulumi/skills/pulumi-automation-api",
-    "scanned_at": "2026-11-15T10:28:01.282490+00:00"
+    "source": "/tmp/uniscan-ln9wsxgx/repo/pulumi/skills/pulumi-automation-api",
+    "scanned_at": "2026-11-22T10:48:06.291607+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-ln9wsxgx/repo/pulumi/skills/pulumi-automation-api"
+    }
   },
   "risk_assessment": {
     "score": 0,
@@ -77,7 +81,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -90,7 +94,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -103,7 +107,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -116,7 +120,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -129,7 +133,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

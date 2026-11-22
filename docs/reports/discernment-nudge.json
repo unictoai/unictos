@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "discernment-nudge",
-    "source": "/tmp/uniscan-ldkwjir8/repo/skills/discernment-nudge",
-    "scanned_at": "2026-11-15T10:13:35.960662+00:00"
+    "source": "/tmp/uniscan-lt9h9lc7/repo/skills/discernment-nudge",
+    "scanned_at": "2026-11-22T10:33:59.185607+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-lt9h9lc7/repo/skills/discernment-nudge"
+    }
   },
   "risk_assessment": {
     "score": 17,
@@ -36,7 +40,7 @@
   "issues": [
     {
       "id": "AR1",
-      "finding_id": "finding-36afe4c1022040ceb50bfd322e49873e",
+      "finding_id": "finding-fa2400e8f4724875a9793f9e65745b15",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -103,7 +107,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -116,7 +120,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -129,7 +133,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -142,7 +146,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -155,7 +159,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

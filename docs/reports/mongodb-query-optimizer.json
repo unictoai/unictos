@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "mongodb-query-optimizer",
-    "source": "/tmp/uniscan-75f_cpoa/repo/skills/mongodb-query-optimizer",
-    "scanned_at": "2026-11-15T10:25:20.478156+00:00"
+    "source": "/tmp/uniscan-jyrjayvr/repo/skills/mongodb-query-optimizer",
+    "scanned_at": "2026-11-22T10:45:31.123136+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-jyrjayvr/repo/skills/mongodb-query-optimizer"
+    }
   },
   "risk_assessment": {
     "score": 7,
@@ -66,7 +70,7 @@
   "issues": [
     {
       "id": "TR2",
-      "finding_id": "finding-9821a34d917d41c48d069f71744c8012",
+      "finding_id": "finding-b6e90fe77d854893a13e2ddcd2165be6",
       "category": "Trigger Abuse",
       "pattern": "Shadow Command Trigger",
       "severity": "MEDIUM",
@@ -129,7 +133,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -142,7 +146,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -155,7 +159,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -168,7 +172,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -181,7 +185,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

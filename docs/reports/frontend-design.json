@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "frontend-design",
-    "source": "/tmp/uniscan-b98k04bg/repo/skills/frontend-design",
-    "scanned_at": "2026-11-15T10:13:03.154483+00:00"
+    "source": "/tmp/uniscan-124l9zo1/repo/skills/frontend-design",
+    "scanned_at": "2026-11-22T10:33:27.543127+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-124l9zo1/repo/skills/frontend-design"
+    }
   },
   "risk_assessment": {
     "score": 13,
@@ -36,7 +40,7 @@
   "issues": [
     {
       "id": "AR2",
-      "finding_id": "finding-48ab44198b764a18bf28122aec971b0f",
+      "finding_id": "finding-07591cc911b44745a5c4078793791964",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -103,7 +107,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -116,7 +120,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -129,7 +133,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -142,7 +146,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -155,7 +159,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

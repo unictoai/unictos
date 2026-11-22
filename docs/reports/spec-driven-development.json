@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "spec-driven-development",
-    "source": "/tmp/uniscan-75wl0xpw/repo/skills/spec-driven-development",
-    "scanned_at": "2026-11-15T10:17:39.651320+00:00"
+    "source": "/tmp/uniscan-7jn8sk77/repo/skills/spec-driven-development",
+    "scanned_at": "2026-11-22T10:37:57.201205+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-7jn8sk77/repo/skills/spec-driven-development"
+    }
   },
   "risk_assessment": {
     "score": 21,
@@ -26,7 +30,7 @@
   "issues": [
     {
       "id": "EA2",
-      "finding_id": "finding-8cd94bde6e8c43bdb5aad06b4fdd0c9a",
+      "finding_id": "finding-877b55af1e924e468d6b12a7e017cd07",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -59,7 +63,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-514d343e4338425ab99ea9e3fef28cb7",
+      "finding_id": "finding-5ca29714cbde4bac880ebcd352caff16",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -92,7 +96,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-97805b3c1e954052b3aba0f44eb42f0a",
+      "finding_id": "finding-17fcd86973a1477bbe3a24ca6c7d0b06",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -125,7 +129,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-854f26a0749f436da58b00d8f63f1c1f",
+      "finding_id": "finding-3d36c3bf9a1d476089d64a243d8cfe7d",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -190,7 +194,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -203,7 +207,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -216,7 +220,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -229,7 +233,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -242,7 +246,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

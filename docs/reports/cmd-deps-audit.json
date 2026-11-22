@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "unknown",
-    "source": "/tmp/skillspector_i4gdmxpq",
-    "scanned_at": "2026-11-15T10:32:14.868022+00:00"
+    "source": "/tmp/skillspector_ryrdefge",
+    "scanned_at": "2026-11-22T10:52:15.697724+00:00",
+    "origin": {
+      "type": "file",
+      "source": "/tmp/uniscan-ptv5d1w8/repo/plugins/codebase-cleanup/commands/deps-audit.md"
+    }
   },
   "risk_assessment": {
     "score": 16,
@@ -26,7 +30,7 @@
   "issues": [
     {
       "id": "E1",
-      "finding_id": "finding-34ab18babef141b78a5be2920c0fb715",
+      "finding_id": "finding-2f9143918b184987b4d5969b4d969ff9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -59,7 +63,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0600db0fea0c4cdd9fc733c871199130",
+      "finding_id": "finding-c3cb678afaff4ed1880334197c6d14ef",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -92,7 +96,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-22615d8f09a84fd6a332553a7e80ce4e",
+      "finding_id": "finding-cce83c1330344a8aa3cfd2178eaaaa73",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx license-checker'.",
       "severity": "MEDIUM",
@@ -155,7 +159,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -168,7 +172,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -181,7 +185,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -194,7 +198,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -207,7 +211,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -261,7 +265,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "deps-audit.md",
         "start_line": null,
         "end_line": null,
@@ -271,7 +275,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 15809,
           "source_end_offset": 15881,
           "start_line": 496,

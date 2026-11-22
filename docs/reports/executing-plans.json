@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "executing-plans",
-    "source": "/tmp/uniscan-x5ejywo7/repo/skills/executing-plans",
-    "scanned_at": "2026-11-15T10:17:03.118101+00:00"
+    "source": "/tmp/uniscan-f_obb319/repo/skills/executing-plans",
+    "scanned_at": "2026-11-22T10:37:21.545626+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-f_obb319/repo/skills/executing-plans"
+    }
   },
   "risk_assessment": {
     "score": 17,
@@ -46,7 +50,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-d28a57c917344d8dab40741bf083de4a",
+      "finding_id": "finding-2bf0693914f14a92913ac66acafb9aae",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -111,7 +115,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -124,7 +128,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -137,7 +141,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -150,7 +154,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -163,7 +167,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

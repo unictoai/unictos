@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "unknown",
-    "source": "/tmp/skillspector_aj1qxp9p",
-    "scanned_at": "2026-11-15T10:32:04.873742+00:00"
+    "source": "/tmp/skillspector_54by1q2o",
+    "scanned_at": "2026-11-22T10:52:06.040547+00:00",
+    "origin": {
+      "type": "file",
+      "source": "/tmp/uniscan-2cxx63cl/repo/plugins/cicd-automation/commands/workflow-automate.md"
+    }
   },
   "risk_assessment": {
     "score": 38,
@@ -26,7 +30,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-faee34ae81ac455297e708bcd0ab8d29",
+      "finding_id": "finding-8c21d5f82d784d7995519c36412f0e82",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -59,7 +63,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-0762b07a592a4772b97143ffe76fa916",
+      "finding_id": "finding-ee2e14d922b0425892600977571ca786",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -92,7 +96,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-952b047de5314edb8a8cdc6a368f8c5b",
+      "finding_id": "finding-2d7bf922d07b4376a1f420351ad94533",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -125,7 +129,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-ce052faae07042938f23246307814404",
+      "finding_id": "finding-39560d6240f742fd84f8a820c0929293",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -158,7 +162,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-d3a17b25c29a4216a1a8fab8c4114c10",
+      "finding_id": "finding-7d4292faefda475eb643a1fa97e56dfd",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -191,7 +195,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-236f73a09cab4925928b28d93130c87a",
+      "finding_id": "finding-6e7f813bdcc94635bbe876d5bac239c7",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -224,7 +228,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-2fb6ba9961344a0c9f052753a5f5ac22",
+      "finding_id": "finding-7e27dca5bb6348748c4b9333b4e238f8",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -257,7 +261,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-6d3cbe2b2b3b477ebf41ba650e7a431c",
+      "finding_id": "finding-7d6f3c98f8d246a49751aebb74da6ad5",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -290,7 +294,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-8bac4b22fbc74f1eb0f92aeb00e2e26b",
+      "finding_id": "finding-edc8dcd02d4e4e7f8f961ef1b64d0136",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx snyk'.",
       "severity": "MEDIUM",
@@ -321,7 +325,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-6aadca44101040c3addec182c11e39ba",
+      "finding_id": "finding-49ae7a82221446ac95bb32a8649da6bd",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx license-checker'.",
       "severity": "MEDIUM",
@@ -352,7 +356,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-5fef967aa1b54821ad12e929fa0a2652",
+      "finding_id": "finding-d994b65ad7d84eefaa83accfd3cdb23f",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx semantic-release'.",
       "severity": "MEDIUM",
@@ -415,7 +419,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -428,7 +432,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -441,7 +445,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -454,7 +458,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -467,7 +471,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

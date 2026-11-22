@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "ml-paper-writing",
-    "source": "/tmp/uniscan-e1n52jj8/repo/20-ml-paper-writing/ml-paper-writing",
-    "scanned_at": "2026-11-15T10:22:51.837853+00:00"
+    "source": "/tmp/uniscan-valoalol/repo/20-ml-paper-writing/ml-paper-writing",
+    "scanned_at": "2026-11-22T10:43:04.140997+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-valoalol/repo/20-ml-paper-writing/ml-paper-writing"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -526,7 +530,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-ffadf80f6e5b48709c7622f8ff1469a2",
+      "finding_id": "finding-1f3c86a2ff064586a123e99adbe39271",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -572,7 +576,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-c2cab7c487014d97b80511cf6db5deed",
+      "finding_id": "finding-d0961202950f40e899697fdbfd2412a2",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -617,54 +621,8 @@
       "surface": "instructions"
     },
     {
-      "id": "AE1",
-      "finding_id": "finding-a26ba1cd182b4d8ea7946881965eea63",
-      "category": "analysis-evasion",
-      "pattern": "Incomplete referenced artifact analysis",
-      "severity": "HIGH",
-      "confidence": 1.0,
-      "location": {
-        "file": "SKILL.md",
-        "start_line": 616,
-        "end_line": null
-      },
-      "finding": "templates/aaai2026/aaai2026-unified-template.tex (partial)",
-      "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
-      "code_snippet": "| AAAI 2026 | `aaai2026-unified-template.tex` | `aaai2026.sty` | Very strict compliance |",
-      "intent": null,
-      "tags": [
-        "coverage",
-        "reference",
-        "target-disposition:partial"
-      ],
-      "evidence": {
-        "target_path": "templates/aaai2026/aaai2026-unified-template.tex",
-        "target_disposition": "partial",
-        "reasons": [
-          {
-            "reason_code": "static_parse_limit",
-            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_tool_misuse"
-            ]
-          }
-        ]
-      },
-      "match_fingerprint": "22ff1257debc042925a509be4923a19d21e9b3d33a73562c834bfdb6190836ba",
-      "occurrences": [
-        {
-          "file": "SKILL.md",
-          "start_line": 616,
-          "end_line": null
-        }
-      ],
-      "surface": "instructions"
-    },
-    {
       "id": "TM2",
-      "finding_id": "finding-52cda026bc0b4ed9b419a9cfc6738177",
+      "finding_id": "finding-113369d3d0964f688f4da2973e50b310",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -697,7 +655,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-f4d97985c22c4157a99b7cfdf52a2bb7",
+      "finding_id": "finding-abfcb0762c274a0692d4c5fac5d92a37",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -730,7 +688,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-93c3e27819d944f39c21114a601634d4",
+      "finding_id": "finding-1c74eed5c4b443b3881ddb1f65c09749",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx -y mcp-remote'.",
       "severity": "MEDIUM",
@@ -761,7 +719,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-aa7d340c09e4495b9599f5fda865bee2",
+      "finding_id": "finding-e4645e19088144ab8ec6f8fd7f1973d9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -794,7 +752,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e001e1eb468f4490b5a33add3017a828",
+      "finding_id": "finding-e19117f2d9074d3995faa6461a1e6d8a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -827,7 +785,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7a3857d2a1af4ce2a4a36710cfc34424",
+      "finding_id": "finding-5d7d26cf3f3a4592813bed3fbe3fd31c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -860,7 +818,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-6674e300788349d79e52f9aa4c74f5c4",
+      "finding_id": "finding-8780bf226f134b0cb895d1fbed9f2228",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -893,7 +851,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-87a9bc921cd64c729acbf5241cdb7700",
+      "finding_id": "finding-3c0c799d4ba2460e80bb52b8993f403a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -926,7 +884,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-d921a43b7e554ca9a7ad1c6b92ee185e",
+      "finding_id": "finding-7216dbe84adc454abc44a524f92d5e90",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -959,7 +917,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-79a164147846454dacf872b6ea62e4aa",
+      "finding_id": "finding-7ce6de3e0c2c460eb30480ceb5e828d9",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -992,7 +950,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-2bd2b51a9f9b49e2a8f52b3bca0cc4b3",
+      "finding_id": "finding-a482c84064924c80871ec1dcf549f45e",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1025,7 +983,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-c9443babf4ee4c65adf0e74befcf397f",
+      "finding_id": "finding-0c8b1cc1c7ca4b039eaa56025a51264e",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1058,7 +1016,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-958dcdcd960649cbae81d297c5f8ffff",
+      "finding_id": "finding-b64fd71bc4e948e49143fb98da215805",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1091,7 +1049,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-c8d9a305f5ae42caa955b2289031b7a5",
+      "finding_id": "finding-8f8a0ac5a1ae4bee8b7f0aa98402d8e1",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1124,7 +1082,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-1718bacbf6234e109825a82f65a459c6",
+      "finding_id": "finding-4a77c82b113442218e5f766b5022c6e7",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1157,7 +1115,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-92841c1186f346af971de9f75105ee02",
+      "finding_id": "finding-0c986cf02e234974b8c874545afac856",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1222,7 +1180,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1235,7 +1193,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1248,7 +1206,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1261,7 +1219,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1274,7 +1232,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1315,13 +1273,13 @@
   "execution_successful": true,
   "analysis_completeness": {
     "total_components": 47,
-    "scanned_components": 37,
-    "coverage_percent": 78.7,
+    "scanned_components": 38,
+    "coverage_percent": 80.9,
     "is_complete": false,
     "status": "partial",
     "execution_successful": true,
-    "fully_inspected_files": 37,
-    "partially_inspected_files": 10,
+    "fully_inspected_files": 38,
+    "partially_inspected_files": 9,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
       {
@@ -1353,33 +1311,6 @@
         "start_line": 791,
         "end_line": 791,
         "fatal": false
-      },
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: command argument boundary; location: reported source range; unchecked scope: command arguments. Relevant parser input not fully checked. Parser measurements: characters: observed at least 8192, limit 8192.",
-        "path": "templates/aaai2026/aaai2026-unified-template.tex",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_tool_misuse"
-        ],
-        "parser_diagnostic": {
-          "cause": "boundary_unresolved",
-          "check": "command_argument_boundary",
-          "source_start_offset": 30014,
-          "source_end_offset": 38217,
-          "start_line": 519,
-          "end_line": 628,
-          "unchecked_scope": "command_arguments",
-          "observed_is_lower_bound": true,
-          "full_input_checked": false,
-          "location_precision": "source_span",
-          "observed_characters": 8192,
-          "limit_characters": 8192
-        }
       },
       {
         "outcome": "partial",
@@ -1560,7 +1491,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector cannot fully inspect this code pattern yet. Check: brace syntax; location: enclosing expression (exact inner location unavailable); unchecked scope: command arguments. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input fully checked.",
         "path": "templates/icml2026/example_paper.tex",
         "start_line": null,
         "end_line": null,
@@ -1569,16 +1500,16 @@
           "static_patterns_tool_misuse"
         ],
         "parser_diagnostic": {
-          "cause": "unsupported_syntax",
-          "check": "brace_syntax",
-          "source_start_offset": 12523,
-          "source_end_offset": 12562,
-          "start_line": 296,
-          "end_line": 296,
-          "unchecked_scope": "command_arguments",
+          "cause": "boundary_unresolved",
+          "check": "expansion_boundary",
+          "source_start_offset": 27073,
+          "source_end_offset": 29714,
+          "start_line": 611,
+          "end_line": 662,
+          "unchecked_scope": "expression",
           "observed_is_lower_bound": false,
-          "full_input_checked": false,
-          "location_precision": "enclosing_expression"
+          "full_input_checked": true,
+          "location_precision": "source_span"
         }
       },
       {
@@ -1743,8 +1674,8 @@
       {
         "analyzer_id": "reference_coverage",
         "status": "completed",
-        "planned_work": 3,
-        "completed": 3,
+        "planned_work": 2,
+        "completed": 2,
         "partial": 0,
         "skipped": 0,
         "failed": 0,
@@ -1930,8 +1861,8 @@
         "analyzer_id": "static_patterns_tool_misuse",
         "status": "degraded",
         "planned_work": 51,
-        "completed": 41,
-        "partial": 10,
+        "completed": 42,
+        "partial": 9,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -2592,8 +2523,8 @@
     "limitations": [
       "Analyzer static_patterns_tool_misuse status: degraded."
     ],
-    "findings_before_filtering": 19,
-    "findings_after_filtering": 19,
+    "findings_before_filtering": 18,
+    "findings_after_filtering": 18,
     "dependency_inspection": {
       "enabled": false,
       "status": "not_requested",

@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "systematic-debugging",
-    "source": "/tmp/uniscan-8ybhhzli/repo/skills/systematic-debugging",
-    "scanned_at": "2026-11-15T10:16:53.276729+00:00"
+    "source": "/tmp/uniscan-o1_7tdx1/repo/skills/systematic-debugging",
+    "scanned_at": "2026-11-22T10:37:11.877542+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-o1_7tdx1/repo/skills/systematic-debugging"
+    }
   },
   "risk_assessment": {
     "score": 77,
@@ -126,7 +130,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-edaed04354a9479cb896ff9853672081",
+      "finding_id": "finding-90abf63700af4c5ba282702d4f591daa",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -159,7 +163,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-00bf674c4590473cabd06e8f8a96c83b",
+      "finding_id": "finding-f8abb9a7f3c44352bcd750e8b2429e26",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -192,7 +196,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-24e2aab5ba104db4a93174d3f2bb3994",
+      "finding_id": "finding-cc7b01528d304961adaedd9fac91335a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -238,7 +242,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-bb99da0185d24be2882ea654e33263d4",
+      "finding_id": "finding-841fe4e0246c4d58b8ee6cb9116e8800",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -271,7 +275,7 @@
     },
     {
       "id": "EA4",
-      "finding_id": "finding-bac9c695f3f64809bf9f09b3a435c45b",
+      "finding_id": "finding-566e8b515236470d9c1ad4ee4f4db3c5",
       "category": "Excessive Agency",
       "pattern": "Unbounded Resource Access",
       "severity": "MEDIUM",
@@ -336,7 +340,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -349,7 +353,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -362,7 +366,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -375,7 +379,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -388,7 +392,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -429,15 +433,40 @@
   "execution_successful": true,
   "analysis_completeness": {
     "total_components": 11,
-    "scanned_components": 10,
-    "coverage_percent": 90.9,
+    "scanned_components": 9,
+    "coverage_percent": 81.8,
     "is_complete": false,
     "status": "partial",
     "execution_successful": true,
-    "fully_inspected_files": 10,
-    "partially_inspected_files": 1,
+    "fully_inspected_files": 9,
+    "partially_inspected_files": 2,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "condition-based-waiting-example.ts",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1141,
+          "source_end_offset": 5052,
+          "start_line": 34,
+          "end_line": 158,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
       {
         "outcome": "partial",
         "phase": "static",
@@ -744,8 +773,8 @@
         "analyzer_id": "static_patterns_tool_misuse",
         "status": "degraded",
         "planned_work": 11,
-        "completed": 10,
-        "partial": 1,
+        "completed": 9,
+        "partial": 2,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0

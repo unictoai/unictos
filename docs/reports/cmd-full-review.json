@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "unknown",
-    "source": "/tmp/skillspector_6q6k7a95",
-    "scanned_at": "2026-11-15T10:31:59.064140+00:00"
+    "source": "/tmp/skillspector_lx3y36ve",
+    "scanned_at": "2026-11-22T10:52:00.181490+00:00",
+    "origin": {
+      "type": "file",
+      "source": "/tmp/uniscan-05retkig/repo/plugins/comprehensive-review/commands/full-review.md"
+    }
   },
   "risk_assessment": {
     "score": 20,
@@ -26,7 +30,7 @@
   "issues": [
     {
       "id": "YR4",
-      "finding_id": "finding-fea3c055f81e48d4b66a0e03614b5029",
+      "finding_id": "finding-78ad95a64e454bc6b235fa0b6ad8ee21",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_prompt_injection_hidden_instructions': Prompt injection or hidden instructions embedded in AI agent skill text [agent_skills]",
       "severity": "HIGH",
@@ -89,7 +93,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -102,7 +106,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -115,7 +119,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -128,7 +132,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -141,7 +145,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

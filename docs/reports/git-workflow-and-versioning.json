@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "git-workflow-and-versioning",
-    "source": "/tmp/uniscan-itd5hfcp/repo/skills/git-workflow-and-versioning",
-    "scanned_at": "2026-11-15T10:16:15.864460+00:00"
+    "source": "/tmp/uniscan-k86ryk3t/repo/skills/git-workflow-and-versioning",
+    "scanned_at": "2026-11-22T10:36:34.991336+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-k86ryk3t/repo/skills/git-workflow-and-versioning"
+    }
   },
   "risk_assessment": {
     "score": 23,
@@ -26,7 +30,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-a3686fcffc1e42408fcb6ad55a6c00ab",
+      "finding_id": "finding-b6b1155569864a889d6ec1644c69c9ad",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -59,7 +63,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-009f3c724501406ea3511a40f4c5edf8",
+      "finding_id": "finding-f7374f3babdc4ceb9f89ce3d36d9c017",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx tsc'.",
       "severity": "MEDIUM",
@@ -122,7 +126,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -135,7 +139,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -148,7 +152,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -161,7 +165,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -174,7 +178,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

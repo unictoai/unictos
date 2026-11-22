@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "exa-search",
-    "source": "/tmp/uniscan-3t1re16c/repo/skills/exa-search",
-    "scanned_at": "2026-11-15T10:15:06.074370+00:00"
+    "source": "/tmp/uniscan-rxv9rww5/repo/skills/exa-search",
+    "scanned_at": "2026-11-22T10:35:26.487184+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-rxv9rww5/repo/skills/exa-search"
+    }
   },
   "risk_assessment": {
     "score": 32,
@@ -66,7 +70,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-79e702f2a7bd460e9833e05f0d9f62b2",
+      "finding_id": "finding-82a0cd7be17f4abc990cf8a782ffba10",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -99,7 +103,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-674704edc35740cd894eb94f423df686",
+      "finding_id": "finding-4ed7c5a0c7444dfcb269b015d3300dde",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, file_write.",
       "severity": "MEDIUM",
@@ -130,7 +134,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-52f1b204e2544bbc84443896d31c39cb",
+      "finding_id": "finding-a0f946e38de04ae18f8bb43db0828ba3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -163,7 +167,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4e51b877d28c4744b2e93bfba872d1ac",
+      "finding_id": "finding-82b96a3d874d4b05981b9cc2220bcf9c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -196,7 +200,7 @@
     },
     {
       "id": "AST7",
-      "finding_id": "finding-26f677e9054541519cf1766fea31acd3",
+      "finding_id": "finding-67a3f9e901274ac8a99d6df260b2a969",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic attribute access via getattr()",
       "severity": "LOW",
@@ -263,7 +267,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -276,7 +280,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -289,7 +293,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -302,7 +306,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -315,7 +319,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "api-testing-rest",
-    "source": "/tmp/uniscan-fgg7c_cb/repo/packs/qa-essentials/skills/api-testing-rest",
-    "scanned_at": "2026-11-15T10:26:02.855587+00:00"
+    "source": "/tmp/uniscan-80xv51bi/repo/packs/qa-essentials/skills/api-testing-rest",
+    "scanned_at": "2026-11-22T10:46:11.544915+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-80xv51bi/repo/packs/qa-essentials/skills/api-testing-rest"
+    }
   },
   "risk_assessment": {
     "score": 0,
@@ -57,7 +61,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -70,7 +74,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -83,7 +87,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -96,7 +100,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -109,7 +113,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -187,7 +191,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "SKILL.md",
         "start_line": null,
         "end_line": null,
@@ -197,7 +201,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 2655,
           "source_end_offset": 2681,
           "start_line": 82,

@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "brainstorming",
-    "source": "/tmp/uniscan-4j50mgsw/repo/skills/brainstorming",
-    "scanned_at": "2026-11-15T10:16:47.107388+00:00"
+    "source": "/tmp/uniscan-ozjgd6er/repo/skills/brainstorming",
+    "scanned_at": "2026-11-22T10:37:05.831132+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-ozjgd6er/repo/skills/brainstorming"
+    }
   },
   "risk_assessment": {
     "score": 52,
@@ -96,7 +100,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-cc51b48d66da49a09e7a56f152b8450a",
+      "finding_id": "finding-756e7f685bc3402fbeca59db9660d61c",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -129,7 +133,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-edf3fc8a56964e99b869bd2ecc641b71",
+      "finding_id": "finding-653aa2bd0b644a71a2c5e0bfbf56700a",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, network, shell.",
       "severity": "MEDIUM",
@@ -160,7 +164,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-50461e80ecd64375ba85445463c5e6a1",
+      "finding_id": "finding-e0ee4e3d916f442ab7de30abd290002b",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -193,7 +197,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-63fea28338fe4aac8d98131c8026d80f",
+      "finding_id": "finding-56e23fee7ab34112a8162d1596e0252c",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -226,7 +230,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-379f7d1a03354c1893caebb55077d525",
+      "finding_id": "finding-d9bbae7bbee3466a87e123f559a115e2",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -259,7 +263,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-dcca22005b0b42c0a60aaa57190b9555",
+      "finding_id": "finding-8279278a89b242faaf45bb7604725973",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -292,7 +296,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-88c3bd6872e94aaa9732ad76e78985a8",
+      "finding_id": "finding-d2a55b01121d4e50b0c12adacb83bbbc",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -357,7 +361,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -370,7 +374,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -383,7 +387,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -396,7 +400,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -409,7 +413,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -474,9 +478,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 7271,
+          "source_start_offset": 18532,
           "source_end_offset": 25689,
-          "start_line": 190,
+          "start_line": 537,
           "end_line": 723,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,

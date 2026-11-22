@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "Linear",
-    "source": "/tmp/skillspector_p0qz13a1",
-    "scanned_at": "2026-11-15T10:24:59.367385+00:00"
+    "source": "/tmp/skillspector_jb03ofh2",
+    "scanned_at": "2026-11-22T10:45:10.512191+00:00",
+    "origin": {
+      "type": "file",
+      "source": "/tmp/uniscan-jkk156b1/repo/SKILL.md"
+    }
   },
   "risk_assessment": {
     "score": 33,
@@ -26,7 +30,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-914cd45da1984dcc8a70c14dad0abfbb",
+      "finding_id": "finding-a3164c00f9134b07970a86897bc31c9d",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -59,7 +63,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-bf959ffb189c46b4b1a231de303e95d6",
+      "finding_id": "finding-dc81087aa608416d9ecadabd82d3de54",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -92,7 +96,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-31ae9c5ac3b94fd29aa8cb746bf82b15",
+      "finding_id": "finding-34312aa3da894ed78619a844e1a46a1a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx tsx'.",
       "severity": "MEDIUM",
@@ -123,7 +127,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-6a589b9afa544a868fc75e357563891c",
+      "finding_id": "finding-a0471215f52d4f41a5915e231526200c",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx tsx'.",
       "severity": "MEDIUM",
@@ -186,7 +190,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -199,7 +203,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -212,7 +216,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -225,7 +229,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -238,7 +242,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -292,7 +296,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: heredoc body; location: reported source range; unchecked scope: expression. Relevant parser input fully checked.",
         "path": "SKILL.md",
         "start_line": null,
         "end_line": null,
@@ -302,14 +306,14 @@
         ],
         "parser_diagnostic": {
           "cause": "boundary_unresolved",
-          "check": "expansion_boundary",
-          "source_start_offset": 8723,
-          "source_end_offset": 16159,
-          "start_line": 236,
-          "end_line": 496,
+          "check": "heredoc_body",
+          "source_start_offset": 9898,
+          "source_end_offset": 23201,
+          "start_line": 267,
+          "end_line": 726,
           "unchecked_scope": "expression",
           "observed_is_lower_bound": false,
-          "full_input_checked": false,
+          "full_input_checked": true,
           "location_precision": "source_span"
         }
       },

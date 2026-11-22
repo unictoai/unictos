@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "codeql",
-    "source": "/tmp/uniscan-uihlux4i/repo/plugins/static-analysis/skills/codeql",
-    "scanned_at": "2026-11-15T10:14:44.931627+00:00"
+    "source": "/tmp/uniscan-jqdlp5qv/repo/plugins/static-analysis/skills/codeql",
+    "scanned_at": "2026-11-22T10:35:05.953016+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-jqdlp5qv/repo/plugins/static-analysis/skills/codeql"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -356,7 +360,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-1beba6d1ed6d4d45b49a1841297d2a5d",
+      "finding_id": "finding-810d9221a3d94a4990b50c7e1a372655",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -402,7 +406,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7042226fafe348ad81591db7aebec6eb",
+      "finding_id": "finding-7690e292d39740f197c19d0a88c32bfd",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -448,7 +452,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-b7ecb67b95d3421f97aafe97fec7db13",
+      "finding_id": "finding-fdae173863e84f7f97737cc61fa4aace",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'env' detected in scripts/test_generation_scripts.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -479,7 +483,7 @@
     },
     {
       "id": "TM3",
-      "finding_id": "finding-1defb26801514e8da376c98a03a7c265",
+      "finding_id": "finding-68430eb315b54d178c39401cc4dc4ca2",
       "category": "Tool Misuse",
       "pattern": "Unsafe Defaults",
       "severity": "MEDIUM",
@@ -512,7 +516,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-dad474d45231488ea659c50bf05e5c2b",
+      "finding_id": "finding-f639524fdfcb4298855f04279ce1f965",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -547,7 +551,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-9e6bda7a6646409e9aff861ddfce1098",
+      "finding_id": "finding-13e61058b3f149ac8e651f3ea2b00701",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -582,7 +586,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-52dee8f4131543af8e4c6f251088eb82",
+      "finding_id": "finding-7c684687421b44f1be12f0a5d7d218a9",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -617,7 +621,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-d1ba09c1f82f470a9aa434bc8b017ed1",
+      "finding_id": "finding-0f1940e7af1948fd820654bb842d4b51",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -652,7 +656,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-38b6ff58808543288cdbd88d4f47576e",
+      "finding_id": "finding-eb5538d3b26941c99fe2d98b374d8716",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -687,7 +691,7 @@
     },
     {
       "id": "TT2",
-      "finding_id": "finding-cfcbbd3625664627b7ba4055d3061f67",
+      "finding_id": "finding-61278c58abb84d00ab157af494c592b4",
       "category": "Data Flow",
       "pattern": "Tainted flow: 'env' from os.environ (line 186, credential/environment) \u2192 subprocess.run (code execution)",
       "severity": "MEDIUM",
@@ -722,7 +726,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-ce10d32e7f524ca795cfd4c4b2723180",
+      "finding_id": "finding-91fa23256d494f37aac140b0144e889e",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -757,7 +761,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-95a0e67a3a8c476480a3afc80006cc54",
+      "finding_id": "finding-d42a7b8488234659ab4ad4a6a3f16eae",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -792,7 +796,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-2624a36229fb4aca9fdee80036543b0f",
+      "finding_id": "finding-65c4d63f26ad47468253ef74e5c26c98",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -825,7 +829,7 @@
     },
     {
       "id": "AST6",
-      "finding_id": "finding-0d723e2bca7d490aa61b19d0470ecc8e",
+      "finding_id": "finding-762f141d0db641f69a9c3e56e0b33b54",
       "category": "Dangerous Code Execution",
       "pattern": "compile() call detected",
       "severity": "MEDIUM",
@@ -860,7 +864,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-3aa52eb0328a4ba4a005810df9678f3c",
+      "finding_id": "finding-74031554a6c343a3b03d79adfbb355c7",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -927,7 +931,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -940,7 +944,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -953,7 +957,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -966,7 +970,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -979,7 +983,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1143,7 +1147,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "scripts/test_script_flags.py",
         "start_line": null,
         "end_line": null,
@@ -1153,7 +1157,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 3047,
           "source_end_offset": 3078,
           "start_line": 86,
@@ -1168,7 +1172,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "scripts/test_shell_blocks.py",
         "start_line": null,
         "end_line": null,
@@ -1178,7 +1182,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 1545,
           "source_end_offset": 1563,
           "start_line": 38,

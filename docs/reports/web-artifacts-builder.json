@@ -1,13 +1,17 @@
 {
   "skill": {
     "name": "web-artifacts-builder",
-    "source": "/tmp/uniscan-nt9e0juu/repo/skills/web-artifacts-builder",
-    "scanned_at": "2026-11-15T10:12:47.595945+00:00"
+    "source": "/tmp/uniscan-8z02wid3/repo/skills/web-artifacts-builder",
+    "scanned_at": "2026-11-22T10:33:12.883139+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-8z02wid3/repo/skills/web-artifacts-builder"
+    }
   },
   "risk_assessment": {
     "score": 0,
     "severity": "LOW",
-    "recommendation": "SAFE",
+    "recommendation": "CAUTION",
     "max_issue_severity": "NONE"
   },
   "components": [
@@ -907,7 +911,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -920,7 +924,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -933,7 +937,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -946,7 +950,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -959,7 +963,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1000,13 +1004,13 @@
   "execution_successful": true,
   "analysis_completeness": {
     "total_components": 50,
-    "scanned_components": 50,
-    "coverage_percent": 100.0,
-    "is_complete": true,
-    "status": "complete_with_caveats",
+    "scanned_components": 46,
+    "coverage_percent": 92.0,
+    "is_complete": false,
+    "status": "partial",
     "execution_successful": true,
-    "fully_inspected_files": 50,
-    "partially_inspected_files": 0,
+    "fully_inspected_files": 46,
+    "partially_inspected_files": 4,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
       {
@@ -1028,6 +1032,81 @@
         "start_line": 54,
         "end_line": 54,
         "fatal": false
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "scripts/shadcn-components.tar.gz!/components/ui/calendar.tsx",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 714,
+          "source_end_offset": 7555,
+          "start_line": 29,
+          "end_line": 211,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "scripts/shadcn-components.tar.gz!/components/ui/form.tsx",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 1214,
+          "source_end_offset": 4118,
+          "start_line": 47,
+          "end_line": 176,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "static_parse_limit",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
+        "path": "scripts/shadcn-components.tar.gz!/components/ui/progress.tsx",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_tool_misuse"
+        ],
+        "parser_diagnostic": {
+          "cause": "runtime_dependent",
+          "check": "command_string_runtime",
+          "source_start_offset": 145,
+          "source_end_offset": 778,
+          "start_line": 6,
+          "end_line": 26,
+          "unchecked_scope": "remaining_input",
+          "observed_is_lower_bound": false,
+          "full_input_checked": false,
+          "location_precision": "source_span"
+        }
       }
     ],
     "scope_exclusions": [],
@@ -1298,10 +1377,10 @@
       },
       {
         "analyzer_id": "static_patterns_tool_misuse",
-        "status": "completed",
+        "status": "degraded",
         "planned_work": 50,
-        "completed": 50,
-        "partial": 0,
+        "completed": 47,
+        "partial": 3,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -1379,7 +1458,9 @@
         "reference_kind": "quoted_or_code"
       }
     ],
-    "limitations": [],
+    "limitations": [
+      "Analyzer static_patterns_tool_misuse status: degraded."
+    ],
     "findings_before_filtering": 0,
     "findings_after_filtering": 0,
     "dependency_inspection": {

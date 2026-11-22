@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "vercel-optimize",
-    "source": "/tmp/uniscan-bjktlhvz/repo/skills/vercel-optimize",
-    "scanned_at": "2026-11-15T10:16:03.370539+00:00"
+    "source": "/tmp/uniscan-il0vsl8v/repo/skills/vercel-optimize",
+    "scanned_at": "2026-11-22T10:36:22.661128+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-il0vsl8v/repo/skills/vercel-optimize"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -1576,7 +1580,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-e296a0ea3a634890aaddc7472fbfb683",
+      "finding_id": "finding-60fce62ed81042df8e6b374adeb93eb3",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1622,7 +1626,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-bc630bda1b2241b8ac1ce86a26233180",
+      "finding_id": "finding-3cb9b6e7001b4070b4610b5deb914bc7",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1668,7 +1672,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1a04a4d121d34d5bb574772e8a7268bc",
+      "finding_id": "finding-61e2287404e84243ad47f52d97e7054d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1714,7 +1718,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-d0bb3f6bcc0043f18638de82e52de831",
+      "finding_id": "finding-0e9929e5f8814c639c74a75742a09828",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1760,7 +1764,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b4349ea871884c09a55b7211008d5108",
+      "finding_id": "finding-848c47e4f7994f5e8a7d2d2e7bdbddef",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1806,7 +1810,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4d2f90286a2a48dab724a077e2f3c919",
+      "finding_id": "finding-4636f45ea63e480ca77caaa9517cec5a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1852,7 +1856,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9857341c0ee341328b033f8332aaa175",
+      "finding_id": "finding-44a219626d1444cc97ae0d45182ad2f3",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1898,7 +1902,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9e986898d9704aac9bf8885b28fffa68",
+      "finding_id": "finding-75776f9d350f4a62a9e9abd62af98d01",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1944,99 +1948,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-76ee08ae337747a4986663a5dec0bdaa",
-      "category": "analysis-evasion",
-      "pattern": "Incomplete referenced artifact analysis",
-      "severity": "HIGH",
-      "confidence": 1.0,
-      "location": {
-        "file": "SKILL.md",
-        "start_line": 188,
-        "end_line": null
-      },
-      "finding": "scripts/prepare-investigation-brief.mjs (partial)",
-      "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
-      "code_snippet": "node scripts/prepare-investigation-brief.mjs \"$RUN_DIR/signals.json\" \"$RUN_DIR/reconciled-investigation.json\" --list > \"$RUN_DIR/briefs-manifest.json\"",
-      "intent": null,
-      "tags": [
-        "coverage",
-        "reference",
-        "target-disposition:partial"
-      ],
-      "evidence": {
-        "target_path": "scripts/prepare-investigation-brief.mjs",
-        "target_disposition": "partial",
-        "reasons": [
-          {
-            "reason_code": "static_parse_limit",
-            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_tool_misuse"
-            ]
-          }
-        ]
-      },
-      "match_fingerprint": "f94fc02663d9ad200733c7472680375be2e07a5fbf1f860b75546169a30539a0",
-      "occurrences": [
-        {
-          "file": "SKILL.md",
-          "start_line": 188,
-          "end_line": null
-        }
-      ],
-      "surface": "instructions"
-    },
-    {
-      "id": "AE1",
-      "finding_id": "finding-26222ac70e6a49abb03bd1e8180774ed",
-      "category": "analysis-evasion",
-      "pattern": "Incomplete referenced artifact analysis",
-      "severity": "HIGH",
-      "confidence": 1.0,
-      "location": {
-        "file": "SKILL.md",
-        "start_line": 195,
-        "end_line": null
-      },
-      "finding": "scripts/prepare-investigation-brief.mjs (partial)",
-      "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
-      "code_snippet": "node scripts/prepare-investigation-brief.mjs \"$RUN_DIR/signals.json\" \"$RUN_DIR/reconciled-investigation.json\" \\",
-      "intent": null,
-      "tags": [
-        "coverage",
-        "reference",
-        "target-disposition:partial"
-      ],
-      "evidence": {
-        "target_path": "scripts/prepare-investigation-brief.mjs",
-        "target_disposition": "partial",
-        "reasons": [
-          {
-            "reason_code": "static_parse_limit",
-            "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
-            "phase": "static",
-            "analyzers": [
-              "static_patterns_tool_misuse"
-            ]
-          }
-        ]
-      },
-      "match_fingerprint": "f94fc02663d9ad200733c7472680375be2e07a5fbf1f860b75546169a30539a0",
-      "occurrences": [
-        {
-          "file": "SKILL.md",
-          "start_line": 195,
-          "end_line": null
-        }
-      ],
-      "surface": "instructions"
-    },
-    {
-      "id": "AE1",
-      "finding_id": "finding-412e0020361549bd930a87506a9080e7",
+      "finding_id": "finding-17893d267a524a4abd40f634da61f5c5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2178,7 +2090,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-80bd8d4e69b54926a58e2d4f7497ee9b",
+      "finding_id": "finding-7bbf9a0f11cf4a9ab92414247c6d7102",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2320,7 +2232,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-680bb54ed6bc4548a11bb745bcad044a",
+      "finding_id": "finding-79f707da3cde49a5a1d47d8fe57a465b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2366,7 +2278,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-854b1c4babcd4e848172ded92be916d4",
+      "finding_id": "finding-0abc429b30ca4bc3a6e6cc53b0d7faf3",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2412,7 +2324,7 @@
     },
     {
       "id": "P6",
-      "finding_id": "finding-93d7bd4aa4ef4fa38acb740600e29e99",
+      "finding_id": "finding-75ddda7077dd4d4a994dedfdc76f4742",
       "category": "System Prompt Leakage",
       "pattern": "Direct Prompt Extraction",
       "severity": "HIGH",
@@ -2445,7 +2357,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-4e1281978d8345daa869edc18df66ba4",
+      "finding_id": "finding-c8937d36d57646b6b3ab30de95781a7a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx skills'.",
       "severity": "MEDIUM",
@@ -2476,7 +2388,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-f65eb166d7ca4606a2d166d2c24442e5",
+      "finding_id": "finding-693a1ecbaaf847028dab05e7e547d216",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx skills'.",
       "severity": "MEDIUM",
@@ -2507,7 +2419,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-52dde559dc874f73a9d24534064a5d6c",
+      "finding_id": "finding-ccd2f348f3b9464691ce441e6d5938dd",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, network.",
       "severity": "MEDIUM",
@@ -2538,7 +2450,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-e77abbb402894325a8f0c6d5c356730f",
+      "finding_id": "finding-88cdae31cfcd493c9f1111ab77436073",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2571,7 +2483,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-ec1e82ca76e54f8380b0763944450b50",
+      "finding_id": "finding-ff97b6f04d194685964c5a7cbe9eb911",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2604,7 +2516,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-13be245ee16d4553aaac2177cf4fd321",
+      "finding_id": "finding-a6fb5f74b0b44926a6a3ef6a39b36b26",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2669,7 +2581,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -2682,7 +2594,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -2695,7 +2607,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -2708,7 +2620,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -2721,7 +2633,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -2762,13 +2674,13 @@
   "execution_successful": true,
   "analysis_completeness": {
     "total_components": 156,
-    "scanned_components": 129,
-    "coverage_percent": 82.7,
+    "scanned_components": 131,
+    "coverage_percent": 84.0,
     "is_complete": false,
     "status": "partial",
     "execution_successful": true,
-    "fully_inspected_files": 129,
-    "partially_inspected_files": 27,
+    "fully_inspected_files": 131,
+    "partially_inspected_files": 25,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
       {
@@ -3156,9 +3068,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 2207,
+          "source_start_offset": 8796,
           "source_end_offset": 10151,
-          "start_line": 75,
+          "start_line": 276,
           "end_line": 325,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3181,9 +3093,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 899,
+          "source_start_offset": 9218,
           "source_end_offset": 10444,
-          "start_line": 27,
+          "start_line": 310,
           "end_line": 350,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3231,9 +3143,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 2049,
+          "source_start_offset": 2108,
           "source_end_offset": 3372,
-          "start_line": 41,
+          "start_line": 42,
           "end_line": 87,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3256,9 +3168,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 290,
+          "source_start_offset": 943,
           "source_end_offset": 3101,
-          "start_line": 8,
+          "start_line": 20,
           "end_line": 80,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3281,9 +3193,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 4233,
+          "source_start_offset": 3870,
           "source_end_offset": 4703,
-          "start_line": 119,
+          "start_line": 108,
           "end_line": 134,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3306,9 +3218,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 478,
+          "source_start_offset": 1603,
           "source_end_offset": 3955,
-          "start_line": 12,
+          "start_line": 32,
           "end_line": 93,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3331,9 +3243,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 1877,
+          "source_start_offset": 4949,
           "source_end_offset": 5320,
-          "start_line": 51,
+          "start_line": 109,
           "end_line": 126,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3356,9 +3268,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 3902,
+          "source_start_offset": 15114,
           "source_end_offset": 15966,
-          "start_line": 112,
+          "start_line": 340,
           "end_line": 372,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3381,9 +3293,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 1709,
+          "source_start_offset": 18530,
           "source_end_offset": 39044,
-          "start_line": 31,
+          "start_line": 442,
           "end_line": 955,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3406,9 +3318,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 2104,
+          "source_start_offset": 2687,
           "source_end_offset": 2831,
-          "start_line": 56,
+          "start_line": 74,
           "end_line": 78,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3431,9 +3343,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 3089,
+          "source_start_offset": 3495,
           "source_end_offset": 4361,
-          "start_line": 65,
+          "start_line": 77,
           "end_line": 109,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3456,35 +3368,10 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 2823,
+          "source_start_offset": 3476,
           "source_end_offset": 3738,
-          "start_line": 64,
+          "start_line": 88,
           "end_line": 94,
-          "unchecked_scope": "remaining_input",
-          "observed_is_lower_bound": false,
-          "full_input_checked": false,
-          "location_precision": "source_span"
-        }
-      },
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
-        "path": "lib/scanners/headers-in-page.mjs",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_tool_misuse"
-        ],
-        "parser_diagnostic": {
-          "cause": "runtime_dependent",
-          "check": "command_string_runtime",
-          "source_start_offset": 1336,
-          "source_end_offset": 1535,
-          "start_line": 34,
-          "end_line": 44,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
           "full_input_checked": false,
@@ -3506,9 +3393,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 2485,
+          "source_start_offset": 2250,
           "source_end_offset": 3440,
-          "start_line": 55,
+          "start_line": 48,
           "end_line": 88,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3556,9 +3443,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 2209,
+          "source_start_offset": 3103,
           "source_end_offset": 8985,
-          "start_line": 56,
+          "start_line": 94,
           "end_line": 273,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3581,9 +3468,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 2720,
+          "source_start_offset": 207,
           "source_end_offset": 31106,
-          "start_line": 72,
+          "start_line": 3,
           "end_line": 864,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3606,9 +3493,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 4359,
+          "source_start_offset": 130,
           "source_end_offset": 60986,
-          "start_line": 58,
+          "start_line": 4,
           "end_line": 1296,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3631,9 +3518,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 9625,
+          "source_start_offset": 11802,
           "source_end_offset": 17541,
-          "start_line": 264,
+          "start_line": 323,
           "end_line": 521,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3681,9 +3568,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 1418,
+          "source_start_offset": 16025,
           "source_end_offset": 21532,
-          "start_line": 46,
+          "start_line": 439,
           "end_line": 576,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3706,9 +3593,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 1517,
+          "source_start_offset": 6866,
           "source_end_offset": 10121,
-          "start_line": 40,
+          "start_line": 196,
           "end_line": 296,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3731,9 +3618,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 1405,
+          "source_start_offset": 1296,
           "source_end_offset": 6347,
-          "start_line": 32,
+          "start_line": 28,
           "end_line": 166,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3756,35 +3643,10 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 1246,
+          "source_start_offset": 2867,
           "source_end_offset": 6325,
-          "start_line": 31,
+          "start_line": 81,
           "end_line": 192,
-          "unchecked_scope": "remaining_input",
-          "observed_is_lower_bound": false,
-          "full_input_checked": false,
-          "location_precision": "source_span"
-        }
-      },
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: command string runtime; location: reported source range; unchecked scope: remaining input. Relevant parser input not fully checked.",
-        "path": "scripts/prepare-investigation-brief.mjs",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_tool_misuse"
-        ],
-        "parser_diagnostic": {
-          "cause": "runtime_dependent",
-          "check": "command_string_runtime",
-          "source_start_offset": 1965,
-          "source_end_offset": 8065,
-          "start_line": 49,
-          "end_line": 231,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
           "full_input_checked": false,
@@ -3806,9 +3668,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 6149,
+          "source_start_offset": 3670,
           "source_end_offset": 17418,
-          "start_line": 132,
+          "start_line": 81,
           "end_line": 437,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -3910,8 +3772,8 @@
       {
         "analyzer_id": "reference_coverage",
         "status": "completed",
-        "planned_work": 14,
-        "completed": 14,
+        "planned_work": 12,
+        "completed": 12,
         "partial": 0,
         "skipped": 0,
         "failed": 0,
@@ -4097,8 +3959,8 @@
         "analyzer_id": "static_patterns_tool_misuse",
         "status": "degraded",
         "planned_work": 156,
-        "completed": 129,
-        "partial": 27,
+        "completed": 131,
+        "partial": 25,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -5091,8 +4953,8 @@
       "Analyzer static_patterns_system_prompt_leakage status: degraded.",
       "Analyzer static_patterns_tool_misuse status: degraded."
     ],
-    "findings_before_filtering": 21,
-    "findings_after_filtering": 21,
+    "findings_before_filtering": 19,
+    "findings_after_filtering": 19,
     "dependency_inspection": {
       "enabled": false,
       "status": "not_requested",

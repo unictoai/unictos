@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "compose-expert",
-    "source": "/tmp/uniscan-fat37l2e/repo/skills/compose-expert",
-    "scanned_at": "2026-11-15T10:30:30.259820+00:00"
+    "source": "/tmp/uniscan-4zt1mgsy/repo/skills/compose-expert",
+    "scanned_at": "2026-11-22T10:50:34.086851+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-4zt1mgsy/repo/skills/compose-expert"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -356,7 +360,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-77df2e212f884d6392c41143fd164c6d",
+      "finding_id": "finding-8a2e653118d24c9c80f55c182d3e1ba0",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -498,7 +502,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-81ca6fcac11d419d95335f96bab49382",
+      "finding_id": "finding-1cc3710f45074f7d9f5c32303b3d4fef",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -640,7 +644,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-e9ccd753451543d98c9b5f24708cc0f0",
+      "finding_id": "finding-baaa33ff615a4328bfc67ab0443a0bd2",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -782,7 +786,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-cc1994f1388f4727bc9441dc63776396",
+      "finding_id": "finding-7729ee1787e040d197a2f71bf33418d3",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -924,7 +928,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-c39b0a81105347a48baccc4179153c8d",
+      "finding_id": "finding-6cc7d4068c0d46f996cbdfaa855e9f1e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -970,7 +974,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-e39cc50ffbb046f68599cc2076612a70",
+      "finding_id": "finding-53bf80d85b074435ab2cf3889b73f7d9",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1016,7 +1020,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5078028a22dc42939ff1d0c6c2eafba6",
+      "finding_id": "finding-b4443ee622174c80b9d5ac5ebcc67d8b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1158,7 +1162,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-dab6c6a316a245de90a8463c68291e6b",
+      "finding_id": "finding-f2165cc1e5f64dcc981ce4ac7deb1b84",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1300,7 +1304,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-73235e2b61da4ed5854a86ad7e164e43",
+      "finding_id": "finding-05f3b6deb42b4234a9e6991ea8f81377",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1346,7 +1350,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f135cbedda254156b01960ee6bebb62f",
+      "finding_id": "finding-fddd54e0c5d446e9b417d94b40e0fe3d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1392,7 +1396,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-3cd317a935404b7abe4275b5ca898c67",
+      "finding_id": "finding-368cba1d5be44618835225192232bb21",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1438,7 +1442,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f1ba9601890e4c32ae339dbc2994d37e",
+      "finding_id": "finding-43ab1af4e7094e84a71d009a9d9b5878",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1484,7 +1488,7 @@
     },
     {
       "id": "MP3",
-      "finding_id": "finding-b19425cf475c40c9968036e8dade8ded",
+      "finding_id": "finding-8a2b53d985e840cf90670a8a025b2ca4",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -1517,7 +1521,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-655025782e71461299d9203b5c48386b",
+      "finding_id": "finding-71273ceb1432467ca69cb41dcfffb76d",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -1552,7 +1556,7 @@
     },
     {
       "id": "P4",
-      "finding_id": "finding-839b8b9685914fab8fe8b47ce6029a94",
+      "finding_id": "finding-d5f142f19571415c8ded9cf654f557f0",
       "category": "Prompt Injection",
       "pattern": "Behavior Manipulation",
       "severity": "MEDIUM",
@@ -1587,7 +1591,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-372df75105dd4f40ad25e419cb84174e",
+      "finding_id": "finding-28e9838eb86d4ddd8231571f6b186dce",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1620,7 +1624,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-5b307889d67142dda642037c8818d688",
+      "finding_id": "finding-dc5b5eedb32c42608f423334b8962482",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1653,7 +1657,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-82957486a1ce4762919d839f0bea51b7",
+      "finding_id": "finding-76b0238c51424a3095db0bd6e7296414",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1686,7 +1690,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-e746db42533846629b35e658e0af23f5",
+      "finding_id": "finding-8e40a89b4fa54625bce49f42a57d0502",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1719,7 +1723,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-c1818992d9ae4023be3d8d206eb05607",
+      "finding_id": "finding-0bbe447e1e954af98ad6f1856a687653",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1752,7 +1756,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-e0c7efa267a84b819ce60a0bac67f1ec",
+      "finding_id": "finding-8a323e9265004191b902061ede0ca015",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1785,7 +1789,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-47e16604748f44f4ae29d39ac14e853c",
+      "finding_id": "finding-7a03f727a6dc4444bc83674018aee0b0",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1818,7 +1822,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-51977fb302c44099909f546f31445a8d",
+      "finding_id": "finding-83456dd327ba44bf8ae54ca63131e6e2",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1883,7 +1887,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1896,7 +1900,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1909,7 +1913,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1922,7 +1926,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1935,7 +1939,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -2166,10 +2170,10 @@
         "parser_diagnostic": {
           "cause": "boundary_unresolved",
           "check": "command_argument_boundary",
-          "source_start_offset": 127569,
-          "source_end_offset": 143343,
-          "start_line": 2701,
-          "end_line": 3042,
+          "source_start_offset": 724102,
+          "source_end_offset": 732304,
+          "start_line": 16083,
+          "end_line": 16286,
           "unchecked_scope": "command_arguments",
           "observed_is_lower_bound": true,
           "full_input_checked": false,

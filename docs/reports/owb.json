@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "owb",
-    "source": "/tmp/uniscan-ho7ghjs5/repo/owb-skills/owb",
-    "scanned_at": "2026-11-15T10:21:41.255734+00:00"
+    "source": "/tmp/uniscan-qphi9y8f/repo/owb-skills/owb",
+    "scanned_at": "2026-11-22T10:41:53.708904+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-qphi9y8f/repo/owb-skills/owb"
+    }
   },
   "risk_assessment": {
     "score": 56,
@@ -76,7 +80,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-3347c38d7ad547af9a35e61db0b3624e",
+      "finding_id": "finding-44779db4ee0d4ba893f836e6d4b5602b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -122,7 +126,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1314941a3f8c4c678c61cbdf6aafe2fb",
+      "finding_id": "finding-c3a39460ddab4878b2d0a02c02f77ecb",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -168,7 +172,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-e17d5f57028a4f91ac310b952564f7ae",
+      "finding_id": "finding-4498b9f6e5fa42a188dd313649ca07e5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -214,7 +218,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-0c666d5654e046028b9d10f28f857d25",
+      "finding_id": "finding-dcc38741924f482bb9baeb552eb9fd2e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -260,7 +264,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5d734bd227cf407a9d14d8079895a5d2",
+      "finding_id": "finding-97fd72f5c11842a98b06bc1c0237489f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -306,7 +310,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b01f3dea4ca64979bf9501ec4ba0e099",
+      "finding_id": "finding-ddd3c9a89a1e4b31a03ff59e0a805d83",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -352,7 +356,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a362a46a9d634543b7f3c53e9a49c468",
+      "finding_id": "finding-f9ba4b2d629b402b9844ed01c11e9dea",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -398,7 +402,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-8997eb53137248db9a8f22aa9abe6ff2",
+      "finding_id": "finding-259b9043a965492bb9a34f6fe64db707",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -429,7 +433,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-7089ea798ec04a0caaf3e65b74f13019",
+      "finding_id": "finding-fda0a716cf144ddea354be8b6d36b60f",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -460,7 +464,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-f13615c87e7f45faae4c732cb1d1fa8c",
+      "finding_id": "finding-a6c751203f3944eb9325dd9c12a8b386",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -523,7 +527,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -536,7 +540,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -549,7 +553,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -562,7 +566,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -575,7 +579,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -616,40 +620,15 @@
   "execution_successful": true,
   "analysis_completeness": {
     "total_components": 6,
-    "scanned_components": 4,
-    "coverage_percent": 66.7,
+    "scanned_components": 5,
+    "coverage_percent": 83.3,
     "is_complete": false,
     "status": "partial",
     "execution_successful": true,
-    "fully_inspected_files": 4,
-    "partially_inspected_files": 2,
+    "fully_inspected_files": 5,
+    "partially_inspected_files": 1,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
-      {
-        "outcome": "partial",
-        "phase": "static",
-        "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector could not determine this command or code fragment's boundaries. Check: expansion boundary; location: reported source range; unchecked scope: expression. Relevant parser input not fully checked.",
-        "path": "SKILL.md",
-        "start_line": null,
-        "end_line": null,
-        "fatal": false,
-        "analyzers": [
-          "static_patterns_tool_misuse"
-        ],
-        "parser_diagnostic": {
-          "cause": "boundary_unresolved",
-          "check": "expansion_boundary",
-          "source_start_offset": 8574,
-          "source_end_offset": 16662,
-          "start_line": 135,
-          "end_line": 315,
-          "unchecked_scope": "expression",
-          "observed_is_lower_bound": false,
-          "full_input_checked": false,
-          "location_precision": "source_span"
-        }
-      },
       {
         "outcome": "partial",
         "phase": "reference_resolution",
@@ -970,8 +949,8 @@
         "analyzer_id": "static_patterns_tool_misuse",
         "status": "degraded",
         "planned_work": 6,
-        "completed": 4,
-        "partial": 2,
+        "completed": 5,
+        "partial": 1,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0

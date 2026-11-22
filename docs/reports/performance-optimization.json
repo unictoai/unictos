@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "performance-optimization",
-    "source": "/tmp/uniscan-_z1xbtl8/repo/skills/performance-optimization",
-    "scanned_at": "2026-11-15T10:18:35.335433+00:00"
+    "source": "/tmp/uniscan-b7lzisn8/repo/skills/performance-optimization",
+    "scanned_at": "2026-11-22T10:38:51.866839+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-b7lzisn8/repo/skills/performance-optimization"
+    }
   },
   "risk_assessment": {
     "score": 10,
@@ -36,7 +40,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-e56e77ef77f745f18bbd6d58e4257cb7",
+      "finding_id": "finding-739b81d803644eb48e6b12d375b9cec5",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx bundlesize'.",
       "severity": "MEDIUM",
@@ -67,7 +71,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-353195a915874fe2b2de9f771a62fe4f",
+      "finding_id": "finding-d65a8a0ddf0a4f5fad521792c5b90636",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx lhci'.",
       "severity": "MEDIUM",
@@ -130,7 +134,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -143,7 +147,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -156,7 +160,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -169,7 +173,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -182,7 +186,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

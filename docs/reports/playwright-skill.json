@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "playwright-skill",
-    "source": "/tmp/uniscan-pqwnsdyr/repo/skills/playwright-skill",
-    "scanned_at": "2026-11-15T10:17:07.622459+00:00"
+    "source": "/tmp/uniscan-flvu7aqo/repo/skills/playwright-skill",
+    "scanned_at": "2026-11-22T10:37:25.947129+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-flvu7aqo/repo/skills/playwright-skill"
+    }
   },
   "risk_assessment": {
     "score": 72,
@@ -76,7 +80,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-1b964b37ad3f4b349488182e0b010dc6",
+      "finding_id": "finding-303f8c04406a4008bf00ef83e1ffe7ff",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -122,7 +126,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-ca447d72bdb14520966b81df7d795abc",
+      "finding_id": "finding-8164ebb8d02343d0b38ecc370efec219",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'env' detected in lib/helpers.js but not covered by declared permissions.",
       "severity": "HIGH",
@@ -153,7 +157,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-14fc62154b5449adafb7e4e17d7c028b",
+      "finding_id": "finding-61d7b95a96584863b8856d73521de02c",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -184,7 +188,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-129a8742107f46f6bd79b0814db9d13f",
+      "finding_id": "finding-22f81a02b62c414895a7414915b82d30",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -215,7 +219,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-c56c5f8cc29e41d08c6a6788ee10f376",
+      "finding_id": "finding-374c2f490ed54cb59db464d8f13c7f80",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -246,7 +250,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-5e46d1b87e3949d1a9719950787f5420",
+      "finding_id": "finding-f3c51f76aa8141ff84cdc5c968be7afa",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -277,7 +281,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-638de800ed9d4248a8f6987fbd6714c1",
+      "finding_id": "finding-8d2513e9155d4f7dabeebc0b8433bb7b",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -308,7 +312,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-2fd85c34870b43ec8dda5c254055163f",
+      "finding_id": "finding-4fe934cda3004c969a36102ed29939c5",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -339,7 +343,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-7e17978f217742ad813230b0c2450906",
+      "finding_id": "finding-764ffff57a554c93a51d10f2f5fc66be",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -370,7 +374,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-9db8bbf240914ccda38e0b0b81fd3c3b",
+      "finding_id": "finding-1418a8a07bb7460d85c4c2eae55615ed",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -401,7 +405,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-6c24fed55b15432db4a3882a531fcbe8",
+      "finding_id": "finding-4eb309c28d244704a1b56272e9145e4a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -432,7 +436,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-f4f5b5f0027e4ee0a4f4b80a6f75fe00",
+      "finding_id": "finding-bacad827daa84b129198320953db707d",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -463,7 +467,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-9ef2a641ae2e4278b7400d7f8c81a67f",
+      "finding_id": "finding-d56f9a6b32c644e991e81f6a6f979ddc",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -494,7 +498,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-ccbf99bf99f64c57ab093ce3ae43bf4a",
+      "finding_id": "finding-6fb0fd71e40943dba5936ea74c54eb4a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -525,7 +529,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-1ca02529e3fa4bc5bbd608f499b29e3e",
+      "finding_id": "finding-f44aa124d1e646198eab67626faa7ca3",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -558,7 +562,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-83f703c205fc43f486123ff9fdd410b8",
+      "finding_id": "finding-b72ba2dfbc864c7a86492f7484ccd53b",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -591,7 +595,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-f2ac1f9f54a34e8abd7108b4b62d30a4",
+      "finding_id": "finding-c3e46fc5e5ad45cc90c32e3afe2f89b7",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -656,7 +660,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -669,7 +673,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -682,7 +686,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -695,7 +699,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -708,7 +712,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -787,7 +791,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "SKILL.md",
         "start_line": null,
         "end_line": null,
@@ -797,7 +801,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 4910,
           "source_end_offset": 4930,
           "start_line": 142,
@@ -893,9 +897,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 688,
+          "source_start_offset": 3855,
           "source_end_offset": 4243,
-          "start_line": 18,
+          "start_line": 98,
           "end_line": 115,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,
@@ -918,9 +922,9 @@
         "parser_diagnostic": {
           "cause": "runtime_dependent",
           "check": "command_string_runtime",
-          "source_start_offset": 893,
+          "source_start_offset": 105,
           "source_end_offset": 3685,
-          "start_line": 30,
+          "start_line": 5,
           "end_line": 96,
           "unchecked_scope": "remaining_input",
           "observed_is_lower_bound": false,

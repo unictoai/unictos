@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "apollo-client",
-    "source": "/tmp/uniscan-9lfz3h03/repo/skills/apollo-client",
-    "scanned_at": "2026-11-15T10:26:24.132802+00:00"
+    "source": "/tmp/uniscan-tpkgtokl/repo/skills/apollo-client",
+    "scanned_at": "2026-11-22T10:46:32.025779+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-tpkgtokl/repo/skills/apollo-client"
+    }
   },
   "risk_assessment": {
     "score": 54,
@@ -156,7 +160,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-8cefac82c2ff42dfaad6aff8fe25e7ec",
+      "finding_id": "finding-d53cbac6d5b041b293e90a131bb36ef8",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -202,7 +206,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-220b95b4da9148b99af810040c325c62",
+      "finding_id": "finding-00b8df6b525b4248bedd70cca32803b2",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -248,7 +252,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a5bb2a6220de42a590795b5269ae549a",
+      "finding_id": "finding-649fe78ae6b444819a6cc18c19900cb5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -390,7 +394,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1a61d8d1ee1047c7b773cf9d37239dbd",
+      "finding_id": "finding-5525092d737d4f3ca287f88329887d02",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -436,7 +440,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4cc81590b662468d8d7c8ff2355ecdfd",
+      "finding_id": "finding-688cb1611dc249c3b334ab0f961fd3cf",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -482,7 +486,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-c81e54ea7c5a491da0403c687609b3bd",
+      "finding_id": "finding-a554f891e4994c6cb4d302b076a12f97",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx react-router'.",
       "severity": "MEDIUM",
@@ -513,7 +517,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-a1dbfa048ee240e0b8c1bb539e1baabe",
+      "finding_id": "finding-23c75da6a262452ab75d7e27a2ffe2f3",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx create-tsrouter-app'.",
       "severity": "MEDIUM",
@@ -576,7 +580,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -589,7 +593,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -602,7 +606,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -615,7 +619,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -628,7 +632,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -717,7 +721,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/caching.md",
         "start_line": null,
         "end_line": null,
@@ -727,7 +731,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 1245,
           "source_end_offset": 1264,
           "start_line": 61,
@@ -767,7 +771,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/mutations.md",
         "start_line": null,
         "end_line": null,
@@ -777,7 +781,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 4218,
           "source_end_offset": 4246,
           "start_line": 201,

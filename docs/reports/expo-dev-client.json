@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "expo-dev-client",
-    "source": "/tmp/uniscan-d2z9mb44/repo/plugins/expo/skills/expo-dev-client",
-    "scanned_at": "2026-11-15T10:17:11.279629+00:00"
+    "source": "/tmp/uniscan-brci28g_/repo/plugins/expo/skills/expo-dev-client",
+    "scanned_at": "2026-11-22T10:37:29.483465+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-brci28g_/repo/plugins/expo/skills/expo-dev-client"
+    }
   },
   "risk_assessment": {
     "score": 10,
@@ -36,7 +40,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-c7fbbdcdf4c44a539c427cf85ef0d728",
+      "finding_id": "finding-786511540d504a6c934b6d7cce70914e",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -67,7 +71,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-f984ecbbddbb45b4a2d579a50b3f5435",
+      "finding_id": "finding-3f26fe33c8184eee982d912bf11b83a9",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx --yes submit-expo-feedback'.",
       "severity": "MEDIUM",
@@ -130,7 +134,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -143,7 +147,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -156,7 +160,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -169,7 +173,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -182,7 +186,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

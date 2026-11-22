@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "resend",
-    "source": "/tmp/uniscan-rdyqlx8d/repo/skills/resend",
-    "scanned_at": "2026-11-15T10:21:19.524396+00:00"
+    "source": "/tmp/uniscan-gzcid2l5/repo/skills/resend",
+    "scanned_at": "2026-11-22T10:41:32.090334+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-gzcid2l5/repo/skills/resend"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -236,7 +240,7 @@
   "issues": [
     {
       "id": "YR1",
-      "finding_id": "finding-67f1364a487c4c9098ed691fc98686aa",
+      "finding_id": "finding-6fae4ff1f8044386a28d289dc11bab24",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_credential_exfiltration_webhook': AI agent skill credential harvesting followed by webhook or external exfiltration [agent_skills]",
       "severity": "CRITICAL",
@@ -267,7 +271,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ea1bc01d246a4b62a3809fc7f9f12d52",
+      "finding_id": "finding-692623877dbc4bda92aae643dbf7b262",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -313,7 +317,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a958f2bc712c44299cbb019563fa7b2d",
+      "finding_id": "finding-97ce0378778441e18080cbf1ec3e76de",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -359,7 +363,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-8b09be641986482e8a4911163e9c269a",
+      "finding_id": "finding-05cd81055a334b66a1cf00fe20d42364",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -405,7 +409,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6cd0474ab5f34722bd93df61a701a425",
+      "finding_id": "finding-71574931053b42149bebcc33860a1499",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -451,7 +455,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f7389b9cc7cd4e7ca4d63abf7659e320",
+      "finding_id": "finding-7edb7fc7a8b3481abd8a88b3e0cfb9b0",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -497,7 +501,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-128d85a035b447b6961267c2b9963d22",
+      "finding_id": "finding-3e606b4ea00d475fa59d740b92238ce2",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env.",
       "severity": "MEDIUM",
@@ -528,7 +532,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-59f2d937e2a44948b4fd52dede88f9b8",
+      "finding_id": "finding-29ddaac6f4e84fe7b733d64d105a73cb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -561,7 +565,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5e5006a51eaf4a76ae46eea5fbe0fb5b",
+      "finding_id": "finding-c91471e071514b65b619beb21ee9485b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -594,7 +598,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8fb6c3214b4245edb73bc20850b69985",
+      "finding_id": "finding-c3ecb66e71f74a76a38e558b12d35188",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -627,7 +631,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ec24df2085c749e298d1681cd32ef561",
+      "finding_id": "finding-686b20aa102c4cb4bc1600fc48526589",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -660,7 +664,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3b2a5de6d63e40128a742c4fe251e735",
+      "finding_id": "finding-eb22fee39d804c36a0ebd181da304284",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -693,7 +697,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d07015e60c34469b9831b19b2ac88127",
+      "finding_id": "finding-9dcfea8f871249188235e8dfc80b458e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -726,7 +730,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-34cccb20dbbe42819811a73187dee0c6",
+      "finding_id": "finding-f1e04af362224cb9a86122f1ac3291fc",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -759,7 +763,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-03dcdabc68af438cb7136ddcc87e43c0",
+      "finding_id": "finding-856130d3eff34a3fa3f03e85d08ddd2b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -792,7 +796,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1f4207c96c014128a20bc7058ad4c9e1",
+      "finding_id": "finding-7ad2aa303e4341b0be19252469d8e15c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -825,7 +829,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-247ae7e2faec4c6c80dbeb5682cccbe5",
+      "finding_id": "finding-c5b46979488f429cb8b8ef21bcc22b86",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -858,7 +862,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-79ccc4ebd19240658466fe044e1364a7",
+      "finding_id": "finding-a36e756221264f73afc5f12f17c914ca",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -891,7 +895,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-9ae1a2ee8cbe44f1a0579bf791ab5301",
+      "finding_id": "finding-20c82f92e4b84af8b9a168a5a7354f37",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx skills'.",
       "severity": "MEDIUM",
@@ -922,7 +926,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a2154f07586a45fe876a447d5052145e",
+      "finding_id": "finding-fb48a1808bd94afb81ef2b934a0bfceb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -955,7 +959,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-121079a1b64b4635a493df7d087852bb",
+      "finding_id": "finding-96faace442a7415ca18d04371e74b14a",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -988,7 +992,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-75f090e856b64a1eb5b8687d363c61f7",
+      "finding_id": "finding-ed7d0961d4864631a389b74701a4f08c",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -1055,7 +1059,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1068,7 +1072,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1081,7 +1085,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1094,7 +1098,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1107,7 +1111,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1386,7 +1390,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/logs.md",
         "start_line": null,
         "end_line": null,
@@ -1396,7 +1400,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 1447,
           "source_end_offset": 1501,
           "start_line": 42,
@@ -1411,7 +1415,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/sending/batch-email-examples.md",
         "start_line": null,
         "end_line": null,
@@ -1421,7 +1425,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 11375,
           "source_end_offset": 11399,
           "start_line": 407,
@@ -1486,7 +1490,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/usage.md",
         "start_line": null,
         "end_line": null,
@@ -1496,7 +1500,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 896,
           "source_end_offset": 934,
           "start_line": 32,

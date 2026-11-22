@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "security-and-hardening",
-    "source": "/tmp/uniscan-96hlnh76/repo/skills/security-and-hardening",
-    "scanned_at": "2026-11-15T10:18:46.372698+00:00"
+    "source": "/tmp/uniscan-q5j162_x/repo/skills/security-and-hardening",
+    "scanned_at": "2026-11-22T10:39:02.853339+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-q5j162_x/repo/skills/security-and-hardening"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -36,7 +40,7 @@
   "issues": [
     {
       "id": "YR4",
-      "finding_id": "finding-c1e84630783d409787846034e2a51622",
+      "finding_id": "finding-8d2ae33010e246d9898c6f144ab9d31e",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_prompt_injection_hidden_instructions': Prompt injection or hidden instructions embedded in AI agent skill text [agent_skills]",
       "severity": "HIGH",
@@ -67,7 +71,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-72715f064c894cdbaa1f662a725ee7d5",
+      "finding_id": "finding-2d53fd58fbbf4d7f96d5fc1d283a91f7",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -113,7 +117,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-d00013d18d5b4c0383788cf26767623f",
+      "finding_id": "finding-f06f91342a894fa19f4eeff4395f938d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -159,7 +163,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9ccee3b9a40c42a9b736327d443ddfaf",
+      "finding_id": "finding-4ef7c18da7a143a7a2052d4678a07590",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -205,7 +209,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-dba6db6e4ab6465b8f75960326ebf196",
+      "finding_id": "finding-4d365f2b29cd4a178ad2a0cb269409b4",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -251,7 +255,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1067ca6e247e4cea80d70dafeccf46f7",
+      "finding_id": "finding-02d4535c421f45a996c0e15a4b2a9130",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -297,7 +301,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-d0d344b2c29f45b0b0a5d4c479d871e0",
+      "finding_id": "finding-c25c6c007475424ab2cc0e4fd0436996",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -343,7 +347,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-564958d3fe4e41328e31baa602819c7f",
+      "finding_id": "finding-8394aeea63f14470b300e4dda381cdad",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -389,7 +393,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-587940c4577e4c9a83ffe0970e3f1eaf",
+      "finding_id": "finding-d31fbe71f02d4b0298290698d4335f64",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -435,7 +439,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-d9087358b14c47c1a152711392fbc9a0",
+      "finding_id": "finding-13c8c28bda3f48cc85e466f0bea7eb8e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -481,7 +485,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-3adbe850186c483bb4867a212f9ac679",
+      "finding_id": "finding-29563f1fdd1949668589f7606b8e73d8",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -527,7 +531,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-19b0af99e5d44290b8a94efeb2a9f4a7",
+      "finding_id": "finding-eaa11a8b18fa472dbed7ff6e70c0508c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -573,7 +577,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-63c006d003fc466eb9634aadaccc337f",
+      "finding_id": "finding-c27bb7e9842648279cd1742fb0079fb2",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -619,7 +623,7 @@
     },
     {
       "id": "MP3",
-      "finding_id": "finding-47aeac2ccec248d4be0a2312be836339",
+      "finding_id": "finding-46fc9e0fa794485985b8eeeff8dc2e62",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -652,7 +656,7 @@
     },
     {
       "id": "SSRF1",
-      "finding_id": "finding-4b19ca5d713e418bbf881f65409df4dc",
+      "finding_id": "finding-92c63b3ae3544be692e432ca6827a5c2",
       "category": "Server-Side Request Forgery",
       "pattern": "Cloud Metadata Access",
       "severity": "HIGH",
@@ -685,7 +689,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-52806bfe7af846808ef7ebde5bceaa60",
+      "finding_id": "finding-fba1bf11fb9746ca9eafcf3f83517bd6",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -718,7 +722,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-6642f3fcda8c4bb6a637cc13d2785277",
+      "finding_id": "finding-57c8365c61294577956c38c8812e4393",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -751,7 +755,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-b3f8f4662f044cd48852efccf186ca58",
+      "finding_id": "finding-b1a3505772534e5995aae3afe9f97bcb",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -784,7 +788,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-bec7ee3321b64c129356379fb20122c3",
+      "finding_id": "finding-b399250bdce647c2a40df0d1458f2379",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -817,7 +821,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-275fd435d77448b1aa1928d5b18ed4dd",
+      "finding_id": "finding-f181d0fd436a466097153e48c85f5316",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -850,7 +854,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-e56d77bbbe0849ce82d254e224c98c47",
+      "finding_id": "finding-76b8372bb5294ed8b2a3f04ce3a8f962",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -915,7 +919,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -928,7 +932,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -941,7 +945,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -954,7 +958,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -967,7 +971,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

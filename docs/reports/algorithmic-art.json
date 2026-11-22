@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "algorithmic-art",
-    "source": "/tmp/uniscan-huyx30j8/repo/skills/algorithmic-art",
-    "scanned_at": "2026-11-15T10:10:57.082233+00:00"
+    "source": "/tmp/uniscan-z9bwwxod/repo/skills/algorithmic-art",
+    "scanned_at": "2026-11-22T10:31:25.119257+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-z9bwwxod/repo/skills/algorithmic-art"
+    }
   },
   "risk_assessment": {
     "score": 25,
@@ -56,7 +60,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-79e7512df0484beebb4e341ec0cf4058",
+      "finding_id": "finding-42308242b8764851a35fc9f576440bcc",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -134,7 +138,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -147,7 +151,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -160,7 +164,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -173,7 +177,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -186,7 +190,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

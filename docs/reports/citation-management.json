@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "citation-management",
-    "source": "/tmp/uniscan-sraaalz9/repo/skills/citation-management",
-    "scanned_at": "2026-11-15T10:20:24.075869+00:00"
+    "source": "/tmp/uniscan-3zsd4cjf/repo/skills/citation-management",
+    "scanned_at": "2026-11-22T10:40:37.525667+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-3zsd4cjf/repo/skills/citation-management"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -236,7 +240,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-13d8c7ce7a5d44949918900b7c8c44a7",
+      "finding_id": "finding-5731aa06232a45468558a1ef768f6431",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -282,7 +286,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-86c1b92425374177b769f740b0ba8d04",
+      "finding_id": "finding-71ad804565774ad2a76539c51e2b582e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -328,7 +332,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b330ee7720064881a6fbf164fdeab395",
+      "finding_id": "finding-bd4a934cd9fc44d9ae9206949cef6f81",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -374,7 +378,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-81bbcda8acab4019a95058e40abd631a",
+      "finding_id": "finding-8fe499f1fdcd4889b70245ec89e1643f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -420,7 +424,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-ccaa93a3c9e84862ae1da3038d7dd42f",
+      "finding_id": "finding-adb034923b5643b2ac155d6664f3b052",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -455,7 +459,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-e1cdb5542b46460a9ffc00aa3f762982",
+      "finding_id": "finding-b954679d13a5450f9552d0dc6eb39ff6",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -488,7 +492,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-7ae5caaa7b6c44278ce7ade1b61aa386",
+      "finding_id": "finding-58e0704f37cc43fca28ba0716035f664",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'env' detected in scripts/extract_metadata.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -519,7 +523,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-a83b022519e6494e88df87738594ab5b",
+      "finding_id": "finding-5e3ec14748bf4ab4a7cd6aaad77f3a92",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -554,7 +558,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-b55df94543b34999844243e20ffb2636",
+      "finding_id": "finding-13dfa98f2b58415e8af428ff15400bb7",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -589,7 +593,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-0e76870c37cf48e6b136c8eaed73eabb",
+      "finding_id": "finding-9704fa32149f49a2b7b8d98c8aa321f8",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -624,7 +628,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-2c49d3efad494ca4a35cd68e93040a6b",
+      "finding_id": "finding-0741d54094f44214a4981b74c8d65cca",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -659,7 +663,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-253e8fb5387e464a991f16f5170bdfbf",
+      "finding_id": "finding-9266a08b1bc94387b195d2d7cd43750a",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -694,7 +698,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-3c3670e104b04c91a9230ec498eab761",
+      "finding_id": "finding-49de7923f6204d86bae4c9dc51df9a5e",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -729,7 +733,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0efdf3f0d8984db2bfab9d3b8672644f",
+      "finding_id": "finding-fb98f183c4434c2bae4ad0e5e2c37446",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -762,7 +766,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-237de42613574cc18c2e727611b22523",
+      "finding_id": "finding-98d9b4e91eb743468f8817c9bd9a74e2",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -795,7 +799,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3561e8ef547e4b8dab82bf3ba6773f2d",
+      "finding_id": "finding-0faed767c21b4f11809c1aa7fbb03914",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -828,7 +832,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a30a139feead46de9bf1defaf818ceeb",
+      "finding_id": "finding-8c39d233c3ec4789b67b8970f7ee507f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -861,7 +865,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ecffbdc606bf46e79c4274fb8f95e40c",
+      "finding_id": "finding-c04e53aa348f4b58a11ea115755d6ffb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -894,7 +898,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b2db0180ce504ca59046c2124ff2ac51",
+      "finding_id": "finding-f00cc29343f24de2aeb52ca16f976344",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -927,7 +931,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c2c5f612bb1c4b03b10c0b11a300f44f",
+      "finding_id": "finding-ee9553da8a814348be04a53b55963f4c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -960,7 +964,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f3045192355d4337a9828f71ec0f11bb",
+      "finding_id": "finding-1f117f26bece4b558e994c4312b3f6a7",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -993,7 +997,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-6cca25b71ee940aa9b30aa83e388724b",
+      "finding_id": "finding-f0dbe893cd884898bb196017d85ffc6b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1026,7 +1030,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-df689b7f026a41688352679885820db4",
+      "finding_id": "finding-fa18436c468e4106bcc3c6f696d6f4a0",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1059,7 +1063,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2b355670835c4866a668eb257810e28e",
+      "finding_id": "finding-ceb1036f87784f168f1326d810fc7427",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1092,7 +1096,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c9f0d1d1bbc14b919c97d5a9cefdb446",
+      "finding_id": "finding-a647522bb6544c4384ec1a2edfc28b31",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1125,7 +1129,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-556a617b68c84c35919a199616827c61",
+      "finding_id": "finding-b65755e32deb474c97356973af198ac1",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1190,7 +1194,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1203,7 +1207,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1216,7 +1220,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1229,7 +1233,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1242,7 +1246,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -1296,7 +1300,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "SKILL.md",
         "start_line": null,
         "end_line": null,
@@ -1306,7 +1310,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 5577,
           "source_end_offset": 5583,
           "start_line": 116,
@@ -1391,7 +1395,7 @@
         "outcome": "partial",
         "phase": "static",
         "reason_code": "static_parse_limit",
-        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: printf invocation; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
+        "message": "A security-relevant expression could not be fully resolved by the bounded static parser. Full inspection depends on information available only when this code runs. Check: runtime command identity; location: reported source range; unchecked scope: command word. Relevant parser input not fully checked.",
         "path": "references/core_workflow.md",
         "start_line": null,
         "end_line": null,
@@ -1401,7 +1405,7 @@
         ],
         "parser_diagnostic": {
           "cause": "runtime_dependent",
-          "check": "printf_invocation",
+          "check": "runtime_command_identity",
           "source_start_offset": 6733,
           "source_end_offset": 6739,
           "start_line": 182,

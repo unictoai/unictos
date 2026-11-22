@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "a11y-ally",
-    "source": "/tmp/uniscan-mn7c6_zu/repo/.claude/skills/a11y-ally",
-    "scanned_at": "2026-11-15T10:25:55.653398+00:00"
+    "source": "/tmp/uniscan-nzv3u_m6/repo/.claude/skills/a11y-ally",
+    "scanned_at": "2026-11-22T10:46:04.625374+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-nzv3u_m6/repo/.claude/skills/a11y-ally"
+    }
   },
   "risk_assessment": {
     "score": 28,
@@ -56,7 +60,7 @@
   "issues": [
     {
       "id": "MP3",
-      "finding_id": "finding-dddc25d161cc43f789e30e3c2ff335ae",
+      "finding_id": "finding-6b83880a4d874ac3b75529c168bc0704",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -89,7 +93,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-57171e12bbbd49b980668a134addfaa5",
+      "finding_id": "finding-64f5f02eeb094a3e836c653f97583c34",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -154,7 +158,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -167,7 +171,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -180,7 +184,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -193,7 +197,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -206,7 +210,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

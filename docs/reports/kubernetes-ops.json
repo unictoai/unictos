@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "kubernetes-ops",
-    "source": "/tmp/uniscan-4jy6e9lu/repo/devops/orchestration/kubernetes-ops",
-    "scanned_at": "2026-11-15T10:25:28.555067+00:00"
+    "source": "/tmp/uniscan-7scnt0u7/repo/devops/orchestration/kubernetes-ops",
+    "scanned_at": "2026-11-22T10:45:38.948425+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-7scnt0u7/repo/devops/orchestration/kubernetes-ops"
+    }
   },
   "risk_assessment": {
     "score": 7,
@@ -86,7 +90,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-45f8c7186c0b4400a7f024bbef0797c9",
+      "finding_id": "finding-ce42d7089e274e089047906b0b2ea18f",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker pull <image>'.",
       "severity": "MEDIUM",
@@ -149,7 +153,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -162,7 +166,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -175,7 +179,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -188,7 +192,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -201,7 +205,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

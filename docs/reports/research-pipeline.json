@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "research-pipeline",
-    "source": "/tmp/uniscan-b1chl5l0/repo/skills/research-pipeline",
-    "scanned_at": "2026-11-15T10:30:36.861578+00:00"
+    "source": "/tmp/uniscan-xhgnbm5y/repo/skills/research-pipeline",
+    "scanned_at": "2026-11-22T10:50:40.681576+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-xhgnbm5y/repo/skills/research-pipeline"
+    }
   },
   "risk_assessment": {
     "score": 19,
@@ -26,7 +30,7 @@
   "issues": [
     {
       "id": "EA2",
-      "finding_id": "finding-0c016eced52548dba7e6ccc09d5e1153",
+      "finding_id": "finding-9b2a6f36e7214c67ba27287a676704eb",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -59,7 +63,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-de2bb0748d734f149c578c0b29507ac4",
+      "finding_id": "finding-7dee1333eee648c589b3b64e2a93bf5e",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -92,7 +96,7 @@
     },
     {
       "id": "EA4",
-      "finding_id": "finding-d8de26085e32491fa329718d6e08bf39",
+      "finding_id": "finding-9950f6ae8d904be9b6551b8da4230276",
       "category": "Excessive Agency",
       "pattern": "Unbounded Resource Access",
       "severity": "MEDIUM",
@@ -157,7 +161,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -170,7 +174,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -183,7 +187,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -196,7 +200,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -209,7 +213,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "xlsx",
-    "source": "/tmp/uniscan-hkjop5ov/repo/skills/xlsx",
-    "scanned_at": "2026-11-15T10:12:06.829450+00:00"
+    "source": "/tmp/uniscan-5zzrkm3x/repo/skills/xlsx",
+    "scanned_at": "2026-11-22T10:32:32.951298+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-5zzrkm3x/repo/skills/xlsx"
+    }
   },
   "risk_assessment": {
     "score": 42,
@@ -546,7 +550,7 @@
   "issues": [
     {
       "id": "E2",
-      "finding_id": "finding-e83088d71bfc47c993c49e322b57b55d",
+      "finding_id": "finding-72b399bfec854d0c974d1c859725a2bd",
       "category": "Data Exfiltration",
       "pattern": "Env Variable Harvesting",
       "severity": "HIGH",
@@ -579,7 +583,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-edd04e0610364342a7e064aca59a8f3a",
+      "finding_id": "finding-072100a18d9043519649d1bbc7f93e44",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, file_read, file_write, network, shell.",
       "severity": "MEDIUM",
@@ -610,7 +614,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-e2dd6492d4414986b5ed6dfb907969e2",
+      "finding_id": "finding-0ffd5c334f334f85bb1e632902d29281",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -645,7 +649,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-266ddf0305374183a46065150076397a",
+      "finding_id": "finding-45f2e1e9449d42ec9c693a4562ed4f49",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -680,7 +684,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-1fccd5bb7be548efb8dbeca0c4a713f8",
+      "finding_id": "finding-a66538df549041a8aa8c6364a3cf1a37",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -715,7 +719,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-b40387af21e4468fba65662b3915a6a3",
+      "finding_id": "finding-d3b82298c8ce4bbebbb553dee792ce33",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -750,7 +754,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-768a30741b79432a9cc4a74d0f998f57",
+      "finding_id": "finding-0a9963a12a10494692722739f8d55a53",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -785,7 +789,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-c95f7a4af3b64ed5b11f130ae0db60e4",
+      "finding_id": "finding-c6843235e165404980360e0410310d04",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -852,7 +856,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -865,7 +869,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -878,7 +882,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -891,7 +895,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -904,7 +908,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

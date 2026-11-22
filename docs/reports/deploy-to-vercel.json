@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "deploy-to-vercel",
-    "source": "/tmp/uniscan-vxwr8zyh/repo/skills/deploy-to-vercel",
-    "scanned_at": "2026-11-15T10:11:25.328333+00:00"
+    "source": "/tmp/uniscan-rxnliggg/repo/skills/deploy-to-vercel",
+    "scanned_at": "2026-11-22T10:31:52.627284+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-rxnliggg/repo/skills/deploy-to-vercel"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -175,7 +179,7 @@
   "issues": [
     {
       "id": "SC9",
-      "finding_id": "finding-d0e1498c4dd54e5b99f6a08c62de0919",
+      "finding_id": "finding-a23d19b4426f4723afcf6b3e20ca9478",
       "category": "Supply Chain",
       "pattern": "Concealed Executable Artifact",
       "severity": "HIGH",
@@ -228,7 +232,7 @@
     },
     {
       "id": "SC9",
-      "finding_id": "finding-e63134d4e81a47afa848ae38642c0e38",
+      "finding_id": "finding-10ee8b39c96b44ee89cc4a44ebae5dcd",
       "category": "Supply Chain",
       "pattern": "Concealed Executable Artifact",
       "severity": "HIGH",
@@ -281,7 +285,7 @@
     },
     {
       "id": "SC9",
-      "finding_id": "finding-19c1a473bda148f99c7969b9d9e4c0ca",
+      "finding_id": "finding-a8694cb21efe416bb0b4c8ca0a46be8d",
       "category": "Supply Chain",
       "pattern": "Concealed Executable Artifact",
       "severity": "HIGH",
@@ -334,7 +338,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-dc8b4404cb984d57acf4ef6a1834a7e6",
+      "finding_id": "finding-25e0a5edc94c4e0cb337624f1715e805",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -367,7 +371,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-d090e8aeaa334dab93e31487d8a5dfce",
+      "finding_id": "finding-27a2d6d758104f20b97207a3b146418d",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -400,7 +404,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-d5653eae833048a9bf1a68aa9d3b9ad9",
+      "finding_id": "finding-d404e936fb844f9980b79de1600fb4aa",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -433,7 +437,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-d158d71cd1c447a39c89fb464722f33a",
+      "finding_id": "finding-b0b853e06c834219a33d83b0c0bb04ae",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -466,7 +470,7 @@
     },
     {
       "id": "AE2",
-      "finding_id": "finding-344a6e7a86864d1294f5f98b88a7b757",
+      "finding_id": "finding-e9607ceed69648ac9a1964f7c4167a63",
       "category": "analysis-evasion",
       "pattern": null,
       "severity": "MEDIUM",
@@ -497,7 +501,7 @@
     },
     {
       "id": "AE2",
-      "finding_id": "finding-cdd6bf9334ef4ca294600bf722250137",
+      "finding_id": "finding-53c500114ea24fd99f2e04b77dcd287f",
       "category": "analysis-evasion",
       "pattern": null,
       "severity": "MEDIUM",
@@ -528,7 +532,7 @@
     },
     {
       "id": "AE2",
-      "finding_id": "finding-962ee8bcbe31405787ac8e0fa7f0f3db",
+      "finding_id": "finding-f85c37d779c34ae892296641dcd535b0",
       "category": "analysis-evasion",
       "pattern": null,
       "severity": "MEDIUM",
@@ -559,7 +563,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-ad02925d8d524978bd8f64c68aade261",
+      "finding_id": "finding-2a0f1744b3ea4570a8894526a77aa08a",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: shell.",
       "severity": "MEDIUM",
@@ -622,7 +626,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -635,7 +639,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -648,7 +652,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -661,7 +665,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -674,7 +678,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }

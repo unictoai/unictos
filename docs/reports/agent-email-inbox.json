@@ -1,8 +1,12 @@
 {
   "skill": {
     "name": "agent-email-inbox",
-    "source": "/tmp/uniscan-z820air7/repo/skills/agent-email-inbox",
-    "scanned_at": "2026-11-15T10:31:34.641104+00:00"
+    "source": "/tmp/uniscan-cslkw8wc/repo/skills/agent-email-inbox",
+    "scanned_at": "2026-11-22T10:51:36.410137+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "/tmp/uniscan-cslkw8wc/repo/skills/agent-email-inbox"
+    }
   },
   "risk_assessment": {
     "score": 100,
@@ -56,7 +60,7 @@
   "issues": [
     {
       "id": "YR1",
-      "finding_id": "finding-e4927c71085d4989a6d3c8780b89b3f9",
+      "finding_id": "finding-97d0aaa358614a35b011414bb8612219",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_credential_exfiltration_webhook': AI agent skill credential harvesting followed by webhook or external exfiltration [agent_skills]",
       "severity": "CRITICAL",
@@ -87,7 +91,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f771e797906c4e0286913d53a42df8d9",
+      "finding_id": "finding-a8581b8af1754c778b259f512730f765",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -133,7 +137,7 @@
     },
     {
       "id": "SC2",
-      "finding_id": "finding-7dec165e93794bf292340ffc6c5d31bd",
+      "finding_id": "finding-e274acdf739340078a722f12e1ed3b3e",
       "category": "Supply Chain",
       "pattern": "External Script Fetching",
       "severity": "HIGH",
@@ -166,7 +170,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-45d3896fd1044f0d90a8f563b2d73dc5",
+      "finding_id": "finding-f0616d0e8d62496bb2c523bf35163cf9",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -199,7 +203,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c57e9d6228764a179f797f5993d97611",
+      "finding_id": "finding-c93c5afc9fc947ab9f47b9102ccb3a2c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -232,7 +236,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ffd5e9c0dd3c4d80861f43b7095efdb4",
+      "finding_id": "finding-572a13fef6874fb1acd6551f8731d255",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -265,7 +269,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b1745f59479545d8ae1299c3a2f40f09",
+      "finding_id": "finding-991a34a543344a058bb2ef3cc9227a8a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -298,7 +302,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-2eb45bf2073e464785d4c153fd903d1c",
+      "finding_id": "finding-de5b275ee5d943e481be207c166ae2b7",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -331,7 +335,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-d147713c7ddc4850b1c0b64758319317",
+      "finding_id": "finding-e3ef6b6de31d4e96b031be0ede5e59e6",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -364,7 +368,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-8ea6778e21c64a0b9f3239ca73677919",
+      "finding_id": "finding-be4a1cb0946348829484e159947ac22c",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -397,7 +401,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-af2facdd4e284007b0c309fd0af73da6",
+      "finding_id": "finding-08c9b45e4e7c401d8d0deb46ccd2db33",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -432,7 +436,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-707f612fb9de4d068508668b3040f872",
+      "finding_id": "finding-00d0d9e3a3d1420bb3696dc1fb7aeab6",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -465,7 +469,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-2dc041e1e026410b951bc349f3b8e39f",
+      "finding_id": "finding-17ba2021c31e4c52b52c8c7409736c71",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx localtunnel'.",
       "severity": "MEDIUM",
@@ -528,7 +532,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -541,7 +545,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -554,7 +558,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -567,7 +571,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
@@ -580,7 +584,7 @@
             "value": "2.12.0",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "c81615007d40e86051a302a3cf897f8a05264928",
+              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
               "source": "package_vcs_metadata"
             }
           }
