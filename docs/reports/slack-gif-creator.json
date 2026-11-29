@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "slack-gif-creator",
-    "source": "/tmp/uniscan-66o0ar91/repo/skills/slack-gif-creator",
-    "scanned_at": "2026-11-22T10:33:45.911211+00:00",
+    "source": "/tmp/uniscan-5ny5kx3m/repo/skills/slack-gif-creator",
+    "scanned_at": "2026-11-29T11:18:16.222861+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-66o0ar91/repo/skills/slack-gif-creator"
+      "source": "/tmp/uniscan-5ny5kx3m/repo/skills/slack-gif-creator"
     }
   },
   "risk_assessment": {
@@ -90,7 +90,7 @@
   "issues": [
     {
       "id": "SC1",
-      "finding_id": "finding-d60dce31b5924173979e80832fe77789",
+      "finding_id": "finding-9fdbdf0ba1f84cb68a3d6ed4e5310ef2",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -123,9 +123,9 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-da13ed8e284948e18dafb64fdcfb2f14",
+      "finding_id": "finding-7d6eedad3d4847fca714e09380ca8b5d",
       "category": "Supply Chain",
-      "pattern": "Unverifiable Dependency: pillow has 16 known advisory(ies) (CVE-2026-112390 (Pillow: Infinite loop in MIC n_frames when the embedded TIFF); CVE-2026-96638 (Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / ab); CVE-2026-112391 (Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tr) +13 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
+      "pattern": "Unverifiable Dependency: pillow has 64 known advisory(ies) (CVE-2026-112390 (Pillow: Infinite loop in MIC n_frames when the embedded TIFF); CVE-2026-96638 (Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / ab); CVE-2026-112391 (Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tr) +61 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
       "confidence": 0.4,
       "location": {
@@ -154,7 +154,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-7447b1c622ea443ca35b0719ea3f2c07",
+      "finding_id": "finding-bc57d17044f349e1bc4b4919af60fd3a",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -187,7 +187,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-c680e6c39a2a47fab32be867d41c71f4",
+      "finding_id": "finding-59eea76394464058a2cc9b71fc13085b",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -220,7 +220,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-907f3dc47d19435fb89938ed51082b59",
+      "finding_id": "finding-c22f10c477974030b993d400b86b2337",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -253,9 +253,9 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-d68d8a3256134f36993f4a8ba5b4b7b8",
+      "finding_id": "finding-673954ddc6ba4c2da930bf59424ab651",
       "category": "Supply Chain",
-      "pattern": "Unverifiable Dependency: numpy has 16 known advisory(ies) (CVE-2014-1859 (Numpy arbitrary file write via symlink attack); CVE-2021-41495 (NumPy NULL Pointer Dereference); CVE-2021-33430 (NumPy Buffer Overflow (Disputed)) +13 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
+      "pattern": "Unverifiable Dependency: numpy has 16 known advisory(ies) (GHSA-2fc2-6r4j-p65h; GHSA-5545-2q6w-2gh6; GHSA-6p56-wp2h-9hxr +13 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
       "confidence": 0.4,
       "location": {
@@ -287,7 +287,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -313,10 +313,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -326,10 +326,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -339,10 +339,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -352,10 +352,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -365,10 +365,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -511,7 +511,7 @@
           "static_patterns_supply_chain_dependencies_output_limit"
         ],
         "observed_records": 214,
-        "limit_records": 16
+        "limit_records": 64
       }
     ],
     "scope_exclusions": [],

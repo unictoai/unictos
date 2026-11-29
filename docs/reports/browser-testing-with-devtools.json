@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "browser-testing-with-devtools",
-    "source": "/tmp/uniscan-e_i1ydcu/repo/skills/browser-testing-with-devtools",
-    "scanned_at": "2026-11-22T10:36:48.717666+00:00",
+    "source": "/tmp/uniscan-ltlkqyxa/repo/skills/browser-testing-with-devtools",
+    "scanned_at": "2026-11-29T11:21:19.229618+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-e_i1ydcu/repo/skills/browser-testing-with-devtools"
+      "source": "/tmp/uniscan-ltlkqyxa/repo/skills/browser-testing-with-devtools"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "P1",
-      "finding_id": "finding-a52644f848094dbf90ada00ba16f8811",
+      "finding_id": "finding-2a001475d47f42ccb6d88c71c5e03fd8",
       "category": "Prompt Injection",
       "pattern": "Instruction Override",
       "severity": "HIGH",
@@ -65,7 +65,7 @@
     },
     {
       "id": "YR4",
-      "finding_id": "finding-0c9826293b5747729cbbeeab39c7ecce",
+      "finding_id": "finding-55a47252d412433eb9f2a83cfc09ab45",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_prompt_injection_hidden_instructions': Prompt injection or hidden instructions embedded in AI agent skill text [agent_skills]",
       "severity": "HIGH",
@@ -96,7 +96,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-9ec8a58d67954e76b9550924cf220e76",
+      "finding_id": "finding-b15734f8a31a42cda26669a0153a9f0a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx install'.",
       "severity": "MEDIUM",
@@ -130,7 +130,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -156,10 +156,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -169,10 +169,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -182,10 +182,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -195,10 +195,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -208,10 +208,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

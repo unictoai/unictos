@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "algorithmic-art",
-    "source": "/tmp/uniscan-z9bwwxod/repo/skills/algorithmic-art",
-    "scanned_at": "2026-11-22T10:31:25.119257+00:00",
+    "source": "/tmp/uniscan-iq4pp540/repo/skills/algorithmic-art",
+    "scanned_at": "2026-11-29T11:15:42.256776+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-z9bwwxod/repo/skills/algorithmic-art"
+      "source": "/tmp/uniscan-iq4pp540/repo/skills/algorithmic-art"
     }
   },
   "risk_assessment": {
@@ -60,7 +60,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-42308242b8764851a35fc9f576440bcc",
+      "finding_id": "finding-0faf4bfa1f5448e3ad454fe089a2c9db",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -109,7 +109,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -135,10 +135,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -148,10 +148,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -161,10 +161,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -174,10 +174,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -187,10 +187,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

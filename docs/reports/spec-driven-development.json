@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "spec-driven-development",
-    "source": "/tmp/uniscan-7jn8sk77/repo/skills/spec-driven-development",
-    "scanned_at": "2026-11-22T10:37:57.201205+00:00",
+    "source": "/tmp/uniscan-svkvaxzz/repo/skills/spec-driven-development",
+    "scanned_at": "2026-11-29T11:22:22.971899+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-7jn8sk77/repo/skills/spec-driven-development"
+      "source": "/tmp/uniscan-svkvaxzz/repo/skills/spec-driven-development"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "EA2",
-      "finding_id": "finding-877b55af1e924e468d6b12a7e017cd07",
+      "finding_id": "finding-374ce0a02f154131bad4f7ae0fd74ba5",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -63,7 +63,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-5ca29714cbde4bac880ebcd352caff16",
+      "finding_id": "finding-a191ea0c48074428904923abf5491804",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -96,7 +96,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-17fcd86973a1477bbe3a24ca6c7d0b06",
+      "finding_id": "finding-1e66bf13a2db4f10be9d84a97df99a54",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -129,7 +129,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-3d36c3bf9a1d476089d64a243d8cfe7d",
+      "finding_id": "finding-3483874f5bbf4197aad24a182fd843ec",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -165,7 +165,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -191,10 +191,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -204,10 +204,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -217,10 +217,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -230,10 +230,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -243,10 +243,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

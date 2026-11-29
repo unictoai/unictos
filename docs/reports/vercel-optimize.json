@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "vercel-optimize",
-    "source": "/tmp/uniscan-il0vsl8v/repo/skills/vercel-optimize",
-    "scanned_at": "2026-11-22T10:36:22.661128+00:00",
+    "source": "/tmp/uniscan-bkl0x4mj/repo/skills/vercel-optimize",
+    "scanned_at": "2026-11-29T11:20:56.371847+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-il0vsl8v/repo/skills/vercel-optimize"
+      "source": "/tmp/uniscan-bkl0x4mj/repo/skills/vercel-optimize"
     }
   },
   "risk_assessment": {
@@ -1580,7 +1580,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-60fce62ed81042df8e6b374adeb93eb3",
+      "finding_id": "finding-27ba1b04324b432cb66366bc5fb98c3a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1626,7 +1626,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-3cb9b6e7001b4070b4610b5deb914bc7",
+      "finding_id": "finding-2231d1fcf7064af2bed15cb9b4c56b69",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1672,7 +1672,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-61e2287404e84243ad47f52d97e7054d",
+      "finding_id": "finding-e71dcdcd208b4c3296cae72cc40af5f0",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1718,7 +1718,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-0e9929e5f8814c639c74a75742a09828",
+      "finding_id": "finding-b95a219d3bb540b7b88738471a676b04",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1764,7 +1764,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-848c47e4f7994f5e8a7d2d2e7bdbddef",
+      "finding_id": "finding-2a03b443ae654037bef76f77c13bbd8c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1810,7 +1810,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4636f45ea63e480ca77caaa9517cec5a",
+      "finding_id": "finding-05263b22d10c4f8897d951ee0c0232b8",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1856,7 +1856,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-44a219626d1444cc97ae0d45182ad2f3",
+      "finding_id": "finding-ed219ffa2d8947e9996e33b85f90549a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1902,7 +1902,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-75776f9d350f4a62a9e9abd62af98d01",
+      "finding_id": "finding-52b1206e9bfa43c6b80f52a3e3d13a8b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1948,7 +1948,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-17893d267a524a4abd40f634da61f5c5",
+      "finding_id": "finding-4f3b2e7962354789a1b369969f1da5b5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2090,7 +2090,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7bbf9a0f11cf4a9ab92414247c6d7102",
+      "finding_id": "finding-8797d95285b445d39941965596e4c6cf",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2232,7 +2232,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-79f707da3cde49a5a1d47d8fe57a465b",
+      "finding_id": "finding-1a7cdf86556c48cbbf290e6a44a1bd26",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2278,7 +2278,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-0abc429b30ca4bc3a6e6cc53b0d7faf3",
+      "finding_id": "finding-37c5d52197e343d1b9022a1b2bcadb1b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2324,7 +2324,7 @@
     },
     {
       "id": "P6",
-      "finding_id": "finding-75ddda7077dd4d4a994dedfdc76f4742",
+      "finding_id": "finding-8212a2b8a82d44c6ad1252a341cdd954",
       "category": "System Prompt Leakage",
       "pattern": "Direct Prompt Extraction",
       "severity": "HIGH",
@@ -2357,7 +2357,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-c8937d36d57646b6b3ab30de95781a7a",
+      "finding_id": "finding-0b8cba822f75446c984949e8814d71ae",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx skills'.",
       "severity": "MEDIUM",
@@ -2388,7 +2388,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-693a1ecbaaf847028dab05e7e547d216",
+      "finding_id": "finding-e9ec0051f33d4d8e82459ea71d162a24",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx skills'.",
       "severity": "MEDIUM",
@@ -2419,7 +2419,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-ccd2f348f3b9464691ce441e6d5938dd",
+      "finding_id": "finding-69cf724fa0cf457cbca4a093392a6c42",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, network.",
       "severity": "MEDIUM",
@@ -2450,7 +2450,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-88cdae31cfcd493c9f1111ab77436073",
+      "finding_id": "finding-e555bf32d56b4a1c9751049fb65c4eed",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2483,7 +2483,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-ff97b6f04d194685964c5a7cbe9eb911",
+      "finding_id": "finding-33a6aef589e2498fbe07edee1817e68c",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2516,7 +2516,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-a6fb5f74b0b44926a6a3ef6a39b36b26",
+      "finding_id": "finding-3fdc282e7b5743d9841d024ebb892fe7",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2552,7 +2552,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -2578,10 +2578,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -2591,10 +2591,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -2604,10 +2604,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -2617,10 +2617,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -2630,10 +2630,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -2683,16 +2683,6 @@
     "partially_inspected_files": 25,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
-      {
-        "outcome": "partial",
-        "phase": "reference_resolution",
-        "reason_code": "reference_missing",
-        "message": "A local path-like reference does not match any bundled artifact, such as a file the skill writes at runtime.",
-        "path": "SKILL.md",
-        "start_line": 5,
-        "end_line": 5,
-        "fatal": false
-      },
       {
         "outcome": "partial",
         "phase": "reference_resolution",
@@ -3977,16 +3967,6 @@
       }
     ],
     "references": [
-      {
-        "source_path": "SKILL.md",
-        "line": 5,
-        "column": 13,
-        "evidence": "version: \"1.2.0\"",
-        "target_path": null,
-        "status": "missing",
-        "disposition": "partial",
-        "reference_kind": "quoted_or_code"
-      },
       {
         "source_path": "SKILL.md",
         "line": 10,

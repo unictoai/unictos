@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "git-workflow-and-versioning",
-    "source": "/tmp/uniscan-k86ryk3t/repo/skills/git-workflow-and-versioning",
-    "scanned_at": "2026-11-22T10:36:34.991336+00:00",
+    "source": "/tmp/uniscan-x72rbctq/repo/skills/git-workflow-and-versioning",
+    "scanned_at": "2026-11-29T11:21:07.053761+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-k86ryk3t/repo/skills/git-workflow-and-versioning"
+      "source": "/tmp/uniscan-x72rbctq/repo/skills/git-workflow-and-versioning"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-b6b1155569864a889d6ec1644c69c9ad",
+      "finding_id": "finding-db8617b2ca974b15900c44becdf8caa8",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -63,7 +63,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-f7374f3babdc4ceb9f89ce3d36d9c017",
+      "finding_id": "finding-ecd96b96f4ad43b7b703e0cc73e33982",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx tsc'.",
       "severity": "MEDIUM",
@@ -97,7 +97,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -123,10 +123,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -136,10 +136,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -149,10 +149,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -162,10 +162,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -175,10 +175,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

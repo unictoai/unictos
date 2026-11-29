@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "exa-search",
-    "source": "/tmp/uniscan-rxv9rww5/repo/skills/exa-search",
-    "scanned_at": "2026-11-22T10:35:26.487184+00:00",
+    "source": "/tmp/uniscan-6n683jcc/repo/skills/exa-search",
+    "scanned_at": "2026-11-29T11:19:54.498460+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-rxv9rww5/repo/skills/exa-search"
+      "source": "/tmp/uniscan-6n683jcc/repo/skills/exa-search"
     }
   },
   "risk_assessment": {
@@ -70,7 +70,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-82a0cd7be17f4abc990cf8a782ffba10",
+      "finding_id": "finding-9756b42bedc04a8b8ec11cfdd411df33",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -103,7 +103,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-4ed7c5a0c7444dfcb269b015d3300dde",
+      "finding_id": "finding-c979aa1a257d4c6481ab6cccb0c6057d",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, file_write.",
       "severity": "MEDIUM",
@@ -134,7 +134,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a0f946e38de04ae18f8bb43db0828ba3",
+      "finding_id": "finding-40d8d10f83214c04864bf6fc98a0dbd9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -167,7 +167,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-82b96a3d874d4b05981b9cc2220bcf9c",
+      "finding_id": "finding-0048fbfef9b84a0fbc9e6f5a47b7ca3b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -200,7 +200,7 @@
     },
     {
       "id": "AST7",
-      "finding_id": "finding-67a3f9e901274ac8a99d6df260b2a969",
+      "finding_id": "finding-9463c50ba1204c109f1dcb1f48dc5f82",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic attribute access via getattr()",
       "severity": "LOW",
@@ -238,7 +238,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -264,10 +264,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -277,10 +277,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -290,10 +290,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -303,10 +303,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -316,10 +316,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -369,16 +369,6 @@
     "partially_inspected_files": 0,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
-      {
-        "outcome": "partial",
-        "phase": "reference_resolution",
-        "reason_code": "reference_missing",
-        "message": "A local path-like reference does not match any bundled artifact, such as a file the skill writes at runtime.",
-        "path": "SKILL.md",
-        "start_line": 7,
-        "end_line": 7,
-        "fatal": false
-      },
       {
         "outcome": "partial",
         "phase": "reference_resolution",
@@ -704,16 +694,6 @@
       }
     ],
     "references": [
-      {
-        "source_path": "SKILL.md",
-        "line": 7,
-        "column": 13,
-        "evidence": "version: \"1.4\"",
-        "target_path": null,
-        "status": "missing",
-        "disposition": "partial",
-        "reference_kind": "quoted_or_code"
-      },
       {
         "source_path": "SKILL.md",
         "line": 22,

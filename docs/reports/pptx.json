@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "pptx",
-    "source": "/tmp/uniscan-j9_ias_w/repo/skills/pptx",
-    "scanned_at": "2026-11-22T10:38:34.716801+00:00",
+    "source": "/tmp/uniscan-1fabynkw/repo/skills/pptx",
+    "scanned_at": "2026-11-29T11:23:07.464669+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-j9_ias_w/repo/skills/pptx"
+      "source": "/tmp/uniscan-1fabynkw/repo/skills/pptx"
     }
   },
   "risk_assessment": {
@@ -580,7 +580,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-2de2aa8c23784e3abbb604194189180a",
+      "finding_id": "finding-cf0c2658b1b04cb3834b747c7de1a3d0",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -613,7 +613,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-0c4407d41ecf4806aad985c42d53a0f4",
+      "finding_id": "finding-467ca2e1f2fe41d780ae4c3dd1bc6b38",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -646,7 +646,7 @@
     },
     {
       "id": "E2",
-      "finding_id": "finding-bbae82c7a63642b1ae7bfa626633c7b7",
+      "finding_id": "finding-3f5afeea606b4e83b62d8201ab09df13",
       "category": "Data Exfiltration",
       "pattern": "Env Variable Harvesting",
       "severity": "HIGH",
@@ -679,7 +679,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-09ce26d107d94fa2884e93fcb8f668de",
+      "finding_id": "finding-3244882fa32b4ad99d8b76c740e5691a",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, file_read, file_write, network, shell.",
       "severity": "MEDIUM",
@@ -710,7 +710,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-106dde6703474c6bb2e84a3900d361c3",
+      "finding_id": "finding-36d1cf0ad0be441495398a1d3d7ba076",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -745,7 +745,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-4394bac1a22a4322af68b96471b3502f",
+      "finding_id": "finding-014d473f212c49d584110cd4829ce725",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -780,7 +780,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-aa7f0e0cacbb4e549b30da18d176fb31",
+      "finding_id": "finding-d39d4129d6ab4f8fb0e093161a2a4472",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -815,7 +815,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-7b92cf081ece42e0b97e75a8ec20dee0",
+      "finding_id": "finding-b47b4430d01d41ce89daa0058e4c755c",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -850,7 +850,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-e090349d9fe04c7c82912941eedfa6aa",
+      "finding_id": "finding-59f0aaef0536491480f2aa913762783a",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -888,7 +888,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -914,10 +914,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -927,10 +927,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -940,10 +940,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -953,10 +953,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -966,10 +966,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

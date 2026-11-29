@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "jest-unit",
-    "source": "/tmp/uniscan-6p17l5h5/repo/packs/qa-essentials/skills/jest-unit",
-    "scanned_at": "2026-11-22T10:46:22.017637+00:00",
+    "source": "/tmp/uniscan-s985yu0w/repo/packs/qa-essentials/skills/jest-unit",
+    "scanned_at": "2026-11-29T11:31:52.907571+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-6p17l5h5/repo/packs/qa-essentials/skills/jest-unit"
+      "source": "/tmp/uniscan-s985yu0w/repo/packs/qa-essentials/skills/jest-unit"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-f56a291848f6430e9be25e8d2e4cbb25",
+      "finding_id": "finding-6c697116f10848648d86231feab67545",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -61,7 +61,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-09d998203f6c46b2907074579cb3bdad",
+      "finding_id": "finding-bfc7416a184c47d9bc03363b48731b58",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -92,7 +92,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d4ecf56641de4a1b9c9cc79a18c81063",
+      "finding_id": "finding-6306ee2a7ae6423692f8ab3cff0220f6",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -123,7 +123,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d112fd0c67ec4d58a67550ce09e9ed38",
+      "finding_id": "finding-1aa4741fdee546a383c6024a5a69ee0a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -154,7 +154,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-335115694bda4846a1b92756712242fc",
+      "finding_id": "finding-8fa8eebbc5e3432396e77a403638bd1c",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -185,7 +185,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-3c5047dc995147b993ab531c1961508b",
+      "finding_id": "finding-4921cbb3bb58402cba87e34c2b353205",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -216,7 +216,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-93a4770041664f979e130e20d4868018",
+      "finding_id": "finding-fe812a73279749f89213e2d23340f18c",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -250,7 +250,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -276,10 +276,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -289,10 +289,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -302,10 +302,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -315,10 +315,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -328,10 +328,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

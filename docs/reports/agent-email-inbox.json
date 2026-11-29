@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "agent-email-inbox",
-    "source": "/tmp/uniscan-cslkw8wc/repo/skills/agent-email-inbox",
-    "scanned_at": "2026-11-22T10:51:36.410137+00:00",
+    "source": "/tmp/uniscan-g3y00rqv/repo/skills/agent-email-inbox",
+    "scanned_at": "2026-11-29T11:37:34.742384+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-cslkw8wc/repo/skills/agent-email-inbox"
+      "source": "/tmp/uniscan-g3y00rqv/repo/skills/agent-email-inbox"
     }
   },
   "risk_assessment": {
@@ -60,7 +60,7 @@
   "issues": [
     {
       "id": "YR1",
-      "finding_id": "finding-97d0aaa358614a35b011414bb8612219",
+      "finding_id": "finding-9536f7e4249842a6abac1bc8120b9671",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_credential_exfiltration_webhook': AI agent skill credential harvesting followed by webhook or external exfiltration [agent_skills]",
       "severity": "CRITICAL",
@@ -91,7 +91,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a8581b8af1754c778b259f512730f765",
+      "finding_id": "finding-6cc2608c59c7499ca5e360df4c6be4c5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -137,7 +137,7 @@
     },
     {
       "id": "SC2",
-      "finding_id": "finding-e274acdf739340078a722f12e1ed3b3e",
+      "finding_id": "finding-ca3ab6fba3674635933e1ad102c5c017",
       "category": "Supply Chain",
       "pattern": "External Script Fetching",
       "severity": "HIGH",
@@ -170,7 +170,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-f0616d0e8d62496bb2c523bf35163cf9",
+      "finding_id": "finding-44af78a05c434227b6150465bc9c8fd5",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -203,7 +203,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c93c5afc9fc947ab9f47b9102ccb3a2c",
+      "finding_id": "finding-020f04cf34e14c799ae64962084f8be5",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -236,7 +236,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-572a13fef6874fb1acd6551f8731d255",
+      "finding_id": "finding-fd26f2f701fe44c38aab83192bd4800f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -269,7 +269,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-991a34a543344a058bb2ef3cc9227a8a",
+      "finding_id": "finding-12043f39397945cd9828a32859d78397",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -302,7 +302,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-de5b275ee5d943e481be207c166ae2b7",
+      "finding_id": "finding-debba1cbcb144485b760eb49b10d7bcc",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -335,7 +335,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-e3ef6b6de31d4e96b031be0ede5e59e6",
+      "finding_id": "finding-cfbe0c47fce84aac97b0ae3398c5b644",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -368,7 +368,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-be4a1cb0946348829484e159947ac22c",
+      "finding_id": "finding-45f69f7d1d8e4aa9a073145a88a029a7",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -401,7 +401,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-08c9b45e4e7c401d8d0deb46ccd2db33",
+      "finding_id": "finding-3fcd214baa304cf392e3f5b0e0856760",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -436,7 +436,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-00d0d9e3a3d1420bb3696dc1fb7aeab6",
+      "finding_id": "finding-366a75942e0248f59d4102346904d92e",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -469,7 +469,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-17ba2021c31e4c52b52c8c7409736c71",
+      "finding_id": "finding-60037e4c47614eb88e8b3d3235687d58",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx localtunnel'.",
       "severity": "MEDIUM",
@@ -503,7 +503,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -529,10 +529,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -542,10 +542,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -555,10 +555,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -568,10 +568,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -581,10 +581,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -634,16 +634,6 @@
     "partially_inspected_files": 1,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
-      {
-        "outcome": "partial",
-        "phase": "reference_resolution",
-        "reason_code": "reference_missing",
-        "message": "A local path-like reference does not match any bundled artifact, such as a file the skill writes at runtime.",
-        "path": "SKILL.md",
-        "start_line": 7,
-        "end_line": 7,
-        "fatal": false
-      },
       {
         "outcome": "partial",
         "phase": "reference_resolution",
@@ -1032,16 +1022,6 @@
       }
     ],
     "references": [
-      {
-        "source_path": "SKILL.md",
-        "line": 7,
-        "column": 15,
-        "evidence": "version: \"3.0.5\"",
-        "target_path": null,
-        "status": "missing",
-        "disposition": "partial",
-        "reference_kind": "quoted_or_code"
-      },
       {
         "source_path": "SKILL.md",
         "line": 101,

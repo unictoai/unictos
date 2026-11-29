@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "brainstorming",
-    "source": "/tmp/uniscan-ozjgd6er/repo/skills/brainstorming",
-    "scanned_at": "2026-11-22T10:37:05.831132+00:00",
+    "source": "/tmp/uniscan-ewzg2imk/repo/skills/brainstorming",
+    "scanned_at": "2026-11-29T11:21:35.266526+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-ozjgd6er/repo/skills/brainstorming"
+      "source": "/tmp/uniscan-ewzg2imk/repo/skills/brainstorming"
     }
   },
   "risk_assessment": {
@@ -100,7 +100,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-756e7f685bc3402fbeca59db9660d61c",
+      "finding_id": "finding-ab436674c6f04c629519898f1151524d",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -133,7 +133,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-653aa2bd0b644a71a2c5e0bfbf56700a",
+      "finding_id": "finding-82edcebf9dab4e05aa63ed989b2d3b27",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, network, shell.",
       "severity": "MEDIUM",
@@ -164,7 +164,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-e0ee4e3d916f442ab7de30abd290002b",
+      "finding_id": "finding-98ebc340dd3f4e96b727a0df98be2f76",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -197,7 +197,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-56e23fee7ab34112a8162d1596e0252c",
+      "finding_id": "finding-f7cca757dd2d412f92c33c28ba2520c8",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -230,7 +230,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-d9bbae7bbee3466a87e123f559a115e2",
+      "finding_id": "finding-0314b468873b414592fa932aa4ed4e35",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -263,7 +263,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-8279278a89b242faaf45bb7604725973",
+      "finding_id": "finding-fc77274d26354b49b1b22bad27f423f3",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -296,7 +296,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-d2a55b01121d4e50b0c12adacb83bbbc",
+      "finding_id": "finding-cc8da82288614dfd911e3957363bbf4d",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -332,7 +332,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -358,10 +358,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -371,10 +371,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -384,10 +384,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -397,10 +397,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -410,10 +410,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

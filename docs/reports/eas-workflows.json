@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "eas-workflows",
-    "source": "/tmp/uniscan-jqpvlitt/repo/plugins/expo/skills/eas-workflows",
-    "scanned_at": "2026-11-22T10:37:34.050346+00:00",
+    "source": "/tmp/uniscan-dwtv_cf1/repo/plugins/expo/skills/eas-workflows",
+    "scanned_at": "2026-11-29T11:22:00.608145+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-jqpvlitt/repo/plugins/expo/skills/eas-workflows"
+      "source": "/tmp/uniscan-dwtv_cf1/repo/plugins/expo/skills/eas-workflows"
     }
   },
   "risk_assessment": {
@@ -60,7 +60,7 @@
   "issues": [
     {
       "id": "LP1",
-      "finding_id": "finding-993c91c0db2249cfa2bf55613e4341f4",
+      "finding_id": "finding-fc7c138bf3b047d08ed4a62cc4578c12",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'network' detected in scripts/fetch.js but not covered by declared permissions.",
       "severity": "HIGH",
@@ -91,7 +91,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1ff188cb59e54c74b7fd8dda3245f17b",
+      "finding_id": "finding-0d6ee146a8a9402784a25b6d0da40f41",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -124,7 +124,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-4001a7719fd04fe6b1bc40efa7d439d5",
+      "finding_id": "finding-6eb8f06d62324bdca7820167779ae0f6",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx -y eas-cli'.",
       "severity": "MEDIUM",
@@ -155,7 +155,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-6a7fdd1288d949ab8393b924d42dbc0d",
+      "finding_id": "finding-94123576b832425e91fdd92558b652e5",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx --yes submit-expo-feedback'.",
       "severity": "MEDIUM",
@@ -186,7 +186,7 @@
     },
     {
       "id": "TR1",
-      "finding_id": "finding-5527bf19e0e04bc394da0beafe45d1b9",
+      "finding_id": "finding-fae1d5b4ff4f43f4a058a61ea556f977",
       "category": "Trigger Abuse",
       "pattern": "Overly Broad Trigger",
       "severity": "LOW",
@@ -220,7 +220,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -246,10 +246,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -259,10 +259,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -272,10 +272,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -285,10 +285,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -298,10 +298,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }

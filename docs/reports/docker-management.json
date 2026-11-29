@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "docker-management",
-    "source": "/tmp/uniscan-q1dsvpfx/repo/devops/containers/docker-management",
-    "scanned_at": "2026-11-22T10:45:34.910789+00:00",
+    "source": "/tmp/uniscan-j1epixo_/repo/devops/containers/docker-management",
+    "scanned_at": "2026-11-29T11:31:07.494673+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-q1dsvpfx/repo/devops/containers/docker-management"
+      "source": "/tmp/uniscan-j1epixo_/repo/devops/containers/docker-management"
     }
   },
   "risk_assessment": {
@@ -40,7 +40,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-be41c770ada84a6299e01adbbd1a0246",
+      "finding_id": "finding-c3e74ef0c579421faa013c2cb8515e8f",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -71,7 +71,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-03637235f765434e9d0b0d70620f5d40",
+      "finding_id": "finding-1708e11b64664649ba0d61fa76ecb57c",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -102,7 +102,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-52cfc3fc2d894d45aae42f059bbb9608",
+      "finding_id": "finding-67137cb6809d438eb04d91977325f5f7",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -133,7 +133,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d94091058daf4b6d9a436296b9bb672b",
+      "finding_id": "finding-4b49103cabd7470f979a5d9389b709cd",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -164,7 +164,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-b37898ca4d764e689d816f678bcb342e",
+      "finding_id": "finding-783147708be4429ea16173e6a8729797",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -195,7 +195,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-65cd544783c54ee38dd62e2db1fa7282",
+      "finding_id": "finding-ae37c400b88f46e1b806efd9b933575f",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -226,7 +226,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-1949a1e72b664dd69e6b5912f2f97941",
+      "finding_id": "finding-8a76b012b0fe4df79fd59b7e1d53acf7",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -257,7 +257,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-49e93a153ba84fb2851c27c2bff0acd6",
+      "finding_id": "finding-409f3ea9001945818ac4e47ce7e4d757",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -d'.",
       "severity": "MEDIUM",
@@ -288,7 +288,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-b919a5538226418fb8977e18eacf580e",
+      "finding_id": "finding-0347a2735143491f81d8a1302cdbbef2",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -v'.",
       "severity": "MEDIUM",
@@ -319,7 +319,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-917cdb128e664acdaa23862f53d27f41",
+      "finding_id": "finding-3f4a928181774573913eccf1a9d79a1f",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -v'.",
       "severity": "MEDIUM",
@@ -350,7 +350,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-7c8dad23def14b8cb033df59db34a4dc",
+      "finding_id": "finding-31e336572285443d9138fcc96e75d465",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -v'.",
       "severity": "MEDIUM",
@@ -381,7 +381,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-0526ddb7330a48f1ae3db1ab305ce154",
+      "finding_id": "finding-0d97cbb85aa941118638bb824aa5b0a4",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -v'.",
       "severity": "MEDIUM",
@@ -412,7 +412,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-90e056b4a54d494da1e95ab4c49219ef",
+      "finding_id": "finding-ef96613082484ca2a351429c0764eefe",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run --tmpfs'.",
       "severity": "MEDIUM",
@@ -443,7 +443,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-918dcb4574a645c39017428e95fb3470",
+      "finding_id": "finding-336e33c72fad47f5b2a74ea7c17be4cc",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -it'.",
       "severity": "MEDIUM",
@@ -474,7 +474,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-6d17ddf705184e19a519a52a1f8eed1c",
+      "finding_id": "finding-a812c68aa8114bed9adcc06591e79f65",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -it'.",
       "severity": "MEDIUM",
@@ -505,7 +505,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-939ca05e12d249a390f5e0630a4f9563",
+      "finding_id": "finding-26c5546b629f48bea3047c93615428f7",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run -it'.",
       "severity": "MEDIUM",
@@ -536,7 +536,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-b92535fe042a4d95aaa50caa1617bccb",
+      "finding_id": "finding-82634feafea54a668a52400899aadf88",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker pull myregistry.com/myapp:v1.0'.",
       "severity": "MEDIUM",
@@ -567,7 +567,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-e69268d58a2542f9a2a3fb362dd6b10b",
+      "finding_id": "finding-1a5db90119904c2a8da1a26230c1e429",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -600,7 +600,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-ce0f6f40c856494e8225b4394657a945",
+      "finding_id": "finding-a64eb7e5130048b887a0703376bceac3",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker pull nginx:latest'.",
       "severity": "MEDIUM",
@@ -631,7 +631,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-7b03c5a26d474ea693f6076388b0830c",
+      "finding_id": "finding-39d339c8f614458ebaab78ebe7f898c8",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run --network'.",
       "severity": "MEDIUM",
@@ -662,7 +662,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-0f5d21f94b8a47ca8401963451e67074",
+      "finding_id": "finding-a574c660971b4bdfa8e8b621e25693a9",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run --mount'.",
       "severity": "MEDIUM",
@@ -696,7 +696,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.12.0",
+    "skillspector_version": "2.13.7",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -722,10 +722,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -735,10 +735,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -748,10 +748,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -761,10 +761,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -774,10 +774,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.12.0",
+            "value": "2.13.7",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
               "source": "package_vcs_metadata"
             }
           }
@@ -827,16 +827,6 @@
     "partially_inspected_files": 0,
     "entirely_uninspected_files": 0,
     "ledger_exceptions": [
-      {
-        "outcome": "partial",
-        "phase": "reference_resolution",
-        "reason_code": "reference_missing",
-        "message": "A local path-like reference does not match any bundled artifact, such as a file the skill writes at runtime.",
-        "path": "SKILL.md",
-        "start_line": 7,
-        "end_line": 7,
-        "fatal": false
-      },
       {
         "outcome": "partial",
         "phase": "reference_resolution",
@@ -1198,16 +1188,6 @@
       }
     ],
     "references": [
-      {
-        "source_path": "SKILL.md",
-        "line": 7,
-        "column": 13,
-        "evidence": "version: \"1.0\"",
-        "target_path": null,
-        "status": "missing",
-        "disposition": "partial",
-        "reference_kind": "quoted_or_code"
-      },
       {
         "source_path": "SKILL.md",
         "line": 48,
