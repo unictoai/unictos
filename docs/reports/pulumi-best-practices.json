@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "pulumi-best-practices",
-    "source": "/tmp/uniscan-day25ji8/repo/pulumi/skills/pulumi-best-practices",
-    "scanned_at": "2026-11-29T11:33:32.175088+00:00",
+    "source": "/tmp/uniscan-ew81z3eh/repo/pulumi/skills/pulumi-best-practices",
+    "scanned_at": "2026-12-06T11:25:05.222280+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-day25ji8/repo/pulumi/skills/pulumi-best-practices"
+      "source": "/tmp/uniscan-ew81z3eh/repo/pulumi/skills/pulumi-best-practices"
     }
   },
   "risk_assessment": {
@@ -52,7 +52,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -78,10 +78,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -91,10 +91,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -104,10 +104,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -117,10 +117,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -130,10 +130,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

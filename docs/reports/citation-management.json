@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "citation-management",
-    "source": "/tmp/uniscan-jl3tmi3c/repo/skills/citation-management",
-    "scanned_at": "2026-11-29T11:25:19.398203+00:00",
+    "source": "/tmp/uniscan-93p1qe_x/repo/skills/citation-management",
+    "scanned_at": "2026-12-06T11:18:41.135198+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-jl3tmi3c/repo/skills/citation-management"
+      "source": "/tmp/uniscan-93p1qe_x/repo/skills/citation-management"
     }
   },
   "risk_assessment": {
@@ -240,7 +240,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-0cbd8c90358d4628931f82abe2b74d13",
+      "finding_id": "finding-c5a2f4c23bc54f11b23de90ab238c10d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -286,7 +286,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9be98ab24ea640ba86df425e8cd8686b",
+      "finding_id": "finding-480fc41a809545b0bdcef20d14bb8572",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -332,7 +332,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-075356165d4b4024bba14493b6624532",
+      "finding_id": "finding-b85007b222964b23abbf9f913aa609d9",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -378,7 +378,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ac68e61a0d45457b9ede55078ac5f33c",
+      "finding_id": "finding-fcb8aecf454b4fd693bea292fa0ebc20",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -424,7 +424,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-8e804a7262af43c4b92be779fd91e926",
+      "finding_id": "finding-6a43abe1e6fb4a44ba9ce8cc8139b32d",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -459,7 +459,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-0b76df521eb94c3a8bd46791cd0244ca",
+      "finding_id": "finding-b6f3c2981ef84818817e2d084570e744",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -492,7 +492,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-68f7262131524c5fb64eb640fa2ea987",
+      "finding_id": "finding-80b84a38673644938e6542b3f47ac76f",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'env' detected in scripts/extract_metadata.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -523,7 +523,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-1542af9e1d054d018d1c0e84ef691bc9",
+      "finding_id": "finding-0b6776d8368b4131a5c269a5a0a841c7",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -558,7 +558,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-f9dde1eadfed46828bc88685e894d838",
+      "finding_id": "finding-b90a28dce6a34d6fa99ac3e6967ef397",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -593,7 +593,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-48b118da51834b45bf1c8c69f034cc27",
+      "finding_id": "finding-9eacc2c46cbb411295c226883c711270",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -628,7 +628,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-b8e7a53ae9e746f1851b532fd479fc43",
+      "finding_id": "finding-8e50baa80a664a06a8474fbee5e8fe17",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -663,7 +663,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-08df766c43a5416582b00b9967972154",
+      "finding_id": "finding-6298beea4ac34c0bbc70b9fa9be22a69",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -698,7 +698,7 @@
     },
     {
       "id": "AST3",
-      "finding_id": "finding-298f0560709a49ec8c121fc50431e620",
+      "finding_id": "finding-533c21d62e4a430eae6b0e7c9feb4a85",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic import via __import__()",
       "severity": "MEDIUM",
@@ -733,7 +733,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7e3f02850bec45de8d64371af15973f4",
+      "finding_id": "finding-a3951941b162487caf95efc1aecafd9a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -766,7 +766,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a6652cabec7d4a5ba116758a269263af",
+      "finding_id": "finding-fe2ae244ffdc4b3cadb0bc107ba99a6e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -799,7 +799,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d63f3c2e9478462ab44ec24b61fc9d59",
+      "finding_id": "finding-c7e9039dd39b4604b62147288118af81",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -832,7 +832,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8dee88e5c317455aa4019fd73ca92b38",
+      "finding_id": "finding-80f4eeea806f46b69f2965c2ca0488dd",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -865,7 +865,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-99f7eb38546a4d5f91a5d995a669a2da",
+      "finding_id": "finding-0ffa0a608ee649b7bbd51810bfd7f84a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -898,7 +898,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d1a9549662874a97a1bdc5cf861eb5a6",
+      "finding_id": "finding-520b348233474dd38b174140a318f93f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -931,7 +931,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-fb700ce4d717484fbb9b7793c08629e1",
+      "finding_id": "finding-d900beb3095d4b8faeefa8eba8032f99",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -964,7 +964,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2e39fe250da54d10ae0aa9c0a88352c6",
+      "finding_id": "finding-e549b3bc1a3e478bbfb5d502fadcfbea",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -997,7 +997,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-ab0a7daf06cc4f9d98bab337e4b358c3",
+      "finding_id": "finding-a0f2b2419f5448fbba08212f95384cef",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1030,7 +1030,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-fd4de34d55634d4091d19552a3372c91",
+      "finding_id": "finding-6224919895944e59ad09f8e0a373ef0f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1063,7 +1063,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-72a9f9ce09044182a335af20dd614cd6",
+      "finding_id": "finding-47af3f363d6c4f0cb72d843f743ec76b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1096,7 +1096,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2ab68ea19bd84e28bb8fbd8e1f886aae",
+      "finding_id": "finding-61bc5356c75b4809aa3228960c8df0f4",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1129,7 +1129,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8d3e6abe115448f1988cb0442eb2ec6a",
+      "finding_id": "finding-9a18cae179c543fdb8b75c5894669c02",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1165,7 +1165,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -1191,10 +1191,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1204,10 +1204,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1217,10 +1217,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1230,10 +1230,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1243,10 +1243,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

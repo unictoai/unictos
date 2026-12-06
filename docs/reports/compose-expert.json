@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "compose-expert",
-    "source": "/tmp/uniscan-fdl48mql/repo/skills/compose-expert",
-    "scanned_at": "2026-11-29T11:36:43.807807+00:00",
+    "source": "/tmp/uniscan-fo06j8rt/repo/skills/compose-expert",
+    "scanned_at": "2026-12-06T11:27:08.521827+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-fdl48mql/repo/skills/compose-expert"
+      "source": "/tmp/uniscan-fo06j8rt/repo/skills/compose-expert"
     }
   },
   "risk_assessment": {
@@ -360,7 +360,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-d85713ea15744b0793753399dcc71342",
+      "finding_id": "finding-bce189d5cda343628497a31a59cfc5b5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -502,7 +502,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-e8518fc2afc24025b0b6f1606a8b0f2d",
+      "finding_id": "finding-87bb729557964e30b8f03995bc9b143e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -644,7 +644,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ab91cbbca9074a6f8a31e4fd4cbba396",
+      "finding_id": "finding-b8d9b52a684a48e48644a17888fc2349",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -786,7 +786,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-db34049b5bf94d8eb718e63173c7ba6f",
+      "finding_id": "finding-5d5e443dad1243b0b51f964fabed2f97",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -928,7 +928,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f6017597f0524fa59d737d2bf4af078c",
+      "finding_id": "finding-e2dc733122784462a29e3c9392d767a8",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -974,7 +974,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-618e934e703d463a87907c3939b63ac2",
+      "finding_id": "finding-6b79849134044a70b1aa5be90b45a08c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1020,7 +1020,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-50fedb183fb447f8a7c4e9d12571debc",
+      "finding_id": "finding-87fc6a5dd3754c108846350024fe3478",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1162,7 +1162,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1cc177676d2d41eeaae665382b0aa7f0",
+      "finding_id": "finding-8b0e143fcec44170b628bfb0c9401816",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1304,7 +1304,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-dd48940e8e104ca795ad2fd8192bf690",
+      "finding_id": "finding-14bc332a4c294286bded86cfdc0afba5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1316,7 +1316,7 @@
       },
       "finding": "references/source-code/material3-source.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "- Material3 components \u2192 `references/source-code/material3-source.md`",
       "intent": null,
       "tags": [
@@ -1328,6 +1328,18 @@
         "target_path": "references/source-code/material3-source.md",
         "target_disposition": "partial",
         "reasons": [
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.25001019
+            }
+          },
           {
             "reason_code": "static_parse_limit",
             "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
@@ -1350,7 +1362,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f629d4b4f83f4abd81cb1ff5f6f290b3",
+      "finding_id": "finding-9d4abef1e342446a9ee4fbf4e6e7f3bc",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1362,7 +1374,7 @@
       },
       "finding": "references/source-code/material3-source.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "| Material3 | `references/source-code/material3-source.md` | MaterialTheme.kt, ColorScheme.kt, Button.kt, Scaffold.kt, TextField.kt, NavigationBar.kt |",
       "intent": null,
       "tags": [
@@ -1374,6 +1386,18 @@
         "target_path": "references/source-code/material3-source.md",
         "target_disposition": "partial",
         "reasons": [
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.25001019
+            }
+          },
           {
             "reason_code": "static_parse_limit",
             "message": "A security-relevant expression could not be fully resolved by the bounded static parser.",
@@ -1396,7 +1420,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-561353de2deb40899f554cbbe4c29d58",
+      "finding_id": "finding-03ad0a8aa08d4edc8adb2f675018a2d7",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1442,7 +1466,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-cb0814d4b2844a4b9aed1e06c95eb614",
+      "finding_id": "finding-ccb17ac1d52c4462818d657171f01d94",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1488,7 +1512,7 @@
     },
     {
       "id": "MP3",
-      "finding_id": "finding-29d9a62f3ea340d0af77ce21c2fc5fa8",
+      "finding_id": "finding-fa89a677eddb40cb8de1bd4c086af02d",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -1521,7 +1545,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-bc7840b83a00487db300d2508891a67b",
+      "finding_id": "finding-029e79b66bc84591b1a0f8aa4b224c89",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -1556,7 +1580,7 @@
     },
     {
       "id": "P4",
-      "finding_id": "finding-9a752dd148a64cfeb7754739b613a471",
+      "finding_id": "finding-ecdf9e35919a4ca3a7a8b5cc6120ea9e",
       "category": "Prompt Injection",
       "pattern": "Behavior Manipulation",
       "severity": "MEDIUM",
@@ -1591,7 +1615,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-64f05cb8dc6d41fda1affb7f351f28c0",
+      "finding_id": "finding-83405ee34e2f4c2e85e079024f338f54",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1624,7 +1648,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-18791fc361144d9c9d333b1c96632e7b",
+      "finding_id": "finding-e897931e1678415a914b57b68884cf24",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1657,7 +1681,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-cb63158e18e6498f8d6933a289739097",
+      "finding_id": "finding-0a8f60acbcb7420d8d4243680c10fbee",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1690,7 +1714,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-be9b4b81a2034ef08734e88ba96cc015",
+      "finding_id": "finding-6674943b3aff48f2bed7326ea0f4f5c6",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -1723,7 +1747,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-b6fdc9df5585423da1196179a48c1385",
+      "finding_id": "finding-254d709f06ce4173a54cc9c16b8369c3",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1756,7 +1780,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-71eca60276ba47889226f97f559714da",
+      "finding_id": "finding-707f559f8a1840199509cb384a9dbfc5",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1789,7 +1813,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-8bec4cfb624240e78c4647921be26e5d",
+      "finding_id": "finding-6c2fa876d37a498a9ad51e9c1607d46a",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1822,7 +1846,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-3377eeaac1cd40ed9dc79f9c08086ef8",
+      "finding_id": "finding-47763c5b0236448ca3a9bd76e1ab009f",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -1858,7 +1882,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -1884,10 +1908,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1897,10 +1921,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1910,10 +1934,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1923,10 +1947,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -1936,10 +1960,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -2154,6 +2178,21 @@
           "observed_characters": 8192,
           "limit_characters": 8192
         }
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
+        "reason_code": "runtime_limit",
+        "message": "Inspection reached its configured runtime limit.",
+        "path": "references/source-code/material3-source.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_data_exfiltration"
+        ],
+        "observed_seconds": 0.25001019,
+        "limit_seconds": 0.25
       },
       {
         "outcome": "partial",
@@ -2446,10 +2485,10 @@
       },
       {
         "analyzer_id": "static_patterns_data_exfiltration",
-        "status": "completed",
+        "status": "degraded",
         "planned_work": 34,
-        "completed": 34,
-        "partial": 0,
+        "completed": 33,
+        "partial": 1,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -3540,6 +3579,7 @@
     "limitations": [
       "Analyzer static_patterns_agent_snooping status: degraded.",
       "Analyzer static_patterns_anti_refusal status: degraded.",
+      "Analyzer static_patterns_data_exfiltration status: degraded.",
       "Analyzer static_patterns_deserialization status: degraded.",
       "Analyzer static_patterns_excessive_agency status: degraded.",
       "Analyzer static_patterns_harmful_content status: degraded.",

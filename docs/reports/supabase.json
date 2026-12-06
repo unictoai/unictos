@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "supabase",
-    "source": "/tmp/uniscan-3936e29i/repo/skills/supabase",
-    "scanned_at": "2026-11-29T11:19:09.156304+00:00",
+    "source": "/tmp/uniscan-uh0b_opx/repo/skills/supabase",
+    "scanned_at": "2026-12-06T11:13:36.987511+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-3936e29i/repo/skills/supabase"
+      "source": "/tmp/uniscan-uh0b_opx/repo/skills/supabase"
     }
   },
   "risk_assessment": {
@@ -60,7 +60,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-de2683f9fbbe4be0a4ed121b6b254840",
+      "finding_id": "finding-698c4af547b2472e946dc6f852dfb126",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -93,7 +93,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-0993d39d203e4b3887ea700d9ad871c9",
+      "finding_id": "finding-4b5ab495d3d74f78be24e46a0cf7db67",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -126,7 +126,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-034e9a2a99e44630b4f62e3eab2deade",
+      "finding_id": "finding-defba6faeac3417e9485d8033037df05",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -159,7 +159,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-dd861cf06190498687c46b8d7081d004",
+      "finding_id": "finding-fc899b4108d94cd7a171a323d178a331",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -192,7 +192,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-348e485762d74a039cbc147f9dde5fbc",
+      "finding_id": "finding-87e540e833474977b4271ecdbaf2c582",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -225,7 +225,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-5af0fbf25f7b4ff08354b16542bd51ff",
+      "finding_id": "finding-0067fc3fbf19425497bcbf8988cd7dfd",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -258,7 +258,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-7b3acbe0f99e4af2ac807c55234ef08b",
+      "finding_id": "finding-45f80fe11ad34a63a29f3c2185980147",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -291,7 +291,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-a8e151cd0b934e9d80370a2610b36b00",
+      "finding_id": "finding-beca6fa29f9b4420b9626e656987ec6d",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -324,7 +324,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-cf6685c31d934960b22f739396a1f5d8",
+      "finding_id": "finding-d04cfe21f8014df5ac2d75f421265d89",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -357,7 +357,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-8452091b3f51470c9795ea2063685911",
+      "finding_id": "finding-d5b8f89d971d4ce1be8af4bcbbbf3a82",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -390,7 +390,7 @@
     },
     {
       "id": "AS2",
-      "finding_id": "finding-22dfc204a2724d3f99fc6b5b99935e00",
+      "finding_id": "finding-63fc7a9b40cd482a8974381020fe7950",
       "category": "Agent Snooping",
       "pattern": "MCP Config Access",
       "severity": "HIGH",
@@ -423,7 +423,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-bd6606d2388345b489012cf0cb3c8b4e",
+      "finding_id": "finding-95dd29f94e3c4471aeece1955025ead1",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -456,7 +456,7 @@
     },
     {
       "id": "PE1",
-      "finding_id": "finding-1bcb268f13ec4abd817a64160db91ec7",
+      "finding_id": "finding-f01cf4f99bfe4d0da4c7b27b85b5e605",
       "category": "Privilege Escalation",
       "pattern": "Excessive Permissions",
       "severity": "LOW",
@@ -492,7 +492,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -518,10 +518,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -531,10 +531,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -544,10 +544,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -557,10 +557,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -570,10 +570,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

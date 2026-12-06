@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "resend-cli",
-    "source": "/tmp/uniscan-1p93g8m0/repo/skills/resend-cli",
-    "scanned_at": "2026-11-29T11:26:33.115130+00:00",
+    "source": "/tmp/uniscan-ayykdh0a/repo/skills/resend-cli",
+    "scanned_at": "2026-12-06T11:19:54.959626+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-1p93g8m0/repo/skills/resend-cli"
+      "source": "/tmp/uniscan-ayykdh0a/repo/skills/resend-cli"
     }
   },
   "risk_assessment": {
@@ -200,7 +200,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-0e074ad4d8e84bf6bc9e9efae0cc202c",
+      "finding_id": "finding-72e5b384e8374c2aaafa46d3e1ed08a7",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -246,7 +246,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4325aea149274175b1ba78ead0e85668",
+      "finding_id": "finding-bc0c79e02d90423d9e6a92cc4a913137",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -292,7 +292,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f656feebae7d4f0c957b6561e6429686",
+      "finding_id": "finding-d85e172d942d405e809b9a3795ceb261",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -338,7 +338,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1ed194e2332e499cb67d26ad2610cfa7",
+      "finding_id": "finding-2c53533507fa458c8f20eda82efc1cec",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -384,7 +384,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-29d950025af44c82bbdddc59954b6f34",
+      "finding_id": "finding-a7ba2223a5c94ecb93dd5eebe19339ea",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -417,7 +417,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-4ad1bfccdb6545b28a7234a2b7b233a1",
+      "finding_id": "finding-fa7d6100a18b4487b63b76ce93eb5b6d",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -450,7 +450,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-bf645d12591443e1b3d7ac95250032bd",
+      "finding_id": "finding-838e64431af942f783a48c402f59ce85",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -483,7 +483,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-9bea62e4e9084a988d65b78f281bc050",
+      "finding_id": "finding-5c0302c236914b11b64953cc865048e4",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -516,7 +516,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-2bb53d7d32224b25894fc3b6221afa6f",
+      "finding_id": "finding-8c93944abf0948c788030cfddcd12ea0",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -549,7 +549,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-b961024406304d038dc3207f1c99e527",
+      "finding_id": "finding-c2867e575cec46229cae7fe9b2db1932",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -582,7 +582,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-dcb3501395344182be0079ddf8418da9",
+      "finding_id": "finding-394d44109f924d269e4a4db1f3b1a6c7",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -615,7 +615,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-5adbf57dad6047bcae0f6bdafc19c00d",
+      "finding_id": "finding-617bb4c46c824ff388519121dafc2cfc",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -648,7 +648,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-c65e12bc5eeb4224bd2234f40a44dbd8",
+      "finding_id": "finding-7fa7f6e45d78429cada5813a65d12a51",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -681,7 +681,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-89f08291f0c84db0b17f1ec253182eb3",
+      "finding_id": "finding-c38013111bdb42b285ae313f4ee6f886",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -714,7 +714,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-18dd444d04c44951b99dd3125c2fba1b",
+      "finding_id": "finding-2e17730aa9e64127b1136f4c8e694dfc",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -747,7 +747,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-f3ce79dabf504fab97006e2c7a6162f8",
+      "finding_id": "finding-2e13d6c6902c40609f1132a1958b1c40",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -783,7 +783,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -809,10 +809,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -822,10 +822,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -835,10 +835,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -848,10 +848,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -861,10 +861,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "datalad",
-    "source": "/tmp/uniscan-xyqhdq4l/repo/skills/datalad",
-    "scanned_at": "2026-11-29T11:27:37.723617+00:00",
+    "source": "/tmp/uniscan-jzxm_2vu/repo/skills/datalad",
+    "scanned_at": "2026-12-06T11:20:37.988074+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-xyqhdq4l/repo/skills/datalad"
+      "source": "/tmp/uniscan-jzxm_2vu/repo/skills/datalad"
     }
   },
   "risk_assessment": {
@@ -60,7 +60,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-ee9a4529c75945c08975d6b7a8f0703c",
+      "finding_id": "finding-4745f64614a84fdc956abc26f78212e1",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -93,7 +93,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-5461501ab4004fe6a809ba098a205b56",
+      "finding_id": "finding-f120ea92737746a79e39c181783729ab",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -126,7 +126,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-546bac47af2f47308161be2b9a580c07",
+      "finding_id": "finding-bb4a999c8a0141e7b4fbd7f436777ecc",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -159,7 +159,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-dcfb1cac5ac84a0faf2c75aaa314449f",
+      "finding_id": "finding-ca7c0e58865a42739608f97db8be9c35",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -194,7 +194,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-c560cd648ce141589ae94147f9234270",
+      "finding_id": "finding-4b61d7dc1072455ba81c3c04b76daa52",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -230,7 +230,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -256,10 +256,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -269,10 +269,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -282,10 +282,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -295,10 +295,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -308,10 +308,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "owb",
-    "source": "/tmp/uniscan-_pu3z4qd/repo/owb-skills/owb",
-    "scanned_at": "2026-11-29T11:26:47.658214+00:00",
+    "source": "/tmp/uniscan-ymcxi0ds/repo/owb-skills/owb",
+    "scanned_at": "2026-12-06T11:20:05.476342+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-_pu3z4qd/repo/owb-skills/owb"
+      "source": "/tmp/uniscan-ymcxi0ds/repo/owb-skills/owb"
     }
   },
   "risk_assessment": {
@@ -80,7 +80,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-c1cd1d5d15084e2f9e6c108a4b2a0a69",
+      "finding_id": "finding-018993fe0b644ef381e8fbbed3f85080",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -126,7 +126,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2ec65be5466a44d88116407b6fffebee",
+      "finding_id": "finding-2e29e091405b47c18fbe880f20114aa4",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -172,7 +172,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-84817b97f9084e3b9d8cf83c94100c70",
+      "finding_id": "finding-adc0d64422c0441b97810e4d6075e2be",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -218,7 +218,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-204b0a74e58c4223ac996bf52864cba5",
+      "finding_id": "finding-8f2d36dcad3042a893634ec2e0e557dd",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -264,7 +264,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-e676c3bf052d4b35bd7729c70eab3601",
+      "finding_id": "finding-e771f9cd65614f209a4242f548ab21ce",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -310,7 +310,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ce456e5a0248421aa9b397e2d3c9fdee",
+      "finding_id": "finding-7885ba33f43948a3891e8e8f26d8e977",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -356,7 +356,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-172cdb6061584b1ab37389b86515f2b7",
+      "finding_id": "finding-bc70866a6fbd4004b66816203c82a2ae",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -402,7 +402,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-0ed3c9f8abec480dbf2635424d9bc861",
+      "finding_id": "finding-9e5e70ca2c4e41d3b556258bdae2d138",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -433,7 +433,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-e3726ea77b0a4cc9a75d201248b923ae",
+      "finding_id": "finding-3b59f07df5d44ab5bac553612cae3781",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -464,7 +464,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-172ec59d8f58480f93b406d65b93438e",
+      "finding_id": "finding-de53fc75ad2649b3875440b2a2d33a43",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wrangler'.",
       "severity": "MEDIUM",
@@ -498,7 +498,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -524,10 +524,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -537,10 +537,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -550,10 +550,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -563,10 +563,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -576,10 +576,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

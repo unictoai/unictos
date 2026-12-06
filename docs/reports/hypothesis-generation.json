@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "hypothesis-generation",
-    "source": "/tmp/uniscan-ozv0wgfr/repo/skills/hypothesis-generation",
-    "scanned_at": "2026-11-29T11:25:49.058398+00:00",
+    "source": "/tmp/uniscan-foq0bb61/repo/skills/hypothesis-generation",
+    "scanned_at": "2026-12-06T11:18:55.821722+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-ozv0wgfr/repo/skills/hypothesis-generation"
+      "source": "/tmp/uniscan-foq0bb61/repo/skills/hypothesis-generation"
     }
   },
   "risk_assessment": {
@@ -290,7 +290,7 @@
   "issues": [
     {
       "id": "AR2",
-      "finding_id": "finding-0e1cb2590e3a47ffa704621925ff831a",
+      "finding_id": "finding-656db00af602410e99dc6ee58f723929",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -325,7 +325,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-58e6242917f04415bb26d074c13cb2a1",
+      "finding_id": "finding-1f86984eec4140cf839a7774e9d8f6e5",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: file_read, shell.",
       "severity": "MEDIUM",
@@ -356,7 +356,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-bcfbaf0f1b994897b4b2a6170557a733",
+      "finding_id": "finding-2e67766d139d4b1abfce65bdddb280ec",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -392,7 +392,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -418,10 +418,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -431,10 +431,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -444,10 +444,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -457,10 +457,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -470,10 +470,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

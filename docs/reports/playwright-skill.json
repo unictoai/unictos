@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "playwright-skill",
-    "source": "/tmp/uniscan-1mi9diz1/repo/skills/playwright-skill",
-    "scanned_at": "2026-11-29T11:21:53.746327+00:00",
+    "source": "/tmp/uniscan-2qho24e4/repo/skills/playwright-skill",
+    "scanned_at": "2026-12-06T11:15:47.347002+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-1mi9diz1/repo/skills/playwright-skill"
+      "source": "/tmp/uniscan-2qho24e4/repo/skills/playwright-skill"
     }
   },
   "risk_assessment": {
@@ -80,7 +80,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-433b2ee1a2f546fea46e8a8d4ff49ef2",
+      "finding_id": "finding-d9d9d9b067f24e6e8ade86dd18ecf687",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -126,7 +126,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-7cb4247b4e024f7fb256ead0c0454148",
+      "finding_id": "finding-0c43c6c6d3c04e7f8dfcbed96bb6c9fa",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'env' detected in lib/helpers.js but not covered by declared permissions.",
       "severity": "HIGH",
@@ -157,7 +157,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-8cb46e0acfbf4d2b99aa3af16fad1e74",
+      "finding_id": "finding-74f1fbd5c3ee424480143f61c923c336",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -188,7 +188,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-4cc94773cfd8484b988341d9387a646a",
+      "finding_id": "finding-fdce42e63ecb4f47a6b3f884c8d0fe03",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -219,7 +219,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-3656c9c9a8a049f080990c853b007516",
+      "finding_id": "finding-f23756f2707c4529b208aa5f35f167f2",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -250,7 +250,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-0f625ae960e8491f804e684caa5c09db",
+      "finding_id": "finding-169d6c1725734a01b0170779a5c858f3",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -281,7 +281,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-78b836b67be243e2b04ec4e4063ec1a8",
+      "finding_id": "finding-64840052eec645e698f9bf287458ec3f",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -312,7 +312,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-3e4f63d537a94ab2905a7c377959463b",
+      "finding_id": "finding-3179147c9c8c4736a31f87836ae0c83d",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -343,7 +343,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-a692fc7d723c47b1aa4d5ed6a86f0aed",
+      "finding_id": "finding-7a1957e65ed7473087b79c7e3a9fa519",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -374,7 +374,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-f1b99a938c924fdd8f742d43861cdd97",
+      "finding_id": "finding-40144735c3104575aabc0024d3df3ac0",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -405,7 +405,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-1e28600a299940af9cdf3fd83ce7aa36",
+      "finding_id": "finding-74cd9b3b091544d9a1dd06073796f76a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -436,7 +436,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-412e78a7655f4dcc80b064504ffe407d",
+      "finding_id": "finding-1d4aa8e2eeb740f09ff1895fd97c193f",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -467,7 +467,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-50319c14e76f4eb9888e9f392cd2a932",
+      "finding_id": "finding-9b7f53dd92994ed5aa8c30921af9fdfc",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -498,7 +498,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-11104d2ee28f4f1f8ff356e4ec9d704b",
+      "finding_id": "finding-ca8c1331d69347fdab67ff4483dc9b77",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -529,7 +529,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-698d4426485f46ada26e59e165df1d35",
+      "finding_id": "finding-40a5afcb09a94679b7d4d2cd030780ff",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -562,7 +562,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-c7ce3f80e30d45919cd6a6fb7eeaf8cc",
+      "finding_id": "finding-8365faeb4ea2466b975551a096fde048",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -598,7 +598,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": true,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -624,10 +624,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -637,10 +637,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -650,10 +650,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -663,10 +663,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -676,10 +676,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "accessibility-testing",
-    "source": "/tmp/uniscan-8r2jzok6/repo/skills/accessibility-testing",
-    "scanned_at": "2026-11-29T11:32:09.371855+00:00",
+    "source": "/tmp/uniscan-5qd6cu2t/repo/skills/accessibility-testing",
+    "scanned_at": "2026-12-06T11:23:59.064653+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-8r2jzok6/repo/skills/accessibility-testing"
+      "source": "/tmp/uniscan-5qd6cu2t/repo/skills/accessibility-testing"
     }
   },
   "risk_assessment": {
@@ -50,7 +50,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-21209cb2a26e4e408c6f3107423542df",
+      "finding_id": "finding-d626fbb43c40420d91f2d2c95f03fd98",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -96,7 +96,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-13d925a870824909a7cdadfdf63b8456",
+      "finding_id": "finding-ba20e86c5cc34d6b882243ae96a065d4",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -142,7 +142,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-8dbcb42838d541f78c4c49c34723654a",
+      "finding_id": "finding-2c1574f79cca450ebb3cb3fd5363301e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -188,7 +188,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4917ed02eccb49a3af08837590abf528",
+      "finding_id": "finding-06d008bd4bc44c919e6916f3c99cb9ac",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -234,7 +234,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-8f28fee1461844998b4046ca57a83884",
+      "finding_id": "finding-e35a12496f534a29a7d371a9adade054",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -265,7 +265,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-8be6b0c90e0844078345322f1d0775a9",
+      "finding_id": "finding-61d51564c0664f338a11a48ae62678ca",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -296,7 +296,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-27a86d08a2e542d09937c593290aff00",
+      "finding_id": "finding-c39ae50d089842e4ad35d19eaf9ec4f3",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -327,7 +327,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-ca822aea2f8f4340ad5b909b981b02a6",
+      "finding_id": "finding-5d6059ab5f694a588d4f6a63b5be186e",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx playwright'.",
       "severity": "MEDIUM",
@@ -358,7 +358,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-10af049ffec54593940457b812213a58",
+      "finding_id": "finding-d21454b772764ec78f2137db88986102",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx wait-on'.",
       "severity": "MEDIUM",
@@ -392,7 +392,7 @@
   "suppressed": [],
   "metadata": {
     "has_executable_scripts": false,
-    "skillspector_version": "2.13.7",
+    "skillspector_version": "2.13.9",
     "llm_requested": false,
     "llm_available": false,
     "meta_analysis_applied": false,
@@ -418,10 +418,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -431,10 +431,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -444,10 +444,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -457,10 +457,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
@@ -470,10 +470,10 @@
           "model": "z-ai/glm-5.3-flash",
           "model_source": "resolved_configuration",
           "analyzer_revision": {
-            "value": "2.13.7",
+            "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "293a049b44203f5d61803e9f0c1b5686c9334ec8",
+              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
               "source": "package_vcs_metadata"
             }
           }
