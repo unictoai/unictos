@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "deprecation-and-migration",
-    "source": "/tmp/uniscan-78woo498/repo/skills/deprecation-and-migration",
-    "scanned_at": "2026-12-06T11:16:15.715674+00:00",
+    "source": "/tmp/uniscan-nctd0fa_/repo/skills/deprecation-and-migration",
+    "scanned_at": "2026-12-13T16:59:49.332602+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-78woo498/repo/skills/deprecation-and-migration"
+      "source": "/tmp/uniscan-nctd0fa_/repo/skills/deprecation-and-migration"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-ecf815d944384d6bafddf8b9eebb1b53",
+      "finding_id": "finding-fe97fdd5a5d04426907fb4f5c62c3df9",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx migrate-check'.",
       "severity": "MEDIUM",
@@ -93,7 +93,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -106,7 +106,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -119,7 +119,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -132,7 +132,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -145,7 +145,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "vercel-optimize",
-    "source": "/tmp/uniscan-hui3e8c4/repo/skills/vercel-optimize",
-    "scanned_at": "2026-12-06T11:14:58.703247+00:00",
+    "source": "/tmp/uniscan-gs94sot2/repo/skills/vercel-optimize",
+    "scanned_at": "2026-12-13T16:58:22.202599+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-hui3e8c4/repo/skills/vercel-optimize"
+      "source": "/tmp/uniscan-gs94sot2/repo/skills/vercel-optimize"
     }
   },
   "risk_assessment": {
@@ -1580,7 +1580,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-55d54fd99549440f9c0cb0335be712b0",
+      "finding_id": "finding-707a4df25872491ea346c2fd81f706fd",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1626,7 +1626,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5a69d95fdbfb4f8bb1fa48219a961dd7",
+      "finding_id": "finding-cb887c35d68e402283a2bdae73053d42",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1672,7 +1672,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b97709535855420285f7045d6bfcbcab",
+      "finding_id": "finding-227d5cb85500400aa542ad2f02a1634b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1718,7 +1718,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a52631871716461e9a7ed35d94cb44b5",
+      "finding_id": "finding-b78a616b196c48b5b37af3e2e3286c22",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1764,7 +1764,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-953e5d33f3be46f6bab5c4f4f92bf10a",
+      "finding_id": "finding-e08f26a03a4249a7be7741a0f4098b20",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1810,7 +1810,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ac4d9a2e901d4f0c91f4f77de658e0d1",
+      "finding_id": "finding-b8e24196e9944851b8cee22cf7a8cad4",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1856,7 +1856,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a5981f2ef2764c4f803e7ef6b444c14b",
+      "finding_id": "finding-606c88335b924ea195bc694f2162b248",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1902,7 +1902,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-33c4e06472a1400fae6b60adf6b572eb",
+      "finding_id": "finding-8845c4d9eca2405b9f3df323a5a8c207",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1948,7 +1948,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-85c68d0e09c14b6195d9f34632dd585b",
+      "finding_id": "finding-e0d1195cc9e741c7b7a1ea9a08a81a67",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2090,7 +2090,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-90f151b52bb64661a0f61b86ba7d77c7",
+      "finding_id": "finding-2985a066a5c14c14be57c29e4e902722",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2232,7 +2232,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-8368447ca1294a10bd3cf9deab941277",
+      "finding_id": "finding-05a412f97e2c4e729e0d1673b0b4ea66",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2278,7 +2278,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a58c0b8bb8cf4076a558321e35155f38",
+      "finding_id": "finding-1254f92f022341aaa27874aa5494999c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2324,7 +2324,7 @@
     },
     {
       "id": "P6",
-      "finding_id": "finding-7e3e7601a26b4b32ac4f77acaa40a422",
+      "finding_id": "finding-a2cb342eda564eb2b834a19d1760f4e7",
       "category": "System Prompt Leakage",
       "pattern": "Direct Prompt Extraction",
       "severity": "HIGH",
@@ -2357,7 +2357,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-2a53e3a6f8bd4a0bac1b18966b4f68c6",
+      "finding_id": "finding-5eaa4bc1446d4216b8ef90cd0bbfc552",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx skills'.",
       "severity": "MEDIUM",
@@ -2388,7 +2388,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-51fa92e393d44e66bbe31cd5b51383d9",
+      "finding_id": "finding-243a6d32f12943b9b07493104b034c9f",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx skills'.",
       "severity": "MEDIUM",
@@ -2419,7 +2419,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-5117797d263c496f9247a7afc870cf8c",
+      "finding_id": "finding-ad8d1f6051bc4c07b22bbef75f48027a",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, network.",
       "severity": "MEDIUM",
@@ -2450,7 +2450,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-f180bc86438742be924d5c5dbfc7482b",
+      "finding_id": "finding-ae1d13c1c810415799fac21c9cce96dd",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2483,7 +2483,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-818ab25c953045f4b999e976dc9d8681",
+      "finding_id": "finding-4b73080bffda42238f3e6021d91ec2bd",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2516,7 +2516,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-e03eadf0f14c40149a6681c3409754af",
+      "finding_id": "finding-245db081a4864d2bbfbbbb364c156cdd",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -2581,7 +2581,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -2594,7 +2594,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -2607,7 +2607,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -2620,7 +2620,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -2633,7 +2633,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

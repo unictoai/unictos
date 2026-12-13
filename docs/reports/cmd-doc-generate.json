@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "unknown",
-    "source": "/tmp/skillspector_w98uez3t",
-    "scanned_at": "2026-12-06T11:28:10.136232+00:00",
+    "source": "/tmp/skillspector_uo_hb2xd",
+    "scanned_at": "2026-12-13T17:15:03.350338+00:00",
     "origin": {
       "type": "file",
-      "source": "/tmp/uniscan-2954g7sl/repo/plugins/documentation-generation/commands/doc-generate.md"
+      "source": "/tmp/uniscan-ntloc1le/repo/plugins/documentation-generation/commands/doc-generate.md"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "E1",
-      "finding_id": "finding-432f988c52a44432b05865f5fa2037f2",
+      "finding_id": "finding-1d1c0973c8e24f47af501c26c1c4e457",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -95,7 +95,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -108,7 +108,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -121,7 +121,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -134,7 +134,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -147,7 +147,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

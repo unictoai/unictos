@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "test-driven-development",
-    "source": "/tmp/uniscan-bl5a78jk/repo/skills/test-driven-development",
-    "scanned_at": "2026-12-06T11:15:14.856255+00:00",
+    "source": "/tmp/uniscan-egvvnjsb/repo/skills/test-driven-development",
+    "scanned_at": "2026-12-13T16:58:39.913807+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-bl5a78jk/repo/skills/test-driven-development"
+      "source": "/tmp/uniscan-egvvnjsb/repo/skills/test-driven-development"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "EA2",
-      "finding_id": "finding-38c255a1dda04a2ab0dfd9c21dede81e",
+      "finding_id": "finding-7745a89beeef4471baf9765ca7c49c5c",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -95,7 +95,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -108,7 +108,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -121,7 +121,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -134,7 +134,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -147,7 +147,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

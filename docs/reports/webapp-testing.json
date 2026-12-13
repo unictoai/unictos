@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "webapp-testing",
-    "source": "/tmp/uniscan-hlwtg7ip/repo/skills/webapp-testing",
-    "scanned_at": "2026-12-06T11:10:53.832033+00:00",
+    "source": "/tmp/uniscan-086xo8ou/repo/skills/webapp-testing",
+    "scanned_at": "2026-12-13T16:53:07.689760+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-hlwtg7ip/repo/skills/webapp-testing"
+      "source": "/tmp/uniscan-086xo8ou/repo/skills/webapp-testing"
     }
   },
   "risk_assessment": {
@@ -80,7 +80,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-b332a8fd844042e297b69b09614907e9",
+      "finding_id": "finding-2fdc8033a0c44efeb11f71c12632eeee",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -113,7 +113,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-79d30208d9604e18989db0ba3ea76c99",
+      "finding_id": "finding-fb7c42b440cb4e52a8b05123bc85a1fb",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: file_write, shell.",
       "severity": "MEDIUM",
@@ -144,7 +144,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-81a6b47214d5449babdfcac178d72f68",
+      "finding_id": "finding-95d971af33614a1a90a3a59682036571",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -179,7 +179,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-a73e8bb9628c40f5bb7a05492a753661",
+      "finding_id": "finding-818edeb581b6496893f59c962c8c59ee",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -246,7 +246,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -259,7 +259,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -272,7 +272,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -285,7 +285,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -298,7 +298,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

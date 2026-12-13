@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "datalad",
-    "source": "/tmp/uniscan-jzxm_2vu/repo/skills/datalad",
-    "scanned_at": "2026-12-06T11:20:37.988074+00:00",
+    "source": "/tmp/uniscan-xfqahwul/repo/skills/datalad",
+    "scanned_at": "2026-12-13T17:05:18.193406+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-jzxm_2vu/repo/skills/datalad"
+      "source": "/tmp/uniscan-xfqahwul/repo/skills/datalad"
     }
   },
   "risk_assessment": {
@@ -60,7 +60,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-4745f64614a84fdc956abc26f78212e1",
+      "finding_id": "finding-c134c05ae4a74b8d9de773fa58b5e2d9",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -93,7 +93,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-f120ea92737746a79e39c181783729ab",
+      "finding_id": "finding-426b8fe74610419b827eea5bcef218d3",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -126,7 +126,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-bb4a999c8a0141e7b4fbd7f436777ecc",
+      "finding_id": "finding-e5ffbde791b74574ba74d1228f9ddd22",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -159,7 +159,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-ca7c0e58865a42739608f97db8be9c35",
+      "finding_id": "finding-60118cef7696495388102e7091f56e23",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -194,7 +194,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-4b61d7dc1072455ba81c3c04b76daa52",
+      "finding_id": "finding-3aed1f722a21466e89cadd9c8d638375",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -259,7 +259,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -272,7 +272,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -285,7 +285,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -298,7 +298,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -311,7 +311,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "vercel-react-native-skills",
-    "source": "/tmp/uniscan-9muwv5jp/repo/skills/react-native-skills",
-    "scanned_at": "2026-12-06T11:13:22.057133+00:00",
+    "source": "/tmp/uniscan-lb4nftbo/repo/skills/react-native-skills",
+    "scanned_at": "2026-12-13T16:56:17.193691+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-9muwv5jp/repo/skills/react-native-skills"
+      "source": "/tmp/uniscan-lb4nftbo/repo/skills/react-native-skills"
     }
   },
   "risk_assessment": {
@@ -440,7 +440,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-aff61ef52c7247deb3d10706505e2ab7",
+      "finding_id": "finding-fed6731244d34f6dbc39f5b90a32208a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -486,7 +486,7 @@
     },
     {
       "id": "P4",
-      "finding_id": "finding-0470902b266749ad92e3306752020536",
+      "finding_id": "finding-163e3b8bb26d4de3aa6c27e0ee0e06d9",
       "category": "Prompt Injection",
       "pattern": "Behavior Manipulation",
       "severity": "MEDIUM",
@@ -521,7 +521,7 @@
     },
     {
       "id": "P4",
-      "finding_id": "finding-a37fd203f6184174a5640afd1e83a17f",
+      "finding_id": "finding-7ceecda61884484f80b4ac34ae41001c",
       "category": "Prompt Injection",
       "pattern": "Behavior Manipulation",
       "severity": "MEDIUM",
@@ -556,7 +556,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-a1a8e7d05dc249f0a040d806f38b7096",
+      "finding_id": "finding-956ad08f20614e09a5d6ef2cc5d349e2",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -587,7 +587,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-2910d0e1da354e6fbe3e2c59a0be851a",
+      "finding_id": "finding-0941e4ed9a924d93988fba4928971339",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx expo'.",
       "severity": "MEDIUM",
@@ -650,7 +650,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -663,7 +663,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -676,7 +676,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -689,7 +689,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -702,7 +702,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "redis-search",
-    "source": "/tmp/uniscan-gx28di3x/repo/skills/redis-search",
-    "scanned_at": "2026-12-06T11:25:02.291048+00:00",
+    "source": "/tmp/uniscan-kbjrrlqu/repo/skills/redis-search",
+    "scanned_at": "2026-12-13T17:10:54.338478+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-gx28di3x/repo/skills/redis-search"
+      "source": "/tmp/uniscan-kbjrrlqu/repo/skills/redis-search"
     }
   },
   "risk_assessment": {
@@ -250,7 +250,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-dcc1a3c08a5b4d548f6d45f18baa4406",
+      "finding_id": "finding-bde28cd25a584f669c88095383601c06",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -296,7 +296,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1a34043a1b1e4df7b4fef9d97c4fec2b",
+      "finding_id": "finding-96d1a9d74ca24704a72e18258e50faf0",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -374,7 +374,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -387,7 +387,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -400,7 +400,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -413,7 +413,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -426,7 +426,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

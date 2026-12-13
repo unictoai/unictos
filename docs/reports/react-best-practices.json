@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "vercel-react-best-practices",
-    "source": "/tmp/uniscan-aa_4ve2q/repo/skills/react-best-practices",
-    "scanned_at": "2026-12-06T11:11:16.366952+00:00",
+    "source": "/tmp/uniscan-bauh8esp/repo/skills/react-best-practices",
+    "scanned_at": "2026-12-13T16:53:36.918400+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-aa_4ve2q/repo/skills/react-best-practices"
+      "source": "/tmp/uniscan-bauh8esp/repo/skills/react-best-practices"
     }
   },
   "risk_assessment": {
@@ -780,7 +780,7 @@
   "issues": [
     {
       "id": "OH1",
-      "finding_id": "finding-734a91063d41405c97b1169adaf3fdf3",
+      "finding_id": "finding-26ac19a9eb304bd0be878c0a9e7c0040",
       "category": "Output Handling",
       "pattern": "Unvalidated Output Injection",
       "severity": "HIGH",
@@ -813,7 +813,7 @@
     },
     {
       "id": "OH1",
-      "finding_id": "finding-a3630a5f1ada4f7ebe0af6db56ae87e7",
+      "finding_id": "finding-547572aa4a5f42c8999d20bd1dcb4024",
       "category": "Output Handling",
       "pattern": "Unvalidated Output Injection",
       "severity": "HIGH",
@@ -846,7 +846,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f3b26d9e8a124f8a9c16a4c51bdf308c",
+      "finding_id": "finding-bcb82676d9b647f890bf1ba0f899ee26",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -892,7 +892,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-7b770673729a4fb9836271e34d050b16",
+      "finding_id": "finding-1f9112194d694951b11197836a0f0e4a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx svgo'.",
       "severity": "MEDIUM",
@@ -923,7 +923,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-eb93a24ea6d445218a9e2d2faa193263",
+      "finding_id": "finding-5109561d16c1466a91ea49b115b0cc80",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx svgo'.",
       "severity": "MEDIUM",
@@ -986,7 +986,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -999,7 +999,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1012,7 +1012,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1025,7 +1025,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1038,7 +1038,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "sarif-parsing",
-    "source": "/tmp/uniscan-l9vt9vim/repo/plugins/static-analysis/skills/sarif-parsing",
-    "scanned_at": "2026-12-06T11:16:48.806074+00:00",
+    "source": "/tmp/uniscan-fifqof5i/repo/plugins/static-analysis/skills/sarif-parsing",
+    "scanned_at": "2026-12-13T17:00:33.242484+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-l9vt9vim/repo/plugins/static-analysis/skills/sarif-parsing"
+      "source": "/tmp/uniscan-fifqof5i/repo/plugins/static-analysis/skills/sarif-parsing"
     }
   },
   "risk_assessment": {
@@ -100,7 +100,7 @@
   "issues": [
     {
       "id": "P6",
-      "finding_id": "finding-53e20a7c2c284bfeb3cb4dfb1c57f863",
+      "finding_id": "finding-f058843bb90c4de6b1f0b7f026fbc0b5",
       "category": "System Prompt Leakage",
       "pattern": "Direct Prompt Extraction",
       "severity": "HIGH",
@@ -133,7 +133,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-3973f11123c0442cb18399e979252572",
+      "finding_id": "finding-255614dc7c9b49a08fe6d2cfb5be1728",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'file_write' detected in resources/sarif_helpers.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -164,7 +164,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-cf88f318d35540768dbcd4afb9e84940",
+      "finding_id": "finding-0b054a2120884278b3504af12275b834",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'network' detected in resources/sarif_helpers.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -195,7 +195,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-2680aeb4585b4c69b134f129776268ec",
+      "finding_id": "finding-e1a9bc022067409d8ce4251d1947d560",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -262,7 +262,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -275,7 +275,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -288,7 +288,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -301,7 +301,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -314,7 +314,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

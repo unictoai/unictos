@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "kubernetes-ops",
-    "source": "/tmp/uniscan-fk4w5n_q/repo/devops/orchestration/kubernetes-ops",
-    "scanned_at": "2026-12-06T11:23:08.692030+00:00",
+    "source": "/tmp/uniscan-n98ddn2l/repo/devops/orchestration/kubernetes-ops",
+    "scanned_at": "2026-12-13T17:08:37.862915+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-fk4w5n_q/repo/devops/orchestration/kubernetes-ops"
+      "source": "/tmp/uniscan-n98ddn2l/repo/devops/orchestration/kubernetes-ops"
     }
   },
   "risk_assessment": {
@@ -90,7 +90,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-5dee90cec8cf41c88cd82e8b76be7650",
+      "finding_id": "finding-ea7475f6b95a46929eb29cf7db38cbf3",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker pull <image>'.",
       "severity": "MEDIUM",
@@ -153,7 +153,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -166,7 +166,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -179,7 +179,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -192,7 +192,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -205,7 +205,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

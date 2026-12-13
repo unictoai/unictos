@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "literature-review",
-    "source": "/tmp/uniscan-3t_2b1i6/repo/skills/literature-review",
-    "scanned_at": "2026-12-06T11:19:39.202261+00:00",
+    "source": "/tmp/uniscan-hk2dwn59/repo/skills/literature-review",
+    "scanned_at": "2026-12-13T17:04:04.442668+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-3t_2b1i6/repo/skills/literature-review"
+      "source": "/tmp/uniscan-hk2dwn59/repo/skills/literature-review"
     }
   },
   "risk_assessment": {
@@ -140,7 +140,7 @@
   "issues": [
     {
       "id": "TT3",
-      "finding_id": "finding-939dfdbfd4e84dc2b8baed7abdf76ddf",
+      "finding_id": "finding-679c62169ffb4acc988180df0b12aeb6",
       "category": "Data Flow",
       "pattern": "Tainted flow: 'headers' from os.environ.get (line 256, credential/environment) \u2192 requests.post (network output)",
       "severity": "CRITICAL",
@@ -175,7 +175,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-6a7ba0c16fe844d2abbbb755322f9ffa",
+      "finding_id": "finding-c2e0e1f48fa7428baf942da2e5f0eddd",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -221,7 +221,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-5beb4bfc71b6439ab9276a0b815492e0",
+      "finding_id": "finding-bb3dc04c207b4c6485cf294e2e52b2f7",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'env' detected in scripts/generate_schematic.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -252,7 +252,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-1875104d58dc42778a459c31154d673c",
+      "finding_id": "finding-e984b63a999044c3980a06268064599d",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -285,7 +285,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-237c130673c945369b93cf92e1933d9f",
+      "finding_id": "finding-66daddf563bf41baa7031894664147bb",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -318,7 +318,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-b4492108be874efd8b1f19ca11c273df",
+      "finding_id": "finding-7ec6531207664fdebc5bf3efcd2b715d",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -351,7 +351,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-93bb9152472f4e52bb73ce13accaeade",
+      "finding_id": "finding-5e31fb93337640fd9a77fade4b52664e",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -384,7 +384,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-b25cc827441c458e88a6471f8063c881",
+      "finding_id": "finding-cd393d97932e48229f06a4fb9a6c298f",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -417,7 +417,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-bba09064632d4f578cb665afd11568ce",
+      "finding_id": "finding-f029ce66ebb3452fb04dab0fb7ea46e6",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -450,7 +450,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-dfe61e618b4840e4906331b02b869425",
+      "finding_id": "finding-28e4e4ed7c2e4cc99f1b3f5b541dd5ca",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -483,7 +483,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-e58e97f534b64eb6aa6dc18f42a1c7ce",
+      "finding_id": "finding-398ab4e93eb440c897baff1c9ebd0805",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -516,7 +516,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-5c48cc39e01149a199f9711bd9a0e245",
+      "finding_id": "finding-985a5e4fd3444529a82cdf74a5eabd7f",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -549,7 +549,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-baba71de8429456d9edbaa4e99d621b9",
+      "finding_id": "finding-88a32f63ff664c5dae47b77ffea1faf1",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -582,7 +582,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-45cf28008f0349de944d6203d2e84dda",
+      "finding_id": "finding-cf5407d21f204c3aa0a56fdc34b4bfaf",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -615,7 +615,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-6113d197646f442c89750d338bade611",
+      "finding_id": "finding-eb00cbf0d4084bf48b1291e480e25ef2",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -648,7 +648,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-f7370fd202df4ce4a64a5bc661c31672",
+      "finding_id": "finding-217e2aa32fa9478d903ddba90f8fea8c",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'network' detected in scripts/generate_schematic_ai.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -679,7 +679,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d77fb35e9f83414daf5134c3dc6edd35",
+      "finding_id": "finding-b193a054ff7b4e6f86594cd6555f2e82",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -712,7 +712,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-d052884738534c4aa1b6432376112b69",
+      "finding_id": "finding-140f0ee55c7b40d2afdd9630c0276188",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -745,7 +745,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b84e1e450237464fbdb9708780c779eb",
+      "finding_id": "finding-339d66a0ce49413190f4dda93f5d8261",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -778,7 +778,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7f6bd59f48b24b30963b0676953208d3",
+      "finding_id": "finding-7195abc2e7084ef594fb99b84326ba33",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -811,7 +811,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-af8d05cfc5ce4f27bbda040bfa7aa5dd",
+      "finding_id": "finding-89b41bb6e81f428696cbdaab3e884061",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -844,7 +844,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e395743f887947aab37d7d9c308c5716",
+      "finding_id": "finding-be0fd66cd4384363bac00ca540ec5db9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -877,7 +877,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-c4d2e9f3a3b4475bbffbfcdf0b86cee9",
+      "finding_id": "finding-fcd3dbeed6f8433191cadcb8965f59db",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -912,7 +912,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-bdd21e39825d43889fde2eabaad6d851",
+      "finding_id": "finding-48c3b1fb851049b7826451aea0441a71",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -947,7 +947,7 @@
     },
     {
       "id": "AST4",
-      "finding_id": "finding-7eb0466a70d24f1d83a45fee38106335",
+      "finding_id": "finding-28f77ad44f594f60a52f6bba1f628b20",
       "category": "Dangerous Code Execution",
       "pattern": "subprocess module call",
       "severity": "MEDIUM",
@@ -982,7 +982,7 @@
     },
     {
       "id": "TT2",
-      "finding_id": "finding-daf1ab8383d34505a53bcd4c6f4be48c",
+      "finding_id": "finding-9ff0d580311a411aa44634614fd25f0e",
       "category": "Data Flow",
       "pattern": "Tainted flow: 'api_key' from os.environ.get (line 160, credential/environment) \u2192 subprocess.run (code execution)",
       "severity": "MEDIUM",
@@ -1017,7 +1017,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3196a6be74b446d992badeebafd28e1f",
+      "finding_id": "finding-71d6fd08a5f246dd8e0b8a2ced0d8361",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1050,7 +1050,7 @@
     },
     {
       "id": "TT2",
-      "finding_id": "finding-79f7ca8b490b44f19a1d22c1033904fc",
+      "finding_id": "finding-50529663cc584b67b80e7e58d9512ff0",
       "category": "Data Flow",
       "pattern": "Tainted flow: 'payload' from requests.post (line 362, network input) \u2192 requests.post (network output)",
       "severity": "MEDIUM",
@@ -1085,7 +1085,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-efd4e4fd43704b798fdc0b9aa746d28b",
+      "finding_id": "finding-8f8d1d59b6fa48b98a3f9168953ed928",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1118,7 +1118,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-480e8c8e33d54b3299ed9c1121c06dfe",
+      "finding_id": "finding-0b55f964b44f4fba8ad21aaaada026f3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1151,7 +1151,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-efd91e4d8b664c92b3eade7b2e258cf8",
+      "finding_id": "finding-c2bc2093ce884607adcd2b51b420aa4f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -1216,7 +1216,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1229,7 +1229,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1242,7 +1242,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1255,7 +1255,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1268,7 +1268,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

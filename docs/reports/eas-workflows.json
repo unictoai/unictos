@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "eas-workflows",
-    "source": "/tmp/uniscan-dsuz8klk/repo/plugins/expo/skills/eas-workflows",
-    "scanned_at": "2026-12-06T11:15:53.608838+00:00",
+    "source": "/tmp/uniscan-h96kf9hr/repo/plugins/expo/skills/eas-workflows",
+    "scanned_at": "2026-12-13T16:59:24.130443+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-dsuz8klk/repo/plugins/expo/skills/eas-workflows"
+      "source": "/tmp/uniscan-h96kf9hr/repo/plugins/expo/skills/eas-workflows"
     }
   },
   "risk_assessment": {
@@ -60,7 +60,7 @@
   "issues": [
     {
       "id": "LP1",
-      "finding_id": "finding-5ebf3f0193cc4ef8b5696e778a7d3ed3",
+      "finding_id": "finding-65f7588dbe66482f896eaad5cfc0ce37",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'network' detected in scripts/fetch.js but not covered by declared permissions.",
       "severity": "HIGH",
@@ -91,7 +91,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-da74ef98d6d844f3ba0dd75822ba67be",
+      "finding_id": "finding-ac0c10cb8ad7471790fe2bff926eca83",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -124,7 +124,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-3e05df1b1af849d881aa1b576e38e341",
+      "finding_id": "finding-eb0b732a4483401eb4e24b14cd95d0c6",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx -y eas-cli'.",
       "severity": "MEDIUM",
@@ -155,7 +155,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-4a3bf1fc92d54ca38bfca2969bc33c83",
+      "finding_id": "finding-5fe9d520eb294cfd821bcc7c03804751",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx --yes submit-expo-feedback'.",
       "severity": "MEDIUM",
@@ -186,7 +186,7 @@
     },
     {
       "id": "TR1",
-      "finding_id": "finding-36f6866a5c3f4ebbb396fcd10fc45697",
+      "finding_id": "finding-e35a1e11e2864b75bc2194965335f736",
       "category": "Trigger Abuse",
       "pattern": "Overly Broad Trigger",
       "severity": "LOW",
@@ -249,7 +249,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -262,7 +262,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -275,7 +275,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -288,7 +288,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -301,7 +301,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

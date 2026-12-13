@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "vercel-composition-patterns",
-    "source": "/tmp/uniscan-4jumyguu/repo/skills/composition-patterns",
-    "scanned_at": "2026-12-06T11:13:12.712913+00:00",
+    "source": "/tmp/uniscan-5mvy0uey/repo/skills/composition-patterns",
+    "scanned_at": "2026-12-13T16:56:04.843327+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-4jumyguu/repo/skills/composition-patterns"
+      "source": "/tmp/uniscan-5mvy0uey/repo/skills/composition-patterns"
     }
   },
   "risk_assessment": {
@@ -160,7 +160,7 @@
   "issues": [
     {
       "id": "MP3",
-      "finding_id": "finding-51645c86d12e4d488494d82e1e0c5f66",
+      "finding_id": "finding-fd36829edf1b4171839352ef09584803",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -225,7 +225,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -238,7 +238,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -251,7 +251,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -264,7 +264,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -277,7 +277,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

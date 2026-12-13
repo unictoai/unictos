@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "mcp-builder",
-    "source": "/tmp/uniscan-ogcj7mrz/repo/skills/mcp-builder",
-    "scanned_at": "2026-12-06T11:24:46.743859+00:00",
+    "source": "/tmp/uniscan-p5sfly9c/repo/skills/mcp-builder",
+    "scanned_at": "2026-12-13T17:10:33.362419+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-ogcj7mrz/repo/skills/mcp-builder"
+      "source": "/tmp/uniscan-p5sfly9c/repo/skills/mcp-builder"
     }
   },
   "risk_assessment": {
@@ -120,7 +120,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-8d34c4729537400eb247815cfcded73f",
+      "finding_id": "finding-9565c848a4c84f1cbe798ce7a191a869",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -262,7 +262,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f10e334f04d04b159b7a5b82d9eb588f",
+      "finding_id": "finding-7a8cda4bcd5c49a5bf9774ebfc93abcd",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -404,7 +404,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9d2f637f4d35439ab148c50dceb3f599",
+      "finding_id": "finding-04532735481b444897f140218aa4874a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -546,7 +546,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-24c76ef2aa9d41919cdcbe44ed4b5167",
+      "finding_id": "finding-0db2ec91541847fb8d2df254545b257c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -592,7 +592,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-bd59833f978240088928312cb407d183",
+      "finding_id": "finding-6eef7f1311ae4d2f80dd93953fddd776",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -638,7 +638,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-aa84435fc80546ea823d4a1109174e48",
+      "finding_id": "finding-24cd2de7374140e0a55742e3aeb0b705",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -684,7 +684,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-68a726224d6f4055be42c00495cc4743",
+      "finding_id": "finding-461499071b6e46f894ef668dfe039dfc",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -719,7 +719,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-284730e6d7ea43809f97a3bfda0fc361",
+      "finding_id": "finding-17c06aecc9f44890a322521213228f6b",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: file_write, mcp.",
       "severity": "MEDIUM",
@@ -750,7 +750,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-59832d8ed8ca48fd9ac51fd8e6d22389",
+      "finding_id": "finding-d797010fff184331879e430d2fe5dd46",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx @modelcontextprotocol/inspector'.",
       "severity": "MEDIUM",
@@ -781,7 +781,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-b7eb677dabf8445c8ab1ba272d3f7a53",
+      "finding_id": "finding-ec8c6cabb2c34522a3c335111d6c8f1a",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -814,7 +814,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-df3001d62bb444ecb8ec1e7b741ec28c",
+      "finding_id": "finding-67b36ce9c08a4ebbbac568aded2bc9c6",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -847,7 +847,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-630a39c2a86f4258b8a5b6cc4e4b88f5",
+      "finding_id": "finding-0862b06e4fcd4258aed0610c193b7332",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -880,7 +880,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-ce90edf5660b4ea8bdf1c2a2c1372f06",
+      "finding_id": "finding-1fdc629c527d47438e25627db4174d28",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -913,7 +913,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-a46d63fe421743238fd0c92d00bbc54d",
+      "finding_id": "finding-944c413b9436481fa5c00a34118cab84",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: anthropic has 4 known advisory(ies) (CVE-2026-34450 (Claude SDK for Python has Insecure Default File Permissions in Local Filesystem ); CVE-2026-34452 (Claude SDK for Python: Memory Tool Path Validation Race Condition Allows Sandbox); CVE-2026-34450 (The Claude SDK for Python provides access to the Claude API from Python applicat) +1 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -944,7 +944,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-71838b5c87f147209ab8b2a5c914d28b",
+      "finding_id": "finding-aa6440fe7578488eb3b6187c1dcb418e",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -977,7 +977,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-9fc157cad3934045bdecf0d0487dc99b",
+      "finding_id": "finding-7dec4205d86f4f93b545d84ee73002b4",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: mcp has 17 known advisory(ies) (CVE-2025-53366 (MCP Python SDK vulnerability in the FastMCP Server causes validation error, lead); CVE-2026-116685 (Model Context Protocol Python SDK: HTTP client transports followed cross-origin ); CVE-2026-59951 (MCP Python SDK: Unbounded Session Accumulation in StreamableHTTP Transport Enabl) +14 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -1040,7 +1040,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1053,7 +1053,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1066,7 +1066,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1079,7 +1079,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1092,7 +1092,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

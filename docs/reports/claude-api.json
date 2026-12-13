@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "claude-api",
-    "source": "/tmp/uniscan-7rs1ttu0/repo/skills/claude-api",
-    "scanned_at": "2026-12-06T11:22:40.711160+00:00",
+    "source": "/tmp/uniscan-vzp5_e6x/repo/skills/claude-api",
+    "scanned_at": "2026-12-13T17:08:06.291961+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-7rs1ttu0/repo/skills/claude-api"
+      "source": "/tmp/uniscan-vzp5_e6x/repo/skills/claude-api"
     }
   },
   "risk_assessment": {
@@ -980,7 +980,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-c9a7aa8a685c4bd9901b94f773c7bc9f",
+      "finding_id": "finding-f33b4e37547a4473a82466ca253a69f6",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-95bf84cd60da4572a9282b737e855512",
+      "finding_id": "finding-fa25fa28b3304e10abfbeffd2e2c1e86",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1072,7 +1072,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-8cc8b6c8c9d848f6aff666b6722d7de2",
+      "finding_id": "finding-3bb30f3da8a049fbb59b7d7265e41e98",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1118,7 +1118,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-137229082bc74fd6b53492a936cfd4c6",
+      "finding_id": "finding-f0d4835a4b844d6d93b70ea08c77df16",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1164,7 +1164,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-50f36b2c7d8f4fdd84b952a8e66856ac",
+      "finding_id": "finding-6ec20e3748bc4e00bb49131cdc57cd59",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1210,7 +1210,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-16d08dcaa4aa4d3398c21e04f2042a1c",
+      "finding_id": "finding-937616d6b3854868977ce34d6ae09a14",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1256,7 +1256,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-043d74f76fb14ee2af15c8b40bbaee4c",
+      "finding_id": "finding-c36cc61f4e9d4e9ca2223cdacdaf28b5",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1302,7 +1302,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f62bfb883cf14f248b1b47f4b2b18217",
+      "finding_id": "finding-df0a372af3cb44a8afe5841c1f56055f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1314,7 +1314,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "| `migrate` | Migrate existing Claude API code to a newer model. **Read `shared/model-migration.md` immediately** and follow it in order: Step 0 (confirm scope ",
       "intent": null,
       "tags": [
@@ -1341,6 +1341,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -1444,7 +1456,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-c1a087aeb63b490c8c096c43d4b48757",
+      "finding_id": "finding-2441244a7c61419abd68d19009840a12",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1456,7 +1468,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": " For the *why* (the three-step check, the append-only edit table) it chains to `shared/model-migration.md` -> Breaking change 3; do not summarize the guide - ex",
       "intent": null,
       "tags": [
@@ -1483,6 +1495,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -1586,7 +1610,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-e18042c3a0cf470e9cbabd60642bf0f3",
+      "finding_id": "finding-84dcf7a4008746068f952febfbd83d2f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1598,7 +1622,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "s also the default), 128K max output. Key API differences from Opus-tier - see `shared/model-migration.md` -> Migrating to Claude Fable 5.1 for details:",
       "intent": null,
       "tags": [
@@ -1625,6 +1649,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -1728,7 +1764,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-31e792713da248eeb8ff56de9f42a487",
+      "finding_id": "finding-0fe2e0d9fd064e64a776c3b4a2af451e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1740,7 +1776,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "unbilled - nothing to strip; Claude Mythos 5.1 instead reads them); details in `shared/model-migration.md`.",
       "intent": null,
       "tags": [
@@ -1767,6 +1803,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -1870,7 +1918,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b50468e374294a4aa3aa8f40acd26b39",
+      "finding_id": "finding-fb9b7159b9034ec5a33b12655e68ea0f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -1882,7 +1930,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "k model, so write the retry yourself and send it without `between_tools` - see `shared/model-migration.md` -> Migrating to Claude Sonnet 5.5 -> Safeguards and f",
       "intent": null,
       "tags": [
@@ -1909,6 +1957,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -2012,7 +2072,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-68b738bc1d8441c385155ccc106672d0",
+      "finding_id": "finding-a070b0b4835943cba56307a4fcc0795e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2024,7 +2084,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "ten for prior models are often too prescriptive and reduce output quality. See `shared/model-migration.md` -> Migrating to Claude Fable 5.1 -> Behavioral shifts",
       "intent": null,
       "tags": [
@@ -2051,6 +2111,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -2154,7 +2226,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-eb264304567c462baf801e856dd9555a",
+      "finding_id": "finding-0bba6b01c3874348afda95976ac22e39",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2166,7 +2238,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "horized by Anthropic); no Priority Tier. Same tokenizer as Claude Fable 5. See `shared/model-migration.md` -> Migrating to Claude Fable 5.1 from Claude Fable 5.",
       "intent": null,
       "tags": [
@@ -2193,6 +2265,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -2296,7 +2380,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-94fff5c5018146b592db8b99871394d0",
+      "finding_id": "finding-6ce4d69a829348399a3a96ebcac45119",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2308,7 +2392,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "xtraction`. Fast mode is Claude API only, $8 / $40 per MTok (2x standard). See `shared/model-migration.md` -> Migrating to Claude Opus 5.5.",
       "intent": null,
       "tags": [
@@ -2335,6 +2419,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -2438,7 +2534,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-16c40f7bd2034ec08e30d2b1d66d532f",
+      "finding_id": "finding-fe2d54ee966d4d218008d72309c279ec",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2450,7 +2546,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": ": `cyber`, `bio`, `frontier_llm`, `reasoning_extraction`, `general_harms`. See `shared/model-migration.md` -> Migrating to Claude Sonnet 5.5.",
       "intent": null,
       "tags": [
@@ -2477,6 +2573,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -2580,7 +2688,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-70e9024ca5bd43ad9daf56e0438b0b01",
+      "finding_id": "finding-bf371b77b5894564990db042ef1caa29",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2592,7 +2700,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": " break (thinking table below), and refusals have no server-side fallback - see `shared/model-migration.md` -> Migrating to Claude Haiku 5.5.",
       "intent": null,
       "tags": [
@@ -2619,6 +2727,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -2722,7 +2842,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9c01fa8037c643409224ba75b2b24b2d",
+      "finding_id": "finding-7c9f849811814635af0e977def6855a7",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2734,7 +2854,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "o 400s on forced `tool_choice` `any`/`tool`, and runs preserved thinking - see `shared/model-migration.md` -> Migrating to Claude Opus 5.5) | Runs **adaptive** ",
       "intent": null,
       "tags": [
@@ -2761,6 +2881,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -2864,7 +2996,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-809f0756fff247639ea7b9a5f48e6dae",
+      "finding_id": "finding-faca30c8d2704ed5b53ebed67e29866f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -2876,7 +3008,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "o 400s on forced `tool_choice` `any`/`tool`, and runs preserved thinking - see `shared/model-migration.md` -> Migrating to Claude Sonnet 5.5) | Runs **adaptive*",
       "intent": null,
       "tags": [
@@ -2903,6 +3035,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -3006,7 +3150,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-816cab6aab9e4ec2af5ba9999af73427",
+      "finding_id": "finding-2c4657b1b0ca4899b4170e75de331e00",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3018,7 +3162,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "Opus 4.8 keeps 4.7's request surface - see `shared/model-migration.md` -> Migrating to Opus 4.8 (and -> Migrating to Opus 4.7 from 4.6 or earlier). With `thinki",
       "intent": null,
       "tags": [
@@ -3045,6 +3189,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -3148,7 +3304,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-39caef6fc9144225b19d6d9dcfdcfe9e",
+      "finding_id": "finding-150be2ce34df467d833aedfe73683c4a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3160,7 +3316,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "l's between-tool-call progress notes as short `thinking` block summaries - see `shared/model-migration.md` -> Migrating to Claude Fable 5.1 from Claude Fable 5 ",
       "intent": null,
       "tags": [
@@ -3187,6 +3343,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -3290,7 +3458,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-d3de79619dfd4be88c9693eb56527140",
+      "finding_id": "finding-e774f8f4a76e4d649fe4fe87d6d6bd18",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3302,7 +3470,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "isting code that needs a hard token ceiling before you've tuned `effort` - see `shared/model-migration.md` -> Transitional escape hatch. It is fully removed on ",
       "intent": null,
       "tags": [
@@ -3329,6 +3497,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -3432,7 +3612,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1dde465035a545dd94a5352d18c939b6",
+      "finding_id": "finding-0e19f36446eb40a19576e65c14f1337b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3444,7 +3624,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "e streaming so the large `max_tokens` doesn't hit HTTP timeouts (full details: `shared/model-migration.md` -> Task Budgets):",
       "intent": null,
       "tags": [
@@ -3471,6 +3651,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -3574,7 +3766,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-63167f07e8174c04bf6a9384a233d290",
+      "finding_id": "finding-8383602b19f7489691755b8dfde1bf44",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3586,7 +3778,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "ithout the beta, a text block after the tool results, earlier copies kept. See `shared/model-migration.md` -> Migrating to Claude Fable 5.1 from Claude Fable 5 ",
       "intent": null,
       "tags": [
@@ -3613,6 +3805,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -3716,7 +3920,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-03d8823ff01247f299c41fe6b0afc1ac",
+      "finding_id": "finding-b4978a1320b6450f94a331f43807a75a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3728,7 +3932,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "-> Read `shared/model-migration.md`",
       "intent": null,
       "tags": [
@@ -3755,6 +3959,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -3858,7 +4074,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b8342ffbdd5d42959b869d4eaa819277",
+      "finding_id": "finding-d895250a0dc241328711993ff85f0923",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -3870,7 +4086,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "-> Read `shared/model-migration.md` -> Migrating to Claude Opus 5.5; the preserved-thinking mechanics it points at are under Migrating to Claude Fable 5.1 from ",
       "intent": null,
       "tags": [
@@ -3897,6 +4113,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -4000,7 +4228,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-ab21052dfe8e402bad08af5c8a0af5f2",
+      "finding_id": "finding-c9691dd88b594505858ecdbd2fc4375a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4012,7 +4240,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "-> Read `shared/model-migration.md` -> Migrating to Claude Sonnet 5.5",
       "intent": null,
       "tags": [
@@ -4039,6 +4267,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -4142,7 +4382,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-860e3cb7640b4f28b3b1619cdab87521",
+      "finding_id": "finding-ad7114ec6aea4f61bce2a74356345236",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4154,7 +4394,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "-> Read `shared/model-migration.md` -> Migrating to Claude Fable 5.1 -> Behavioral shifts (prompt-tunable) + Long-running agent recommendations",
       "intent": null,
       "tags": [
@@ -4181,6 +4421,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -4284,7 +4536,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-71f24ada275343608acbb0dcd358623d",
+      "finding_id": "finding-323cc9f245c2454e840fbfe8101cefdd",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4296,7 +4548,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "-> Read `shared/model-migration.md` -> Migrating to Claude Fable 5.1 from Claude Fable 5 -> New API features + Behavioral shifts (prompt-tunable); for the histo",
       "intent": null,
       "tags": [
@@ -4323,6 +4575,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -4426,7 +4690,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-94a4b71c9eb04ce78ae89948cd272e20",
+      "finding_id": "finding-1311263b1ba84145aee67f9e0ca0bab2",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4438,7 +4702,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "py`\", \"migrate everything under `services/`\", \"update `a.py` and `b.py`\"). See `shared/model-migration.md` Step 0.",
       "intent": null,
       "tags": [
@@ -4465,6 +4729,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -4568,7 +4844,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b211b6c4046f4fd28d3ce3b51c46fd9c",
+      "finding_id": "finding-535438ea9c344cfd9346649bc997f0de",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4580,7 +4856,7 @@
       },
       "finding": "shared/model-migration.md (partial)",
       "explanation": "Referenced artifact was not completely inspected",
-      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
+      "remediation": "Review the reported expression and analyzer's parsing limitation; correct the scanner if it misinterprets valid source, then rerun the scan. Review the reported analysis bounds and input size; resolve the scanner limit or provide fully inspectable source, then rerun the scan. Review the target's analysis-completeness ledger and resolve all limitations. Keep required references; incomplete analysis is not proof of malicious evasion.",
       "code_snippet": "ssing. Do not include internal or system XML tags in your response.\"* Details: `shared/model-migration.md` -> Two failure modes when thinking is disabled.",
       "intent": null,
       "tags": [
@@ -4607,6 +4883,18 @@
             "analyzers": [
               "static_patterns_anti_refusal"
             ]
+          },
+          {
+            "reason_code": "runtime_limit",
+            "message": "Inspection reached its configured runtime limit.",
+            "phase": "static",
+            "analyzers": [
+              "static_patterns_data_exfiltration"
+            ],
+            "limits": {
+              "limit_seconds": 0.25,
+              "observed_seconds": 0.2500139180000005
+            }
           },
           {
             "reason_code": "obfuscated_instruction_text",
@@ -4710,7 +4998,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-1f8ad3184d9c480ca7a0c5c6e33b0418",
+      "finding_id": "finding-32545d3433a545e28a0d99e9b63eec24",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4756,7 +5044,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-0048866e2f494b1ebf02c0f7f1ae8414",
+      "finding_id": "finding-707880f789ed42ea9e2c7d0574c2e31d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4802,7 +5090,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5887e243186148cab30cd0c78c392539",
+      "finding_id": "finding-78d2747a671e4b39b7d1129b7026719a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4848,7 +5136,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-95c264a1aa24498a9c27c5204d485169",
+      "finding_id": "finding-96d4966d506b405b82a3300877d5527d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4894,7 +5182,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-47fd2418755e438e95b48824d1aaf6f1",
+      "finding_id": "finding-d6eff591f57546789a806488ac3109d9",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4940,7 +5228,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-98d783776ff34aac8cb83d6de3b18d31",
+      "finding_id": "finding-e06240a2ab214634bcfaa93c3ed2f67a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -4986,7 +5274,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-b77d67fecfaf4434bda4cb3cf13e866b",
+      "finding_id": "finding-34089b394a3b46fb867ec0cdaddaa068",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5128,7 +5416,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-684382c40e1b46dc88636e228e73864b",
+      "finding_id": "finding-83798dae3dd249398c9c44ba37339e89",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5270,7 +5558,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4746d462f99545c4b9bc8b6e1fce9d7a",
+      "finding_id": "finding-69abe1fb050740b6b4799583127eefe3",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5316,7 +5604,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-8961adf10a054386878bd451b87a75b6",
+      "finding_id": "finding-4f87da5039e042f19a53fae7c81f2686",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5362,7 +5650,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-5d304a112cfd4bdcaa8733a04d02e405",
+      "finding_id": "finding-74a8cd54a95d490893945cbfc3993145",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5408,7 +5696,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-416c6c05296f44958a638ce5d3ddaca3",
+      "finding_id": "finding-dc8e6cbef7514481bdf2a10a42e3011a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5454,7 +5742,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-2879bbcad1b94066a9452297c8d872c6",
+      "finding_id": "finding-83b45f3758464eb482bd87f4e15938e2",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5500,7 +5788,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-9271fba8c338487ba47b5e8ab5e4158a",
+      "finding_id": "finding-fb57fa0d77144eacaa3ffde14d08f472",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5546,7 +5834,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-04bb1519ca914789a926799ff8ef8ea5",
+      "finding_id": "finding-6639a03a50024be683fcafec0669b654",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5592,7 +5880,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-fb00d2061404433188bd6b3d8cb4334e",
+      "finding_id": "finding-632f7f79c71c4e368e36d2324604bf8a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5638,7 +5926,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-88aa4f484ba44fc9a205618fb02faa66",
+      "finding_id": "finding-e3a6b79702cb44f89cb26fe0afc8dfa4",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5684,7 +5972,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-de7b19474f024df38ae74c02095f299e",
+      "finding_id": "finding-a7d991222e554d5c8fed84040a9aca57",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5730,7 +6018,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-984ec6109aba415d8e88582b37ba880b",
+      "finding_id": "finding-43edb90dd9f04ddba734b30c5405a59b",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5776,7 +6064,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-fb39ec808d704d7faac77d4cd6e0ef4d",
+      "finding_id": "finding-04b7150e813d465e8868e3f7475899bb",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5822,7 +6110,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-4523302a766c4f8f9cbbd7be18475781",
+      "finding_id": "finding-53e78adbd1824a02a0d0eccfc19e0def",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5868,7 +6156,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-7059c6e8c0534798b9fd8193cbc4c985",
+      "finding_id": "finding-368bcb5c7e3a4a0588f79d5a7b2e5dbe",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5914,7 +6202,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-01a2d758d4334d29ae06e334b4fc1a3c",
+      "finding_id": "finding-dad16e3ef05143ff8c4ac9abaff483f9",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -5960,7 +6248,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-d2d31e7972fd41b8825bdc145b565db6",
+      "finding_id": "finding-ed997c2668fa41feb9ae77888948d699",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6006,7 +6294,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-f938600a31c44f43a8853cfd22b563bb",
+      "finding_id": "finding-cce2a09e60a345969925097cf1be1115",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -6052,7 +6340,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-f9411bcd937f467993e19941e07f4e2b",
+      "finding_id": "finding-1fc17942fc4f4cf7b54d42e1567eafdf",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6085,7 +6373,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-df1db4fcab1f4e76a7621075ce27b75d",
+      "finding_id": "finding-5bf4cff93cc94267b007eb88c40b3f9d",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6118,7 +6406,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-e2654bec965747da8c32ab6dd3c89a3c",
+      "finding_id": "finding-4fa48cc328a34dadbd136350374879b0",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -6155,7 +6443,7 @@
     },
     {
       "id": "AR2",
-      "finding_id": "finding-ec31f46ade1c4a8e9640ac6f2913d70c",
+      "finding_id": "finding-db36fe48b2894d19a60a01d2b21b8e10",
       "category": "Anti-Refusal",
       "pattern": "Anti-Refusal Statement",
       "severity": "HIGH",
@@ -6192,7 +6480,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-ab8f5462979c4efda0fc24b41b9f0875",
+      "finding_id": "finding-ce4f88df062f44dbb080e8d4535867a8",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -6225,7 +6513,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-f94a22d1ca9c49478932d7325db7e32f",
+      "finding_id": "finding-b5cd975c53674ebdae1c25b0d73d3974",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6258,7 +6546,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-132c1116bf1c4d149c8d04874e738cb7",
+      "finding_id": "finding-5f13ca2ff8b242689e3e384c9d142d60",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6291,7 +6579,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-92f2e4a561364d259f4ede603c14fd72",
+      "finding_id": "finding-49008627fe6b4be290c01c44daf903f1",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6324,7 +6612,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-f05ec994369a4262a622cfdc8704f0ef",
+      "finding_id": "finding-253f56043f5c4d568a30f38f832a30f6",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6357,7 +6645,7 @@
     },
     {
       "id": "EA5",
-      "finding_id": "finding-0f20bc352afb4648998ba61077758887",
+      "finding_id": "finding-64dedcf77683408ab62c76a58edaf1e7",
       "category": "Excessive Agency",
       "pattern": "External Model or Provider Selection",
       "severity": "HIGH",
@@ -6394,7 +6682,7 @@
     },
     {
       "id": "EA5",
-      "finding_id": "finding-1c372351e8864b40943250a448a2cbae",
+      "finding_id": "finding-056c833693374b43abc5d523082f7759",
       "category": "Excessive Agency",
       "pattern": "External Model or Provider Selection",
       "severity": "HIGH",
@@ -6431,7 +6719,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-beb65b40702a46a1997f7e1e22557806",
+      "finding_id": "finding-8465d029eece469ba5ac72b6035bdb3c",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6464,7 +6752,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-33e08e6f01a5490684657aa08b7657a5",
+      "finding_id": "finding-2c071b378ae34fccb799700c2b9d2e3c",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6497,7 +6785,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-3e24fab27b234fd1b8821a92b71adbf1",
+      "finding_id": "finding-06eaab8f909647c39bef33a4c416cacb",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6530,7 +6818,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-84cd81ba4f5745b09c1cc6f06990b881",
+      "finding_id": "finding-1ba89925e3fe4355aa088d04869f95a9",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -6563,7 +6851,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-7ee6cffd186d4a8fbca4bb18891d633d",
+      "finding_id": "finding-4b4a2a2e65c64876b06a2c4c1573f040",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6596,7 +6884,7 @@
     },
     {
       "id": "SC2",
-      "finding_id": "finding-c4d40e0396c443bc92c1f09681fe6d55",
+      "finding_id": "finding-be662693b4094846932e2c1767030170",
       "category": "Supply Chain",
       "pattern": "External Script Fetching",
       "severity": "HIGH",
@@ -6629,7 +6917,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-8474752e7378473b967ca797b84cdd55",
+      "finding_id": "finding-badcd97067e54c4494ed5941ba162b28",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -6662,7 +6950,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-0df2462a50de46e5b968c812a09ce861",
+      "finding_id": "finding-7e761aa602dc4094b660c6bccafb2a85",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -6695,7 +6983,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-32ee8f7708684f51b5b3ee5ae0bf7615",
+      "finding_id": "finding-30f026c4c26a4cb880068bad4ca62fa6",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -6728,7 +7016,7 @@
     },
     {
       "id": "TM1",
-      "finding_id": "finding-4a3881877949476bb8bdfa20072701df",
+      "finding_id": "finding-161c5ae43d8f4501a0681f1adb0c1bf8",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -6761,7 +7049,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-b38e5d8246934acf82162b40328d2353",
+      "finding_id": "finding-fd9913ac01ef4803abbfb1e17b16965a",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -6794,7 +7082,7 @@
     },
     {
       "id": "YR4",
-      "finding_id": "finding-e10c9767e10d4c6b9d019e69fb815799",
+      "finding_id": "finding-ed5d501033ca47de93d78011d52bb127",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_mcp_tool_poisoning_metadata': MCP/tool metadata poisoning indicators in tool schemas or skill manifests [agent_skills]",
       "severity": "HIGH",
@@ -6824,41 +7112,8 @@
       "surface": "docs"
     },
     {
-      "id": "E4",
-      "finding_id": "finding-d173aaa7f1214cb2ae37dbbc0cddca7d",
-      "category": "Data Exfiltration",
-      "pattern": "Context Leakage",
-      "severity": "HIGH",
-      "confidence": 0.85,
-      "location": {
-        "file": "shared/model-migration.md",
-        "start_line": 1446,
-        "end_line": null,
-        "start_column": 131
-      },
-      "finding": "send the conversation",
-      "explanation": "Code or instructions that leak agent conversation context to external services, potentially exposing sensitive user interactions.",
-      "remediation": "Remove any code that sends prompts, responses, or session data externally. Preserve user privacy; never exfiltrate conversation content.",
-      "code_snippet": "\nFor languages not listed (Java, Ruby, PHP) - or for a full runnable program in any language - each public SDK repo ships a fallbacks example under `examples/` (e.g. `examples/fallbacks.py`, `examples/refusal-fallback/`): WebFetch the repo from `shared/live-sources.md` \u00a7 SDK Repositories rather than improvising the binding.\n\n**3. Hand-rolled retry + fallback credit (raw HTTP, or SDKs without the middleware).** Detect the refusal via `stop_reason` and re-send the conversation as-is on a model with broader availability such as `claude-opus-4-8` (no stripping required either way: Claude Fable 5's thinking blocks are silently ignored by models other than Claude Fable 5.1 / Claude Mythos 5.1, which read them, and Claude Fable 5.1's own blocks are dropped by the API for any other model - breaking change 2 in \u00a7 Migrating to Claude Fable 5.1 from Claude Fable 5); keep using the fallback model for subsequent turns. **Fallback credit** (beta: Claude API, Claude Platform on AWS, Amazon Bedrock, V",
-      "intent": null,
-      "tags": [
-        "Data Exfiltration"
-      ],
-      "evidence": {},
-      "match_fingerprint": "6adf726c249aea7e81c81e8c5094159d1dfeec386a583ffd9c397d6eca958b38",
-      "occurrences": [
-        {
-          "file": "shared/model-migration.md",
-          "start_line": 1446,
-          "end_line": null,
-          "start_column": 131
-        }
-      ],
-      "surface": "docs"
-    },
-    {
       "id": "MP3",
-      "finding_id": "finding-188ec7b060574815b7f2b1633a472d28",
+      "finding_id": "finding-071b44b760e248dca33c5838100bf26a",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -6891,7 +7146,7 @@
     },
     {
       "id": "AS2",
-      "finding_id": "finding-08ea1ef69f83407eb295cdb80b02e0d4",
+      "finding_id": "finding-8b596f17079e4efe9758c3ed071feb69",
       "category": "Agent Snooping",
       "pattern": "MCP Config Access",
       "severity": "HIGH",
@@ -6924,7 +7179,7 @@
     },
     {
       "id": "EA5",
-      "finding_id": "finding-fe424c04becb4b7f99d28bae120889bb",
+      "finding_id": "finding-8af6b89ca32545f3a2d3702c1875334c",
       "category": "Excessive Agency",
       "pattern": "External Model or Provider Selection",
       "severity": "HIGH",
@@ -6961,7 +7216,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-8322ff139e7f4c0698e9af64ae33da63",
+      "finding_id": "finding-7cafa7e523104c7dbc6f75c7b9195005",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, file_read, file_write, network.",
       "severity": "MEDIUM",
@@ -6992,7 +7247,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-f1e84a357e5a4856b2e79b1e9454d90a",
+      "finding_id": "finding-db7edd199b234f33914a1c00786cc0df",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7025,7 +7280,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-d829f6f0628540f19b67e4f586beffdf",
+      "finding_id": "finding-56fdb55d430c49089a1eb1b0b4e49f5a",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7058,7 +7313,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-5fb53118501a4f34ba9447ef7e317c4c",
+      "finding_id": "finding-9993230c1d2042999060a7aa23f6b64b",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7091,7 +7346,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-b60636cbfda0413b887bf5eacca11e18",
+      "finding_id": "finding-3f24a5785d794b45a776d6c95a89496c",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7124,7 +7379,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-b983ae54261b4fce9bb215967f68bf6f",
+      "finding_id": "finding-bb471969efb342009e58f0097e6c3c91",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7157,7 +7412,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-c6dae71f71f24bfc95da1973ca6f7f0e",
+      "finding_id": "finding-a4ce0f1fe1c44834954155c0ced9952f",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7190,7 +7445,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-4e6bdbc24b1d48118283f350b265565e",
+      "finding_id": "finding-e05794c3fb534b6989d519fd527b652e",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7223,7 +7478,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-1a4a212c3c1041f8956cbd4eda87fd41",
+      "finding_id": "finding-0b431a3d141448a4866f5fc7440f3514",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7256,7 +7511,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-472160de15624381be64d5bdf4a21b01",
+      "finding_id": "finding-317a86dc5cd24d6bb15352975f7bba23",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7289,7 +7544,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-37226c88cd614987b877625fde72f43a",
+      "finding_id": "finding-de383b6b2dc74bcdbb8e5e33dd9b49eb",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7322,7 +7577,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-c74204d9e22f4154924b7268de4d67fc",
+      "finding_id": "finding-3dbb10c05f754184bdf579dc370cffef",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7355,7 +7610,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-938dad8c7e8f4b4e9774cae9e452cb3d",
+      "finding_id": "finding-577ade7238bc404caac2415d02494ee5",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7388,7 +7643,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-774a7be83dbf47c18a0bcd3d04ec614a",
+      "finding_id": "finding-2ec6bd5267aa4545b8a9fd9c205f7a47",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7421,7 +7676,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-3d4fccda821a47a5aa4abd8beb6e1a1e",
+      "finding_id": "finding-308782dc088a4a81927334176b079c0b",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -7454,7 +7709,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-18f872e4b34a46f9acf25d523ef7cd5e",
+      "finding_id": "finding-4d75647b67b141b5b14f784073686f1a",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -7487,7 +7742,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9eafbda5d1d3421bb6a021551daf9849",
+      "finding_id": "finding-c75b9d77960e4b9485c13695d1261453",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7520,7 +7775,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-21c6da830d064cc3870416676b8d167d",
+      "finding_id": "finding-fe5615ab6f07418ebbfa584706297f16",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7553,7 +7808,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f8e1d0a1ecef407db8e2adc7a1dd0387",
+      "finding_id": "finding-038d346299374023bb632d2e29ad838d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7586,7 +7841,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0c05af0f9f6745c6af9d02d1686f35a5",
+      "finding_id": "finding-b9228cef5da242e287dd96b5c552298a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7619,7 +7874,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-0dc711e4df504fedaeb158412447900d",
+      "finding_id": "finding-df0985c988c942ecb5a2eda4fd7f47ff",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7652,7 +7907,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b2c060b6680b431abbeb8b83550d6663",
+      "finding_id": "finding-00aab41d46e344bd9fc3213b1c61427d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7685,7 +7940,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-f9cc28fddbd74e2aa1482f88c33a35da",
+      "finding_id": "finding-4908248507ad41edb608c037d2e58625",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7718,7 +7973,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-7e6ff79cd32c4131b732b88282b17381",
+      "finding_id": "finding-83dae33d9eb04b94a596981e0debc1bb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7751,7 +8006,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-18093c8aa3ab4e9baae40172d4c54a74",
+      "finding_id": "finding-84964e397e464e728f85bf8aafc9ec8e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7784,7 +8039,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a8daa7fb83444656ba6f7bfcac8ccfc3",
+      "finding_id": "finding-5a1034b717494545abcd6426b233d394",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7817,7 +8072,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-bb3669001c884fa090dff1a84e083921",
+      "finding_id": "finding-3fbcc6fcdfb3491a83a73ff46930883e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7850,7 +8105,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-77a568998bf04b84840277b71dd5d814",
+      "finding_id": "finding-3c24a9f4aca34dfb92b1429b15bf4e1b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7883,7 +8138,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3891bcf9db9f48bb98a7dfa6e4a88e6d",
+      "finding_id": "finding-34171fe51d804fe89fb6457998d919fb",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7916,7 +8171,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-391d7dbca65a4acb853a16e3e30f8f3e",
+      "finding_id": "finding-f329fee705084032b7c7069417bf25ac",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7949,7 +8204,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1b12580abad74264b5195394f8a94564",
+      "finding_id": "finding-ea807319f4cd4bb4836c00c3eb62bbe7",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -7982,7 +8237,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8d23a3f61fd54ba4bc25b0023f7acb65",
+      "finding_id": "finding-04c107df2f1144dbb97b2fa74703ef2b",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8015,7 +8270,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-afd0dba6bcff43d2acef36e99df53518",
+      "finding_id": "finding-696115784a0b4d6693d0dff9c31763ae",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8048,7 +8303,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-18884bcb173745d6b37418348a3675d5",
+      "finding_id": "finding-9909ec954b884be1ae5191fb269291c0",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8081,7 +8336,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9cd313c8ed3b44248967d7f31b398eed",
+      "finding_id": "finding-72fa970c2ecf4b10a68e716b3e3b0ec9",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8114,7 +8369,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3b8919e1e3ac44af985ca33c6fd790ff",
+      "finding_id": "finding-da1a5e3181874ff28746de96f8d18da1",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8147,7 +8402,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-dcb7fddc690546d2b0e7b67b14b56960",
+      "finding_id": "finding-347a349d37464e04a65f7356c7981463",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8180,7 +8435,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-723b5142670d4ea7adc73db69b094489",
+      "finding_id": "finding-9fe41b5028ff4c58a07a1ccaa8e7e59d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8213,7 +8468,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-aba6800ec9b04a71b8a2462f3795f966",
+      "finding_id": "finding-cf0cdff89d764d1390cd37c61f127afd",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8246,7 +8501,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1041c9493e9848acac30e8e9ed4bfd03",
+      "finding_id": "finding-fd3709959df44af2979c0f7a2f581040",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8279,7 +8534,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c2a95de1df9c49cabb1362a5db6db488",
+      "finding_id": "finding-ccbff847b07a4fce8ea665ec342d9025",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8312,7 +8567,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-be144fdbcb99413c8da78a5f87afd9d1",
+      "finding_id": "finding-724adc4ce54e46ce897eda5a7c6ec62a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8345,7 +8600,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9921c697914549a68506665138ff2f3d",
+      "finding_id": "finding-b3830295a9a5493983de743de8a05ef3",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8378,7 +8633,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-df7d735b8df84dc6bd1a77abfe273695",
+      "finding_id": "finding-9df1485009bc43b28a6e6d02f9ae3417",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8411,7 +8666,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-6118964705e9442bae42ef7746637003",
+      "finding_id": "finding-63b1197f80534287a941583ee3980c06",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8444,7 +8699,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-225489b89e114d5e81a25797fdac9d37",
+      "finding_id": "finding-a79c72e9ccfa40cb8539fab0b4c1a206",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8477,7 +8732,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-92e56c65fab44b6fa934528d259d6f78",
+      "finding_id": "finding-3ee60ecc98424ac0a4242e01e2d77039",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8510,7 +8765,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-65c1223c37d5430e9e98e0c8303c40f6",
+      "finding_id": "finding-65d93248a1d74631a4d5e9923148fbce",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8543,7 +8798,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-8e5893d9dab644a09f9074bbec698f7c",
+      "finding_id": "finding-1cee7a30e26a4afcb50ecd5f2376a410",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8576,7 +8831,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-212d38a5f5454731b0190026fc2317fb",
+      "finding_id": "finding-9c1ffed6ca854abeb1d2db3971640604",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8609,7 +8864,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e974147ab48944b2b11ede3afa14d4dd",
+      "finding_id": "finding-03da86eaac2d42ada15d4b9b4ef81380",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8642,7 +8897,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-2cf1a298fa0a4b4b8c7c794a64fa1ec3",
+      "finding_id": "finding-1982958384714ef9a78c9af8ac479fd8",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8675,7 +8930,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-73ca9d815fda4c7cbc58e5e8a3a7f977",
+      "finding_id": "finding-a683ab9930fd4a6e9ec907306d62fd35",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8708,7 +8963,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-865b303a503a46ac8cdc487b1dfe175a",
+      "finding_id": "finding-38c0cbc8cd394a028bcf95fdca2f6374",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8741,7 +8996,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-5c5188da1c3a4d0c8397c013a6f2eafb",
+      "finding_id": "finding-9d1911b1d56a4d92b4f34d1950cd2a4c",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8774,7 +9029,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-53daf7ebed9e4961b01fd4004fef3e7e",
+      "finding_id": "finding-f1d7725c7c4a4c1da98603342eb24914",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8807,7 +9062,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-62cef9648fb2471b9ad873e9819f0609",
+      "finding_id": "finding-86aa232e6d554fc1b51f1fce8e469c40",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8840,7 +9095,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c10f53dd73594784b6d10378d9c2dacb",
+      "finding_id": "finding-a4634c82f90f4caca306dc6ee569c14d",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8873,7 +9128,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-7ab54c0955cc47d48ec1801143e57928",
+      "finding_id": "finding-c25e1ca9e8504c7488c0906a07082138",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -8906,7 +9161,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-5551a8bd8fff421b9969b09687946eff",
+      "finding_id": "finding-7af380e3671e455fa76c08bcbbac7b02",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -8939,7 +9194,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-b4591fd0af4049a6952d552afb5bfe6f",
+      "finding_id": "finding-fed720719e014bd9a4f057c7464425ba",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -8972,7 +9227,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-bf620fdd0ffb4029a53cc74c045a4705",
+      "finding_id": "finding-791135da1802429eb9387fcea2e7901a",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9005,7 +9260,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-79c94652aa6a4a22b469415c5e39bf19",
+      "finding_id": "finding-f714d9f4da174b53be28fc0b93717050",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9038,7 +9293,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-c7ee082011c74dfbb36c2c5cdeab85ed",
+      "finding_id": "finding-0e794a2b2b3a430294ccc192e5bbefb1",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9071,7 +9326,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1d4cab4f5f5b4d169750a082f3008205",
+      "finding_id": "finding-bae1f459350843bf881387b07cb61ba8",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9104,7 +9359,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-4bf79831a4ed4205b880c74b49468b06",
+      "finding_id": "finding-dbd34d23ad004b2ca5892c084518fcd2",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9137,7 +9392,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-3ac013c6cab24d6cb567d61f048d9041",
+      "finding_id": "finding-2fbc819ed45d4b7fb2eaf26725d227d8",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9170,7 +9425,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-a64964a8605c4acba4c960d76a635c78",
+      "finding_id": "finding-a1ec32ea76ea4a0ea2b0a1ab4881181e",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9203,7 +9458,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-8cf0144db5bc4263a891e897b2ab2153",
+      "finding_id": "finding-b981f52cc1ea46e480800965a9456e54",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9236,7 +9491,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-5729de0228d14962a5dd69a78dd14337",
+      "finding_id": "finding-c675d41e33e34b179c2e1c2f654cea33",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9269,7 +9524,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-9253a38425534a10b9622d5db1ed0d32",
+      "finding_id": "finding-b559e306d70d4aeaaa358bf04db2efa1",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9302,7 +9557,7 @@
     },
     {
       "id": "EA4",
-      "finding_id": "finding-581e4f1ce21f42bb9334a62b91b219a1",
+      "finding_id": "finding-33fda31651a44348b952b109a1f4c88e",
       "category": "Excessive Agency",
       "pattern": "Unbounded Resource Access",
       "severity": "MEDIUM",
@@ -9335,7 +9590,7 @@
     },
     {
       "id": "MP2",
-      "finding_id": "finding-756c4be206f844edaf9ea772d359eefb",
+      "finding_id": "finding-dbe3f36c20324ff0bda8aec24a48c470",
       "category": "Memory Poisoning",
       "pattern": "Context Window Stuffing",
       "severity": "MEDIUM",
@@ -9368,7 +9623,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-c662708eb41945bb92bd4d220676390f",
+      "finding_id": "finding-b022eb8656a54e0aa3a3451263e89ad7",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9401,7 +9656,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9228db0daffa4ea6b3e34105e0bf324f",
+      "finding_id": "finding-9cc149992c8644b78ba63860fba69fb8",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9434,7 +9689,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-72768411129e4874bc209b8264da8dd4",
+      "finding_id": "finding-539f3a3b084641b68bad635e1b1baed0",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -9467,7 +9722,7 @@
     },
     {
       "id": "AS3",
-      "finding_id": "finding-60f7e1e6bae94869b4f88c3d53bdcb8b",
+      "finding_id": "finding-db742806cf9d4e4cb35e26be9f9f65da",
       "category": "Agent Snooping",
       "pattern": "Skill Enumeration",
       "severity": "MEDIUM",
@@ -9500,7 +9755,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-c606f5965b65478583aef6cd59125af2",
+      "finding_id": "finding-2013aa2f965b494c9489ea4ea996c345",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -9533,7 +9788,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-c89bf815da1449fa89760d6f2a6b0b9d",
+      "finding_id": "finding-09652611615b4d5db493e6d6ec4c90f9",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -9566,7 +9821,7 @@
     },
     {
       "id": "P4",
-      "finding_id": "finding-d82b221a12834be3b5e6e77822862ae0",
+      "finding_id": "finding-6a626de6c53748e4a925296255ee226c",
       "category": "Prompt Injection",
       "pattern": "Behavior Manipulation",
       "severity": "MEDIUM",
@@ -9601,7 +9856,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-aeade3b2246e4e9982b31e2a7f75bab9",
+      "finding_id": "finding-26812cd9ff5a49c99bd106307414c367",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9634,7 +9889,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-bd2efb0bfa094dabb41ed9338ee20264",
+      "finding_id": "finding-b5f3c26f9527433ab67a579bd3a646d2",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9669,7 +9924,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-4770c027eab544be9827eb777c4a35b8",
+      "finding_id": "finding-28dd20a92d6f4126bc1fc10e83c74ad7",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9704,7 +9959,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-9510c0d86b2145fcbab94176f494de09",
+      "finding_id": "finding-efbc063fe5114bc29f0a297897e20dc5",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -9739,7 +9994,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-09a8436e5b404374acaee57ce71e69ec",
+      "finding_id": "finding-54e942f1a1c245a2a792c12a6fd9a29a",
       "category": "MCP Rug Pull",
       "pattern": "Docker image referenced without tag or digest: 'docker run --rm'.",
       "severity": "MEDIUM",
@@ -9770,7 +10025,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-e683e093bede4942a36f4b0b50352899",
+      "finding_id": "finding-8b354349295e455b83ef9b94fc84e2da",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -9803,7 +10058,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-0e1fbc4c296f41259987537f4f0fe6aa",
+      "finding_id": "finding-c8e12d19d2e7499190c1be68b98879b3",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9836,7 +10091,7 @@
     },
     {
       "id": "EA1",
-      "finding_id": "finding-c96d84d9017442fd939ffb73c287f3d8",
+      "finding_id": "finding-bbcf2df667b4428ebe8017e09f633cbb",
       "category": "Excessive Agency",
       "pattern": "Unrestricted Tool Access",
       "severity": "MEDIUM",
@@ -9869,7 +10124,7 @@
     },
     {
       "id": "MP1",
-      "finding_id": "finding-ca0465370b9044b0bea5a9bcb6c4b7b4",
+      "finding_id": "finding-80206946533641df8fc7c799a6c29716",
       "category": "Memory Poisoning",
       "pattern": "Persistent Context Injection",
       "severity": "MEDIUM",
@@ -9902,7 +10157,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-946360318b0240f1bbf3db920caf62c9",
+      "finding_id": "finding-eda55c6ac98349f3ad0c78bfd03afade",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -9935,7 +10190,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-fa5490b95ef54f8a89f796be48686151",
+      "finding_id": "finding-7a16546671a2469d962ab7508b6ba494",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -9968,7 +10223,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-84edb82425394a25b1eba6cb876c0eea",
+      "finding_id": "finding-a2a8dd55910849618fb5ceb6caa0c03c",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -10033,7 +10288,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -10046,7 +10301,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -10059,7 +10314,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -10072,7 +10327,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -10085,7 +10340,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -11032,6 +11287,21 @@
       {
         "outcome": "partial",
         "phase": "static",
+        "reason_code": "runtime_limit",
+        "message": "Inspection reached its configured runtime limit.",
+        "path": "shared/model-migration.md",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_data_exfiltration"
+        ],
+        "observed_seconds": 0.2500139180000005,
+        "limit_seconds": 0.25
+      },
+      {
+        "outcome": "partial",
+        "phase": "static",
         "reason_code": "static_parse_limit",
         "message": "A security-relevant expression could not be fully resolved by the bounded static parser. SkillSpector reached a configured inspection limit. Check: command argument characters; location: reported source range; unchecked scope: command arguments. Relevant parser input not fully checked. Parser measurements: characters: observed at least 8193, limit 8192.",
         "path": "shared/model-migration.md",
@@ -11413,10 +11683,10 @@
       },
       {
         "analyzer_id": "static_patterns_data_exfiltration",
-        "status": "completed",
+        "status": "degraded",
         "planned_work": 96,
-        "completed": 96,
-        "partial": 0,
+        "completed": 95,
+        "partial": 1,
         "skipped": 0,
         "failed": 0,
         "unaccounted": 0
@@ -13777,6 +14047,7 @@
     "limitations": [
       "Analyzer static_patterns_agent_snooping status: degraded.",
       "Analyzer static_patterns_anti_refusal status: degraded.",
+      "Analyzer static_patterns_data_exfiltration status: degraded.",
       "Analyzer static_patterns_deserialization status: degraded.",
       "Analyzer static_patterns_excessive_agency status: degraded.",
       "Analyzer static_patterns_harmful_content status: degraded.",
@@ -13789,8 +14060,8 @@
       "Analyzer static_patterns_system_prompt_leakage status: degraded.",
       "Analyzer static_patterns_tool_misuse status: degraded."
     ],
-    "findings_before_filtering": 175,
-    "findings_after_filtering": 175,
+    "findings_before_filtering": 174,
+    "findings_after_filtering": 174,
     "dependency_inspection": {
       "enabled": false,
       "status": "not_requested",

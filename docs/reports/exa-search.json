@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "exa-search",
-    "source": "/tmp/uniscan-vftdxvzg/repo/skills/exa-search",
-    "scanned_at": "2026-12-06T11:14:14.856880+00:00",
+    "source": "/tmp/uniscan-h9uxz6nf/repo/skills/exa-search",
+    "scanned_at": "2026-12-13T16:57:23.274516+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-vftdxvzg/repo/skills/exa-search"
+      "source": "/tmp/uniscan-h9uxz6nf/repo/skills/exa-search"
     }
   },
   "risk_assessment": {
@@ -70,7 +70,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-3b46709cccb24bb7ac2cc7f12d72c40f",
+      "finding_id": "finding-ab28c164d2654060b8d58374a169b6c9",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -103,7 +103,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-37eea07c179643cdad7026068580d9ef",
+      "finding_id": "finding-233ceb563bc14df5bac924c7c4f05d55",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, file_write.",
       "severity": "MEDIUM",
@@ -134,7 +134,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-956bda4eca324ac881b3738d8a576736",
+      "finding_id": "finding-45b2bcb961ab48548d956a21f2fc5cfc",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -167,7 +167,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-60753c20275d4fd7ba4014a4e3550083",
+      "finding_id": "finding-9eb6aaa030e3464bb17c755df9b19162",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -200,7 +200,7 @@
     },
     {
       "id": "AST7",
-      "finding_id": "finding-99fb11fc58a144ccb799757914471438",
+      "finding_id": "finding-423d40837da4486593ca9d6bed8e761e",
       "category": "Dangerous Code Execution",
       "pattern": "Dynamic attribute access via getattr()",
       "severity": "LOW",
@@ -267,7 +267,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -280,7 +280,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -293,7 +293,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -306,7 +306,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -319,7 +319,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

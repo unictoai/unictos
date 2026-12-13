@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "slack-gif-creator",
-    "source": "/tmp/uniscan-_k2jhrlp/repo/skills/slack-gif-creator",
-    "scanned_at": "2026-12-06T11:12:53.718801+00:00",
+    "source": "/tmp/uniscan-iztgpzwl/repo/skills/slack-gif-creator",
+    "scanned_at": "2026-12-13T16:55:42.920175+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-_k2jhrlp/repo/skills/slack-gif-creator"
+      "source": "/tmp/uniscan-iztgpzwl/repo/skills/slack-gif-creator"
     }
   },
   "risk_assessment": {
@@ -90,7 +90,7 @@
   "issues": [
     {
       "id": "SC1",
-      "finding_id": "finding-82e9852f630546fab824eadcd8c47505",
+      "finding_id": "finding-8f797e8b05a54801aff6734cddb22158",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -123,7 +123,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-23b97baa5f6f4e9a84f21e5a0fdd104c",
+      "finding_id": "finding-e685f0d601ad4d5fb3f3bb861f0ead90",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: pillow has 64 known advisory(ies) (CVE-2026-112390 (Pillow: Infinite loop in MIC n_frames when the embedded TIFF); CVE-2026-96638 (Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / ab); CVE-2026-112391 (Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tr) +61 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -154,7 +154,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-bd5bb413a51047c08a28dbff9adabf41",
+      "finding_id": "finding-ef42293cbeb544338ec1955b25cc7b85",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -187,7 +187,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-55f3e41a919341948d58fb98966d5827",
+      "finding_id": "finding-d7a5cbc53c4c40cfbb02d72885309a6b",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -220,7 +220,7 @@
     },
     {
       "id": "SC1",
-      "finding_id": "finding-d1159f7913e749cca95a3b378363807e",
+      "finding_id": "finding-c0d6a972fde54d91a766fadc118c42a3",
       "category": "Supply Chain",
       "pattern": "Unpinned Dependencies",
       "severity": "LOW",
@@ -253,7 +253,7 @@
     },
     {
       "id": "SC4",
-      "finding_id": "finding-54f1a951d0db43738395e4a19c153bdd",
+      "finding_id": "finding-09f799a7d9674487ac4190e0699dc2fc",
       "category": "Supply Chain",
       "pattern": "Unverifiable Dependency: numpy has 16 known advisory(ies) (GHSA-2fc2-6r4j-p65h; GHSA-5545-2q6w-2gh6; GHSA-6p56-wp2h-9hxr +13 more), but the manifest does not pin a version, so it is unknown whether the installed release is affected",
       "severity": "LOW",
@@ -316,7 +316,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -329,7 +329,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -342,7 +342,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -355,7 +355,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -368,7 +368,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

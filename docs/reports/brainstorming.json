@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "brainstorming",
-    "source": "/tmp/uniscan-e6y29vik/repo/skills/brainstorming",
-    "scanned_at": "2026-12-06T11:15:30.947842+00:00",
+    "source": "/tmp/uniscan-k42z3lo9/repo/skills/brainstorming",
+    "scanned_at": "2026-12-13T16:58:59.710051+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-e6y29vik/repo/skills/brainstorming"
+      "source": "/tmp/uniscan-k42z3lo9/repo/skills/brainstorming"
     }
   },
   "risk_assessment": {
@@ -100,7 +100,7 @@
   "issues": [
     {
       "id": "TM1",
-      "finding_id": "finding-435e288cb1f84e98a1214a4c12b1e3a5",
+      "finding_id": "finding-a9346b564e6c443e9fe8401c4af922e2",
       "category": "Tool Misuse",
       "pattern": "Tool Parameter Abuse",
       "severity": "HIGH",
@@ -133,7 +133,7 @@
     },
     {
       "id": "LP3",
-      "finding_id": "finding-31ec42ea1c074ff1860d91ace333e9a2",
+      "finding_id": "finding-6bf7f34e7cb8449fb1bc7c44160cd241",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: env, network, shell.",
       "severity": "MEDIUM",
@@ -164,7 +164,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-877abf97c29047649891ab27584c6abe",
+      "finding_id": "finding-dde53bbeba374a74ac4a4b16af52c4d3",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -197,7 +197,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-020a9740b9c04b9db60afbcf95fddfe4",
+      "finding_id": "finding-5e2a3471f797411a888a15d078b93e5a",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -230,7 +230,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-884df89b4ea647329d1ed98c98243c7d",
+      "finding_id": "finding-33e868fc36a049e3bedeae466077c9b9",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -263,7 +263,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-40b89454e9304c07b7767bd531b4a320",
+      "finding_id": "finding-358950875efa49d7940e4b8b60763b9e",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -296,7 +296,7 @@
     },
     {
       "id": "RA2",
-      "finding_id": "finding-a424204df3c849549c1a40261fc0a58d",
+      "finding_id": "finding-eed7032171ce4735bc1a3460fbefffd8",
       "category": "Rogue Agent",
       "pattern": "Session Persistence",
       "severity": "MEDIUM",
@@ -361,7 +361,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -374,7 +374,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -387,7 +387,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -400,7 +400,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -413,7 +413,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

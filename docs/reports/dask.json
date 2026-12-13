@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "dask",
-    "source": "/tmp/uniscan-ubh6a3az/repo/skills/dask",
-    "scanned_at": "2026-12-06T11:17:59.942605+00:00",
+    "source": "/tmp/uniscan-xcqizgmh/repo/skills/dask",
+    "scanned_at": "2026-12-13T17:01:54.628783+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-ubh6a3az/repo/skills/dask"
+      "source": "/tmp/uniscan-xcqizgmh/repo/skills/dask"
     }
   },
   "risk_assessment": {
@@ -100,7 +100,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-52b008b346844e4ab5ade8d7782c2306",
+      "finding_id": "finding-e6afec7ef2b849c6bf62a0707f57ee3f",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -146,7 +146,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-eda2d960c2a14a808c9e3bee8d258a3e",
+      "finding_id": "finding-743d37f1859d459fa74750a906592d4e",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -192,7 +192,7 @@
     },
     {
       "id": "MP3",
-      "finding_id": "finding-d3b1c4f230774fa18e069e0dcb7ee538",
+      "finding_id": "finding-7c36935bf0c042dc877a1175298d3c04",
       "category": "Memory Poisoning",
       "pattern": "Memory Manipulation",
       "severity": "HIGH",
@@ -225,7 +225,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-4629847d9ada4ed78383dacbfcccba20",
+      "finding_id": "finding-d65f2402b63a4807bc755e9603809d7e",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -258,7 +258,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-217bb7d0d8ae4e4292aee897daeb0e23",
+      "finding_id": "finding-cfc8e716437b4a53b74e962542ee5c78",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -323,7 +323,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -336,7 +336,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -349,7 +349,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -362,7 +362,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -375,7 +375,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

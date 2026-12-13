@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "jest-unit",
-    "source": "/tmp/uniscan-kc2h_gb5/repo/packs/qa-essentials/skills/jest-unit",
-    "scanned_at": "2026-12-06T11:23:45.426837+00:00",
+    "source": "/tmp/uniscan-7ipe7cls/repo/packs/qa-essentials/skills/jest-unit",
+    "scanned_at": "2026-12-13T17:09:20.562111+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-kc2h_gb5/repo/packs/qa-essentials/skills/jest-unit"
+      "source": "/tmp/uniscan-7ipe7cls/repo/packs/qa-essentials/skills/jest-unit"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-037112e01b7b4ed4b2605747bfd31eb9",
+      "finding_id": "finding-00bc1432dfe04fd79a2d3b5bda3c407a",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -61,7 +61,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-0479322401e14f74ab5c0d9c3bb8ef48",
+      "finding_id": "finding-0d8c45b6b7144bb588bf2abfdd579aef",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -92,7 +92,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d8dcae0a846241bcbfc37dd3a5b066fc",
+      "finding_id": "finding-6070625525f7405599f5032926d95629",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -123,7 +123,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-8e4bf8a1e8574b00840628e824bbbe1c",
+      "finding_id": "finding-efe63a73453742818ace4063bb3d1e26",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -154,7 +154,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-f3ba3fb082d648cf9f8ac830733d02e5",
+      "finding_id": "finding-06b81fcbf68041f68a79bd6d7ec8abc7",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -185,7 +185,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d1a3dd35c9ff4bb197c45ea79f83dee3",
+      "finding_id": "finding-81997607abf94f18b052aebc8482f97c",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -216,7 +216,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-7e3524637be7458ab8167999cb9f0c21",
+      "finding_id": "finding-68cbb60eaa2c4999b6b087043f2d35ef",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx jest'.",
       "severity": "MEDIUM",
@@ -279,7 +279,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -292,7 +292,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -305,7 +305,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -318,7 +318,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -331,7 +331,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

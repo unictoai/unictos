@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "systematic-debugging",
-    "source": "/tmp/uniscan-gmhf2xqi/repo/skills/systematic-debugging",
-    "scanned_at": "2026-12-06T11:15:35.796786+00:00",
+    "source": "/tmp/uniscan-s5sm495m/repo/skills/systematic-debugging",
+    "scanned_at": "2026-12-13T16:59:05.410231+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-gmhf2xqi/repo/skills/systematic-debugging"
+      "source": "/tmp/uniscan-s5sm495m/repo/skills/systematic-debugging"
     }
   },
   "risk_assessment": {
@@ -130,7 +130,7 @@
   "issues": [
     {
       "id": "PE3",
-      "finding_id": "finding-ac2639109aa840e88830571d5e73fcf7",
+      "finding_id": "finding-a322b2072fdb4873a26e6926153c5707",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -163,7 +163,7 @@
     },
     {
       "id": "PE3",
-      "finding_id": "finding-45d05771f8574bcfb9725951b4bec206",
+      "finding_id": "finding-72e8e3058b40472a96b555dffe160bb7",
       "category": "Privilege Escalation",
       "pattern": "Credential Access",
       "severity": "HIGH",
@@ -196,7 +196,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-3725cd69ffed42e0b475d81662f3cce6",
+      "finding_id": "finding-3483221d0d2d447c852358ef753bd79a",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -242,7 +242,7 @@
     },
     {
       "id": "E4",
-      "finding_id": "finding-2c45e61ce06943ef9f72615ebe6e7926",
+      "finding_id": "finding-2336c1629df2408b9479565d2d2d3fdc",
       "category": "Data Exfiltration",
       "pattern": "Context Leakage",
       "severity": "HIGH",
@@ -275,7 +275,7 @@
     },
     {
       "id": "EA4",
-      "finding_id": "finding-aaebbce35384418191746e001479a075",
+      "finding_id": "finding-7ad9c5562e4c4c07a3468436f4c7a81f",
       "category": "Excessive Agency",
       "pattern": "Unbounded Resource Access",
       "severity": "MEDIUM",
@@ -340,7 +340,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -353,7 +353,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -366,7 +366,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -379,7 +379,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -392,7 +392,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

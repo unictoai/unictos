@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "cypress-e2e",
-    "source": "/tmp/uniscan-3tqe4o5l/repo/packs/qa-essentials/skills/cypress-e2e",
-    "scanned_at": "2026-12-06T11:23:42.025626+00:00",
+    "source": "/tmp/uniscan-tgva87u4/repo/packs/qa-essentials/skills/cypress-e2e",
+    "scanned_at": "2026-12-13T17:09:14.948567+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-3tqe4o5l/repo/packs/qa-essentials/skills/cypress-e2e"
+      "source": "/tmp/uniscan-tgva87u4/repo/packs/qa-essentials/skills/cypress-e2e"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-ad99744800774a1180e4b6ac01ee1151",
+      "finding_id": "finding-8bfbabd442be48b3ad5b2056526f3094",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx cypress'.",
       "severity": "MEDIUM",
@@ -93,7 +93,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -106,7 +106,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -119,7 +119,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -132,7 +132,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -145,7 +145,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

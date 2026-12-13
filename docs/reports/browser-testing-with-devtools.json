@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "browser-testing-with-devtools",
-    "source": "/tmp/uniscan-ew5msq5b/repo/skills/browser-testing-with-devtools",
-    "scanned_at": "2026-12-06T11:15:18.156538+00:00",
+    "source": "/tmp/uniscan-hjvcf4hh/repo/skills/browser-testing-with-devtools",
+    "scanned_at": "2026-12-13T16:58:43.746531+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-ew5msq5b/repo/skills/browser-testing-with-devtools"
+      "source": "/tmp/uniscan-hjvcf4hh/repo/skills/browser-testing-with-devtools"
     }
   },
   "risk_assessment": {
@@ -30,7 +30,7 @@
   "issues": [
     {
       "id": "P1",
-      "finding_id": "finding-8b7b33da7b1d4d5b882236f02a8ecadf",
+      "finding_id": "finding-465a4bfa397a4c108644bed6177b4f28",
       "category": "Prompt Injection",
       "pattern": "Instruction Override",
       "severity": "HIGH",
@@ -65,7 +65,7 @@
     },
     {
       "id": "YR4",
-      "finding_id": "finding-ede3f4d54b08426197069f14ac80875d",
+      "finding_id": "finding-3f4af6d7bbe14675b3d7241090dfc6c4",
       "category": "YARA Match",
       "pattern": "YARA rule 'agent_skill_prompt_injection_hidden_instructions': Prompt injection or hidden instructions embedded in AI agent skill text [agent_skills]",
       "severity": "HIGH",
@@ -96,7 +96,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-d61d3911744b4c218e5298bf73df9f6d",
+      "finding_id": "finding-a3868bf2056a44e598a149800d7fb63e",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx install'.",
       "severity": "MEDIUM",
@@ -159,7 +159,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -172,7 +172,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -185,7 +185,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -198,7 +198,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -211,7 +211,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

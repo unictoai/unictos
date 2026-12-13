@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "ai-seo",
-    "source": "/tmp/uniscan-3ha2ivwz/repo/skills/ai-seo",
-    "scanned_at": "2026-12-06T11:24:26.220019+00:00",
+    "source": "/tmp/uniscan-t73gbkkh/repo/skills/ai-seo",
+    "scanned_at": "2026-12-13T17:10:08.820000+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-3ha2ivwz/repo/skills/ai-seo"
+      "source": "/tmp/uniscan-t73gbkkh/repo/skills/ai-seo"
     }
   },
   "risk_assessment": {
@@ -140,7 +140,7 @@
   "issues": [
     {
       "id": "RP1",
-      "finding_id": "finding-e549041fcb8f46dda3b0e9b949341bc1",
+      "finding_id": "finding-b3731ca7c90e46f5add0d280c8852f93",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx is-agentic'.",
       "severity": "MEDIUM",
@@ -171,7 +171,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-7fbb0691d7504f77840202e1781bc848",
+      "finding_id": "finding-f7d8a2d59cd44fd5b097a5649ce9450f",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx is-agentic'.",
       "severity": "MEDIUM",
@@ -202,7 +202,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-c4b6f092643841b9a1524589c559498f",
+      "finding_id": "finding-fd60de39118943ebb501985c64dd55a0",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx is-agentic'.",
       "severity": "MEDIUM",
@@ -233,7 +233,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-9534b09282f44d88a7a6985531019e88",
+      "finding_id": "finding-84de3073952444d9a8b7bf3a486cd430",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -298,7 +298,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -311,7 +311,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -324,7 +324,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -337,7 +337,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -350,7 +350,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

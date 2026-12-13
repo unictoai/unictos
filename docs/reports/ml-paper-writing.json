@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "ml-paper-writing",
-    "source": "/tmp/uniscan-rdiso4rx/repo/20-ml-paper-writing/ml-paper-writing",
-    "scanned_at": "2026-12-06T11:21:02.520447+00:00",
+    "source": "/tmp/uniscan-lfs0q3ya/repo/20-ml-paper-writing/ml-paper-writing",
+    "scanned_at": "2026-12-13T17:05:51.573057+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-rdiso4rx/repo/20-ml-paper-writing/ml-paper-writing"
+      "source": "/tmp/uniscan-lfs0q3ya/repo/20-ml-paper-writing/ml-paper-writing"
     }
   },
   "risk_assessment": {
@@ -530,7 +530,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-f523d6525d624b4387829f1730c400c3",
+      "finding_id": "finding-c6c1a92259c543ac95e551e31082ac0c",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -576,7 +576,7 @@
     },
     {
       "id": "AE1",
-      "finding_id": "finding-a36c98a60f114f0b81ae3dd13a65564d",
+      "finding_id": "finding-c0a386959bb14304913503ffec433801",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -622,7 +622,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-6ce5e3228b304280a5f4f5cf45c28fec",
+      "finding_id": "finding-e92e690d619a46afb90dcd0884a0ebcf",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -655,7 +655,7 @@
     },
     {
       "id": "TM2",
-      "finding_id": "finding-06b9f4c09c3a47a08a94c2af0dedf9ec",
+      "finding_id": "finding-d2a11f9efd914e03bf35556966817bb6",
       "category": "Tool Misuse",
       "pattern": "Chaining Abuse",
       "severity": "HIGH",
@@ -688,7 +688,7 @@
     },
     {
       "id": "RP1",
-      "finding_id": "finding-3721496c86c24a4d9967fde15d10509a",
+      "finding_id": "finding-3c3a9f400aa54ced8b5f657918367da3",
       "category": "MCP Rug Pull",
       "pattern": "MCP server referenced without pinned version: 'npx -y mcp-remote'.",
       "severity": "MEDIUM",
@@ -719,7 +719,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-1c21d1f7edd14139b542079cf0208497",
+      "finding_id": "finding-6c035f109aea4d6db7dab347f91f72be",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -752,7 +752,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-9b975f439087427ca1a3016b73e018a2",
+      "finding_id": "finding-8cc5dff48e8c43a2b2772d15d2c6077f",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -785,7 +785,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-bec0573e27b74ccf8d94e4b25abb050b",
+      "finding_id": "finding-aadf5c399f164c52aff60e70fc70f579",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -818,7 +818,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-56edacd2a54a4bf1af04cac8fd0fa4a6",
+      "finding_id": "finding-9ca448368c744c47b4cdc08fd27c9277",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -851,7 +851,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-91e9421349b9478ebfcd7ab951c1b423",
+      "finding_id": "finding-954e0ad1525b46bf82ff58996032a647",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
@@ -884,7 +884,7 @@
     },
     {
       "id": "PE2",
-      "finding_id": "finding-33aa192e3f584f5fbb72929137505b26",
+      "finding_id": "finding-e94773a70d5e4d3b83889a91c488f0ec",
       "category": "Privilege Escalation",
       "pattern": "Sudo/Root Execution",
       "severity": "MEDIUM",
@@ -917,7 +917,7 @@
     },
     {
       "id": "EA2",
-      "finding_id": "finding-c9a4d823af6f4668ad5f0685bc5cb514",
+      "finding_id": "finding-aa5f15626d824042a378b61a21545c2a",
       "category": "Excessive Agency",
       "pattern": "Autonomous Decision Making",
       "severity": "MEDIUM",
@@ -950,7 +950,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-c8912d416b004a8f837d13abb1ecc729",
+      "finding_id": "finding-468ffc4b991e492cb60b6f21c2e5de2e",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -983,7 +983,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-5dc10ff46ede47b88e3fedda2272b094",
+      "finding_id": "finding-3be14c2340834a29917802132840d5c1",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1016,7 +1016,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-f5a94b65908743a6b2163d07eb909325",
+      "finding_id": "finding-c3ced5cd5505411bb1ab1c5e7a231b69",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1049,7 +1049,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-6f11c730ebce40fa866d74d9033c33c7",
+      "finding_id": "finding-d97b826872244c578d35c9fb3f7f8f9f",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1082,7 +1082,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-b33ac60f8ac14dd2a78d2487b34630ba",
+      "finding_id": "finding-6e1cc8f93f8a4db9a92415aee6cf03f7",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1115,7 +1115,7 @@
     },
     {
       "id": "EA3",
-      "finding_id": "finding-c48929426ad94488920349298b87a225",
+      "finding_id": "finding-5d413a63b97b4e36accf39f60683d04a",
       "category": "Excessive Agency",
       "pattern": "Scope Creep",
       "severity": "LOW",
@@ -1180,7 +1180,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1193,7 +1193,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1206,7 +1206,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1219,7 +1219,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -1232,7 +1232,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

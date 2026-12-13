@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "peer-review",
-    "source": "/tmp/uniscan-zar2_x13/repo/skills/peer-review",
-    "scanned_at": "2026-12-06T11:17:29.258841+00:00",
+    "source": "/tmp/uniscan-ybu9mli_/repo/skills/peer-review",
+    "scanned_at": "2026-12-13T17:01:20.117624+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-zar2_x13/repo/skills/peer-review"
+      "source": "/tmp/uniscan-ybu9mli_/repo/skills/peer-review"
     }
   },
   "risk_assessment": {
@@ -260,7 +260,7 @@
   "issues": [
     {
       "id": "LP3",
-      "finding_id": "finding-09c3ddb1826f4a9c948edaca27a6744a",
+      "finding_id": "finding-ac1d5c92c98646ca92a0b8204f852830",
       "category": "MCP Least Privilege",
       "pattern": "Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: file_read, shell.",
       "severity": "MEDIUM",
@@ -323,7 +323,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -336,7 +336,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -349,7 +349,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -362,7 +362,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -375,7 +375,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }

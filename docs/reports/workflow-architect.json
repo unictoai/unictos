@@ -1,11 +1,11 @@
 {
   "skill": {
     "name": "workflow-architect",
-    "source": "/tmp/uniscan-n2h1d36j/repo/skills/workflow-architect",
-    "scanned_at": "2026-12-06T11:20:09.267089+00:00",
+    "source": "/tmp/uniscan-6fjc2g4x/repo/skills/workflow-architect",
+    "scanned_at": "2026-12-13T17:04:43.147516+00:00",
     "origin": {
       "type": "directory",
-      "source": "/tmp/uniscan-n2h1d36j/repo/skills/workflow-architect"
+      "source": "/tmp/uniscan-6fjc2g4x/repo/skills/workflow-architect"
     }
   },
   "risk_assessment": {
@@ -50,7 +50,7 @@
   "issues": [
     {
       "id": "AE1",
-      "finding_id": "finding-158502c971f642cfaaf17ab5023ae73c",
+      "finding_id": "finding-681d66335d8c4eceb4b16ac909500f6d",
       "category": "analysis-evasion",
       "pattern": "Incomplete referenced artifact analysis",
       "severity": "HIGH",
@@ -96,7 +96,7 @@
     },
     {
       "id": "OH3",
-      "finding_id": "finding-585e7400f9e249c9ab1d66fe5005f385",
+      "finding_id": "finding-b529d2b1bd294359b76a7aaddc36e75b",
       "category": "Output Handling",
       "pattern": "Unbounded Output",
       "severity": "MEDIUM",
@@ -161,7 +161,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -174,7 +174,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -187,7 +187,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -200,7 +200,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
@@ -213,7 +213,7 @@
             "value": "2.13.9",
             "source": "skillspector_package",
             "source_revision": {
-              "value": "9af01233e8f77a83c230829787e243e56d5c24e7",
+              "value": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
               "source": "package_vcs_metadata"
             }
           }
